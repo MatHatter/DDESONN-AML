@@ -1,5 +1,9 @@
 # DDESONN-AML
 
+## Model benchmark
+
+Run `scripts/benchmark.sh` to replay the original validation winner. See the [frozen benchmark and paired feature comparison](benchmark/README.md) for changes across seeds.
+
 Can prior payment behavior and account relationships improve DDESONN detection of synthetic laundering labels on later transactions?
 
 This independent research project uses [DDESONN](https://github.com/MatHatter/DDESONN) through its installed R API. Keep all application work here. The production package checkout is outside the project.
