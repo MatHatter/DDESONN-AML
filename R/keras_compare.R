@@ -1,5 +1,6 @@
 source("R/inputs.R")
-out <- "artifacts/keras"
+network <- identical(commandArgs(trailingOnly=TRUE),"network")
+out <- if(network) "artifacts/network" else "artifacts/keras"
 read_values <- function(name,n) {
   f <- file.path(out,name)
   stopifnot(file.size(f)==8*n)
@@ -15,7 +16,7 @@ report <- function(method,k) {
   s <- read_values(sprintf("%s-%d-test.bin",method,k),nrow(test))
   metrics <- function(window,y,p) {
     counts <- evaluate_binary(y,p,threshold)
-    if (method=="DDESONN") {
+    if (!network && method=="DDESONN") {
       old <- ref[ref$window==window & ref$seed==k,]
       stopifnot(nrow(old)==1,abs(old$threshold-threshold)<1e-12,
                 isTRUE(all.equal(counts,unlist(old[names(counts)]),tolerance=1e-12)))
@@ -27,6 +28,16 @@ report <- function(method,k) {
         metrics("sep9_10",test[early,3],s[early]),
         metrics("sep11_18",test[!early,3],s[!early]))
 }
-rows <- do.call(rbind,lapply(42:44,function(k) rbind(report("DDESONN",k),report("Keras",k))))
-write.csv(rows,"benchmark/keras_metrics.csv",row.names=FALSE)
+if (network) {
+  selected <- readLines(file.path(out,"selected.txt"))
+  singles <- setdiff(c("leiden","hop","cycle","dynamic","all"),selected)
+  rows <- rbind(do.call(rbind,lapply(42:44,function(k) rbind(report(selected,k),report("Keras",k)))),
+                do.call(rbind,lapply(singles,report,k=42L)))
+  rows$group <- ifelse(rows$method=="Keras",selected,rows$method)
+  rows$method[rows$method!="Keras"] <- "DDESONN"
+  write.csv(rows,"benchmark/network_metrics.csv",row.names=FALSE)
+} else {
+  rows <- do.call(rbind,lapply(42:44,function(k) rbind(report("DDESONN",k),report("Keras",k))))
+  write.csv(rows,"benchmark/keras_metrics.csv",row.names=FALSE)
+}
 print(subset(rows,window=="full",select=c(method,seed,tp,fp,precision,recall,f1,average_precision)))

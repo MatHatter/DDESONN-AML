@@ -54,3 +54,5 @@ scripts/keras_match.sh
 ```
 
 The script requires matching hashes before training. It checks the DDESONN results against the saved benchmark and independently verifies both frameworks' ranking metrics and full test confusion counts with scikit-learn.
+
+[Network feature tests and matched Keras results](network.md)
