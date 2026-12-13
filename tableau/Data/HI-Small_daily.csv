@@ -1,0 +1,863 @@
+Day,Payment Format,Payment Currency,Transactions,Labeled Laundering
+2022-09-01,ACH,Australian Dollar,2298,9
+2022-09-01,ACH,Bitcoin,5,0
+2022-09-01,ACH,Brazil Real,1121,0
+2022-09-01,ACH,Canadian Dollar,2345,8
+2022-09-01,ACH,Euro,20258,51
+2022-09-01,ACH,Mexican Peso,1817,3
+2022-09-01,ACH,Ruble,2480,5
+2022-09-01,ACH,Rupee,3289,6
+2022-09-01,ACH,Saudi Riyal,1366,13
+2022-09-01,ACH,Shekel,3077,2
+2022-09-01,ACH,Swiss Franc,3796,12
+2022-09-01,ACH,UK Pound,3053,5
+2022-09-01,ACH,US Dollar,34098,87
+2022-09-01,ACH,Yen,2751,5
+2022-09-01,ACH,Yuan,4790,10
+2022-09-01,Bitcoin,Bitcoin,31438,2
+2022-09-01,Bitcoin,Euro,4,0
+2022-09-01,Bitcoin,Rupee,1,0
+2022-09-01,Bitcoin,Swiss Franc,1,0
+2022-09-01,Bitcoin,US Dollar,5,0
+2022-09-01,Cash,Australian Dollar,1915,0
+2022-09-01,Cash,Brazil Real,980,1
+2022-09-01,Cash,Canadian Dollar,1905,2
+2022-09-01,Cash,Euro,15508,4
+2022-09-01,Cash,Mexican Peso,1511,0
+2022-09-01,Cash,Ruble,2156,1
+2022-09-01,Cash,Rupee,2632,0
+2022-09-01,Cash,Saudi Riyal,1280,0
+2022-09-01,Cash,Shekel,2723,1
+2022-09-01,Cash,Swiss Franc,3230,0
+2022-09-01,Cash,UK Pound,2545,0
+2022-09-01,Cash,US Dollar,25606,8
+2022-09-01,Cash,Yen,2150,1
+2022-09-01,Cash,Yuan,2795,1
+2022-09-01,Cheque,Australian Dollar,7279,0
+2022-09-01,Cheque,Brazil Real,3845,2
+2022-09-01,Cheque,Canadian Dollar,7285,2
+2022-09-01,Cheque,Euro,59719,12
+2022-09-01,Cheque,Mexican Peso,6184,0
+2022-09-01,Cheque,Ruble,8845,3
+2022-09-01,Cheque,Rupee,10711,2
+2022-09-01,Cheque,Saudi Riyal,4710,1
+2022-09-01,Cheque,Shekel,10412,3
+2022-09-01,Cheque,Swiss Franc,12221,3
+2022-09-01,Cheque,UK Pound,9238,2
+2022-09-01,Cheque,US Dollar,96499,19
+2022-09-01,Cheque,Yen,8738,6
+2022-09-01,Cheque,Yuan,11030,4
+2022-09-01,Credit Card,Australian Dollar,4756,0
+2022-09-01,Credit Card,Brazil Real,2373,0
+2022-09-01,Credit Card,Canadian Dollar,4792,1
+2022-09-01,Credit Card,Euro,39732,7
+2022-09-01,Credit Card,Mexican Peso,3713,0
+2022-09-01,Credit Card,Ruble,5316,0
+2022-09-01,Credit Card,Rupee,6377,1
+2022-09-01,Credit Card,Saudi Riyal,3005,0
+2022-09-01,Credit Card,Shekel,6550,1
+2022-09-01,Credit Card,Swiss Franc,8028,0
+2022-09-01,Credit Card,UK Pound,6057,0
+2022-09-01,Credit Card,US Dollar,63886,11
+2022-09-01,Credit Card,Yen,5211,1
+2022-09-01,Credit Card,Yuan,7024,4
+2022-09-01,Reinvestment,Australian Dollar,12796,0
+2022-09-01,Reinvestment,Brazil Real,6716,0
+2022-09-01,Reinvestment,Canadian Dollar,13270,0
+2022-09-01,Reinvestment,Euro,116658,0
+2022-09-01,Reinvestment,Mexican Peso,10843,0
+2022-09-01,Reinvestment,Ruble,14424,0
+2022-09-01,Reinvestment,Rupee,18175,0
+2022-09-01,Reinvestment,Saudi Riyal,8084,0
+2022-09-01,Reinvestment,Shekel,18683,0
+2022-09-01,Reinvestment,Swiss Franc,23196,0
+2022-09-01,Reinvestment,UK Pound,16779,0
+2022-09-01,Reinvestment,US Dollar,186391,0
+2022-09-01,Reinvestment,Yen,14860,0
+2022-09-01,Reinvestment,Yuan,20181,0
+2022-09-01,Wire,Australian Dollar,735,0
+2022-09-01,Wire,Bitcoin,1,0
+2022-09-01,Wire,Brazil Real,382,0
+2022-09-01,Wire,Canadian Dollar,727,0
+2022-09-01,Wire,Euro,5928,0
+2022-09-01,Wire,Mexican Peso,590,0
+2022-09-01,Wire,Ruble,814,0
+2022-09-01,Wire,Rupee,997,0
+2022-09-01,Wire,Saudi Riyal,492,0
+2022-09-01,Wire,Shekel,1013,0
+2022-09-01,Wire,Swiss Franc,1226,0
+2022-09-01,Wire,UK Pound,967,0
+2022-09-01,Wire,US Dollar,9635,0
+2022-09-01,Wire,Yen,822,0
+2022-09-01,Wire,Yuan,1071,0
+2022-09-02,ACH,Australian Dollar,2559,7
+2022-09-02,ACH,Bitcoin,3,0
+2022-09-02,ACH,Brazil Real,1274,4
+2022-09-02,ACH,Canadian Dollar,2870,6
+2022-09-02,ACH,Euro,23597,71
+2022-09-02,ACH,Mexican Peso,2075,3
+2022-09-02,ACH,Ruble,2816,8
+2022-09-02,ACH,Rupee,3578,7
+2022-09-02,ACH,Saudi Riyal,1674,23
+2022-09-02,ACH,Shekel,3614,6
+2022-09-02,ACH,Swiss Franc,4356,11
+2022-09-02,ACH,UK Pound,3795,14
+2022-09-02,ACH,US Dollar,40761,122
+2022-09-02,ACH,Yen,3207,8
+2022-09-02,ACH,Yuan,5357,15
+2022-09-02,Bitcoin,Bitcoin,21151,8
+2022-09-02,Bitcoin,Euro,4,0
+2022-09-02,Bitcoin,Rupee,1,0
+2022-09-02,Bitcoin,Swiss Franc,1,0
+2022-09-02,Bitcoin,US Dollar,4,0
+2022-09-02,Bitcoin,Yuan,1,0
+2022-09-02,Cash,Australian Dollar,2372,0
+2022-09-02,Cash,Brazil Real,1255,1
+2022-09-02,Cash,Canadian Dollar,2413,0
+2022-09-02,Cash,Euro,19730,5
+2022-09-02,Cash,Mexican Peso,1901,1
+2022-09-02,Cash,Ruble,2725,0
+2022-09-02,Cash,Rupee,3335,1
+2022-09-02,Cash,Saudi Riyal,1617,0
+2022-09-02,Cash,Shekel,3410,0
+2022-09-02,Cash,Swiss Franc,4109,0
+2022-09-02,Cash,UK Pound,3133,0
+2022-09-02,Cash,US Dollar,32666,8
+2022-09-02,Cash,Yen,2759,0
+2022-09-02,Cash,Yuan,3543,0
+2022-09-02,Cheque,Australian Dollar,8654,1
+2022-09-02,Cheque,Brazil Real,4492,0
+2022-09-02,Cheque,Canadian Dollar,8748,1
+2022-09-02,Cheque,Euro,72761,18
+2022-09-02,Cheque,Mexican Peso,6964,1
+2022-09-02,Cheque,Ruble,9850,2
+2022-09-02,Cheque,Rupee,11968,1
+2022-09-02,Cheque,Saudi Riyal,5681,0
+2022-09-02,Cheque,Shekel,12367,0
+2022-09-02,Cheque,Swiss Franc,14908,7
+2022-09-02,Cheque,UK Pound,11282,1
+2022-09-02,Cheque,US Dollar,117334,16
+2022-09-02,Cheque,Yen,9638,0
+2022-09-02,Cheque,Yuan,12877,1
+2022-09-02,Credit Card,Australian Dollar,5958,3
+2022-09-02,Credit Card,Brazil Real,2997,0
+2022-09-02,Credit Card,Canadian Dollar,6056,0
+2022-09-02,Credit Card,Euro,50186,11
+2022-09-02,Credit Card,Mexican Peso,4705,0
+2022-09-02,Credit Card,Ruble,6753,0
+2022-09-02,Credit Card,Rupee,8018,1
+2022-09-02,Credit Card,Saudi Riyal,3735,0
+2022-09-02,Credit Card,Shekel,8370,0
+2022-09-02,Credit Card,Swiss Franc,10243,1
+2022-09-02,Credit Card,UK Pound,7650,1
+2022-09-02,Credit Card,US Dollar,80874,11
+2022-09-02,Credit Card,Yen,6590,1
+2022-09-02,Credit Card,Yuan,8817,1
+2022-09-02,Wire,Australian Dollar,806,0
+2022-09-02,Wire,Bitcoin,1,0
+2022-09-02,Wire,Brazil Real,433,0
+2022-09-02,Wire,Canadian Dollar,819,0
+2022-09-02,Wire,Euro,6569,0
+2022-09-02,Wire,Mexican Peso,645,0
+2022-09-02,Wire,Ruble,923,0
+2022-09-02,Wire,Rupee,1091,0
+2022-09-02,Wire,Saudi Riyal,563,0
+2022-09-02,Wire,Shekel,1107,0
+2022-09-02,Wire,Swiss Franc,1374,0
+2022-09-02,Wire,UK Pound,1077,0
+2022-09-02,Wire,US Dollar,10793,0
+2022-09-02,Wire,Yen,901,0
+2022-09-02,Wire,Yuan,1205,0
+2022-09-03,ACH,Australian Dollar,697,4
+2022-09-03,ACH,Bitcoin,2,0
+2022-09-03,ACH,Brazil Real,346,2
+2022-09-03,ACH,Canadian Dollar,719,17
+2022-09-03,ACH,Euro,7176,89
+2022-09-03,ACH,Mexican Peso,549,7
+2022-09-03,ACH,Ruble,907,9
+2022-09-03,ACH,Rupee,1136,13
+2022-09-03,ACH,Saudi Riyal,441,23
+2022-09-03,ACH,Shekel,1003,11
+2022-09-03,ACH,Swiss Franc,1329,12
+2022-09-03,ACH,UK Pound,1076,11
+2022-09-03,ACH,US Dollar,11762,123
+2022-09-03,ACH,Yen,882,7
+2022-09-03,ACH,Yuan,1433,16
+2022-09-03,Bitcoin,Bitcoin,6139,6
+2022-09-03,Bitcoin,Euro,3,0
+2022-09-03,Bitcoin,Rupee,1,0
+2022-09-03,Bitcoin,US Dollar,1,0
+2022-09-03,Cash,Australian Dollar,535,0
+2022-09-03,Cash,Brazil Real,273,0
+2022-09-03,Cash,Canadian Dollar,560,0
+2022-09-03,Cash,Euro,4762,2
+2022-09-03,Cash,Mexican Peso,459,0
+2022-09-03,Cash,Ruble,673,2
+2022-09-03,Cash,Rupee,806,0
+2022-09-03,Cash,Saudi Riyal,397,0
+2022-09-03,Cash,Shekel,792,0
+2022-09-03,Cash,Swiss Franc,1022,1
+2022-09-03,Cash,UK Pound,801,1
+2022-09-03,Cash,US Dollar,7682,3
+2022-09-03,Cash,Yen,674,0
+2022-09-03,Cash,Yuan,831,0
+2022-09-03,Cheque,Australian Dollar,2248,1
+2022-09-03,Cheque,Brazil Real,1156,0
+2022-09-03,Cheque,Canadian Dollar,2280,0
+2022-09-03,Cheque,Euro,18991,8
+2022-09-03,Cheque,Mexican Peso,1827,0
+2022-09-03,Cheque,Ruble,2529,0
+2022-09-03,Cheque,Rupee,3063,1
+2022-09-03,Cheque,Saudi Riyal,1433,0
+2022-09-03,Cheque,Shekel,3048,0
+2022-09-03,Cheque,Swiss Franc,3827,0
+2022-09-03,Cheque,UK Pound,3025,0
+2022-09-03,Cheque,US Dollar,30146,9
+2022-09-03,Cheque,Yen,2500,0
+2022-09-03,Cheque,Yuan,3357,0
+2022-09-03,Credit Card,Australian Dollar,1857,0
+2022-09-03,Credit Card,Brazil Real,955,1
+2022-09-03,Credit Card,Canadian Dollar,1893,0
+2022-09-03,Credit Card,Euro,15565,3
+2022-09-03,Credit Card,Mexican Peso,1438,1
+2022-09-03,Credit Card,Ruble,2082,1
+2022-09-03,Credit Card,Rupee,2409,0
+2022-09-03,Credit Card,Saudi Riyal,1143,0
+2022-09-03,Credit Card,Shekel,2432,1
+2022-09-03,Credit Card,Swiss Franc,3133,1
+2022-09-03,Credit Card,UK Pound,2410,0
+2022-09-03,Credit Card,US Dollar,24719,5
+2022-09-03,Credit Card,Yen,2069,0
+2022-09-03,Credit Card,Yuan,2730,0
+2022-09-03,Wire,Australian Dollar,214,0
+2022-09-03,Wire,Bitcoin,1,0
+2022-09-03,Wire,Brazil Real,99,0
+2022-09-03,Wire,Canadian Dollar,207,0
+2022-09-03,Wire,Euro,1689,0
+2022-09-03,Wire,Mexican Peso,176,0
+2022-09-03,Wire,Ruble,236,0
+2022-09-03,Wire,Rupee,275,0
+2022-09-03,Wire,Saudi Riyal,158,0
+2022-09-03,Wire,Shekel,246,0
+2022-09-03,Wire,Swiss Franc,368,0
+2022-09-03,Wire,UK Pound,285,0
+2022-09-03,Wire,US Dollar,2761,0
+2022-09-03,Wire,Yen,242,0
+2022-09-03,Wire,Yuan,291,0
+2022-09-04,ACH,Australian Dollar,778,9
+2022-09-04,ACH,Bitcoin,5,0
+2022-09-04,ACH,Brazil Real,499,8
+2022-09-04,ACH,Canadian Dollar,833,13
+2022-09-04,ACH,Euro,7199,78
+2022-09-04,ACH,Mexican Peso,699,7
+2022-09-04,ACH,Ruble,763,15
+2022-09-04,ACH,Rupee,1172,16
+2022-09-04,ACH,Saudi Riyal,467,35
+2022-09-04,ACH,Shekel,1014,11
+2022-09-04,ACH,Swiss Franc,1142,17
+2022-09-04,ACH,UK Pound,1115,10
+2022-09-04,ACH,US Dollar,11400,137
+2022-09-04,ACH,Yen,835,7
+2022-09-04,ACH,Yuan,1627,18
+2022-09-04,Bitcoin,Bitcoin,6132,3
+2022-09-04,Bitcoin,Euro,3,0
+2022-09-04,Bitcoin,Rupee,1,0
+2022-09-04,Bitcoin,US Dollar,1,0
+2022-09-04,Cash,Australian Dollar,535,0
+2022-09-04,Cash,Brazil Real,273,0
+2022-09-04,Cash,Canadian Dollar,560,0
+2022-09-04,Cash,Euro,4762,0
+2022-09-04,Cash,Mexican Peso,459,0
+2022-09-04,Cash,Ruble,673,0
+2022-09-04,Cash,Rupee,806,0
+2022-09-04,Cash,Saudi Riyal,397,0
+2022-09-04,Cash,Shekel,792,0
+2022-09-04,Cash,Swiss Franc,1022,0
+2022-09-04,Cash,UK Pound,801,0
+2022-09-04,Cash,US Dollar,7682,1
+2022-09-04,Cash,Yen,674,0
+2022-09-04,Cash,Yuan,831,0
+2022-09-04,Cheque,Australian Dollar,2250,1
+2022-09-04,Cheque,Brazil Real,1159,1
+2022-09-04,Cheque,Canadian Dollar,2282,0
+2022-09-04,Cheque,Euro,18960,8
+2022-09-04,Cheque,Mexican Peso,1816,0
+2022-09-04,Cheque,Ruble,2529,0
+2022-09-04,Cheque,Rupee,3065,0
+2022-09-04,Cheque,Saudi Riyal,1435,0
+2022-09-04,Cheque,Shekel,3044,0
+2022-09-04,Cheque,Swiss Franc,3816,0
+2022-09-04,Cheque,UK Pound,3023,2
+2022-09-04,Cheque,US Dollar,30155,3
+2022-09-04,Cheque,Yen,2499,0
+2022-09-04,Cheque,Yuan,3353,0
+2022-09-04,Credit Card,Australian Dollar,1861,0
+2022-09-04,Credit Card,Brazil Real,954,1
+2022-09-04,Credit Card,Canadian Dollar,1891,0
+2022-09-04,Credit Card,Euro,15552,1
+2022-09-04,Credit Card,Mexican Peso,1446,0
+2022-09-04,Credit Card,Ruble,2079,0
+2022-09-04,Credit Card,Rupee,2408,1
+2022-09-04,Credit Card,Saudi Riyal,1143,0
+2022-09-04,Credit Card,Shekel,2434,0
+2022-09-04,Credit Card,Swiss Franc,3132,0
+2022-09-04,Credit Card,UK Pound,2412,1
+2022-09-04,Credit Card,US Dollar,24722,3
+2022-09-04,Credit Card,Yen,2072,0
+2022-09-04,Credit Card,Yuan,2729,0
+2022-09-04,Wire,Australian Dollar,214,0
+2022-09-04,Wire,Bitcoin,1,0
+2022-09-04,Wire,Brazil Real,99,0
+2022-09-04,Wire,Canadian Dollar,207,0
+2022-09-04,Wire,Euro,1688,0
+2022-09-04,Wire,Mexican Peso,176,0
+2022-09-04,Wire,Ruble,236,0
+2022-09-04,Wire,Rupee,274,0
+2022-09-04,Wire,Saudi Riyal,158,0
+2022-09-04,Wire,Shekel,246,0
+2022-09-04,Wire,Swiss Franc,368,0
+2022-09-04,Wire,UK Pound,285,0
+2022-09-04,Wire,US Dollar,2773,0
+2022-09-04,Wire,Yen,242,0
+2022-09-04,Wire,Yuan,290,0
+2022-09-05,ACH,Australian Dollar,1447,8
+2022-09-05,ACH,Bitcoin,2,0
+2022-09-05,ACH,Brazil Real,763,5
+2022-09-05,ACH,Canadian Dollar,1528,8
+2022-09-05,ACH,Euro,13703,105
+2022-09-05,ACH,Mexican Peso,1149,3
+2022-09-05,ACH,Ruble,1660,10
+2022-09-05,ACH,Rupee,2062,22
+2022-09-05,ACH,Saudi Riyal,887,25
+2022-09-05,ACH,Shekel,1794,7
+2022-09-05,ACH,Swiss Franc,2673,11
+2022-09-05,ACH,UK Pound,2136,12
+2022-09-05,ACH,US Dollar,23874,155
+2022-09-05,ACH,Yen,1624,6
+2022-09-05,ACH,Yuan,3190,16
+2022-09-05,Bitcoin,Bitcoin,14141,7
+2022-09-05,Bitcoin,Euro,4,0
+2022-09-05,Bitcoin,Rupee,1,0
+2022-09-05,Bitcoin,Swiss Franc,1,0
+2022-09-05,Bitcoin,US Dollar,2,0
+2022-09-05,Cash,Australian Dollar,1441,1
+2022-09-05,Cash,Brazil Real,774,0
+2022-09-05,Cash,Canadian Dollar,1480,1
+2022-09-05,Cash,Euro,11969,3
+2022-09-05,Cash,Mexican Peso,1152,0
+2022-09-05,Cash,Ruble,1643,0
+2022-09-05,Cash,Rupee,2057,1
+2022-09-05,Cash,Saudi Riyal,1004,0
+2022-09-05,Cash,Shekel,2104,1
+2022-09-05,Cash,Swiss Franc,2508,0
+2022-09-05,Cash,UK Pound,1967,0
+2022-09-05,Cash,US Dollar,19767,5
+2022-09-05,Cash,Yen,1664,0
+2022-09-05,Cash,Yuan,2150,0
+2022-09-05,Cheque,Australian Dollar,5656,0
+2022-09-05,Cheque,Brazil Real,2884,1
+2022-09-05,Cheque,Canadian Dollar,5689,2
+2022-09-05,Cheque,Euro,47090,10
+2022-09-05,Cheque,Mexican Peso,4514,0
+2022-09-05,Cheque,Ruble,6318,3
+2022-09-05,Cheque,Rupee,7819,0
+2022-09-05,Cheque,Saudi Riyal,3703,0
+2022-09-05,Cheque,Shekel,7929,1
+2022-09-05,Cheque,Swiss Franc,9561,2
+2022-09-05,Cheque,UK Pound,7318,3
+2022-09-05,Cheque,US Dollar,75598,12
+2022-09-05,Cheque,Yen,6202,1
+2022-09-05,Cheque,Yuan,8301,4
+2022-09-05,Credit Card,Australian Dollar,4033,0
+2022-09-05,Credit Card,Brazil Real,2008,0
+2022-09-05,Credit Card,Canadian Dollar,4038,0
+2022-09-05,Credit Card,Euro,33701,3
+2022-09-05,Credit Card,Mexican Peso,3151,1
+2022-09-05,Credit Card,Ruble,4529,0
+2022-09-05,Credit Card,Rupee,5394,3
+2022-09-05,Credit Card,Saudi Riyal,2584,0
+2022-09-05,Credit Card,Shekel,5562,2
+2022-09-05,Credit Card,Swiss Franc,6795,1
+2022-09-05,Credit Card,UK Pound,5133,0
+2022-09-05,Credit Card,US Dollar,54101,10
+2022-09-05,Credit Card,Yen,4447,0
+2022-09-05,Credit Card,Yuan,5933,0
+2022-09-05,Wire,Australian Dollar,526,0
+2022-09-05,Wire,Bitcoin,3,0
+2022-09-05,Wire,Brazil Real,274,0
+2022-09-05,Wire,Canadian Dollar,506,0
+2022-09-05,Wire,Euro,4250,0
+2022-09-05,Wire,Mexican Peso,433,0
+2022-09-05,Wire,Ruble,597,0
+2022-09-05,Wire,Rupee,716,0
+2022-09-05,Wire,Saudi Riyal,381,0
+2022-09-05,Wire,Shekel,742,0
+2022-09-05,Wire,Swiss Franc,907,0
+2022-09-05,Wire,UK Pound,702,0
+2022-09-05,Wire,US Dollar,6966,0
+2022-09-05,Wire,Yen,571,0
+2022-09-05,Wire,Yuan,764,0
+2022-09-06,ACH,Australian Dollar,1400,7
+2022-09-06,ACH,Bitcoin,2,0
+2022-09-06,ACH,Brazil Real,728,2
+2022-09-06,ACH,Canadian Dollar,1735,19
+2022-09-06,ACH,Euro,13869,128
+2022-09-06,ACH,Mexican Peso,1108,8
+2022-09-06,ACH,Ruble,1589,15
+2022-09-06,ACH,Rupee,2150,19
+2022-09-06,ACH,Saudi Riyal,913,34
+2022-09-06,ACH,Shekel,2039,8
+2022-09-06,ACH,Swiss Franc,2386,18
+2022-09-06,ACH,UK Pound,2081,9
+2022-09-06,ACH,US Dollar,23099,172
+2022-09-06,ACH,Yen,1777,11
+2022-09-06,ACH,Yuan,3130,15
+2022-09-06,Bitcoin,Bitcoin,14070,8
+2022-09-06,Bitcoin,Euro,4,0
+2022-09-06,Bitcoin,Rupee,1,0
+2022-09-06,Bitcoin,Swiss Franc,1,0
+2022-09-06,Bitcoin,US Dollar,2,0
+2022-09-06,Cash,Australian Dollar,1441,0
+2022-09-06,Cash,Brazil Real,774,1
+2022-09-06,Cash,Canadian Dollar,1480,0
+2022-09-06,Cash,Euro,11968,1
+2022-09-06,Cash,Mexican Peso,1152,0
+2022-09-06,Cash,Ruble,1643,0
+2022-09-06,Cash,Rupee,2057,0
+2022-09-06,Cash,Saudi Riyal,1004,0
+2022-09-06,Cash,Shekel,2104,0
+2022-09-06,Cash,Swiss Franc,2508,1
+2022-09-06,Cash,UK Pound,1967,1
+2022-09-06,Cash,US Dollar,19767,2
+2022-09-06,Cash,Yen,1664,1
+2022-09-06,Cash,Yuan,2150,0
+2022-09-06,Cheque,Australian Dollar,5644,1
+2022-09-06,Cheque,Brazil Real,2888,1
+2022-09-06,Cheque,Canadian Dollar,5684,0
+2022-09-06,Cheque,Euro,47083,4
+2022-09-06,Cheque,Mexican Peso,4515,0
+2022-09-06,Cheque,Ruble,6311,1
+2022-09-06,Cheque,Rupee,7831,0
+2022-09-06,Cheque,Saudi Riyal,3704,2
+2022-09-06,Cheque,Shekel,7935,1
+2022-09-06,Cheque,Swiss Franc,9558,0
+2022-09-06,Cheque,UK Pound,7311,0
+2022-09-06,Cheque,US Dollar,75603,12
+2022-09-06,Cheque,Yen,6211,2
+2022-09-06,Cheque,Yuan,8299,0
+2022-09-06,Credit Card,Australian Dollar,4036,1
+2022-09-06,Credit Card,Brazil Real,2011,1
+2022-09-06,Credit Card,Canadian Dollar,4034,0
+2022-09-06,Credit Card,Euro,33708,4
+2022-09-06,Credit Card,Mexican Peso,3152,1
+2022-09-06,Credit Card,Ruble,4528,0
+2022-09-06,Credit Card,Rupee,5391,2
+2022-09-06,Credit Card,Saudi Riyal,2582,1
+2022-09-06,Credit Card,Shekel,5564,0
+2022-09-06,Credit Card,Swiss Franc,6795,2
+2022-09-06,Credit Card,UK Pound,5120,1
+2022-09-06,Credit Card,US Dollar,54117,14
+2022-09-06,Credit Card,Yen,4440,0
+2022-09-06,Credit Card,Yuan,5931,0
+2022-09-06,Wire,Australian Dollar,526,0
+2022-09-06,Wire,Bitcoin,4,0
+2022-09-06,Wire,Brazil Real,274,0
+2022-09-06,Wire,Canadian Dollar,506,0
+2022-09-06,Wire,Euro,4248,0
+2022-09-06,Wire,Mexican Peso,433,0
+2022-09-06,Wire,Ruble,597,0
+2022-09-06,Wire,Rupee,716,0
+2022-09-06,Wire,Saudi Riyal,381,0
+2022-09-06,Wire,Shekel,742,0
+2022-09-06,Wire,Swiss Franc,907,0
+2022-09-06,Wire,UK Pound,702,0
+2022-09-06,Wire,US Dollar,6969,0
+2022-09-06,Wire,Yen,571,0
+2022-09-06,Wire,Yuan,764,0
+2022-09-07,ACH,Australian Dollar,1339,11
+2022-09-07,ACH,Bitcoin,3,0
+2022-09-07,ACH,Brazil Real,821,3
+2022-09-07,ACH,Canadian Dollar,1736,8
+2022-09-07,ACH,Euro,13652,137
+2022-09-07,ACH,Mexican Peso,1147,10
+2022-09-07,ACH,Ruble,1514,8
+2022-09-07,ACH,Rupee,2219,14
+2022-09-07,ACH,Saudi Riyal,885,35
+2022-09-07,ACH,Shekel,1901,11
+2022-09-07,ACH,Swiss Franc,2865,17
+2022-09-07,ACH,UK Pound,2228,13
+2022-09-07,ACH,US Dollar,23219,136
+2022-09-07,ACH,Yen,1814,7
+2022-09-07,ACH,Yuan,3128,15
+2022-09-07,Bitcoin,Bitcoin,14288,3
+2022-09-07,Bitcoin,Euro,4,0
+2022-09-07,Bitcoin,Rupee,1,0
+2022-09-07,Bitcoin,Swiss Franc,1,0
+2022-09-07,Bitcoin,US Dollar,2,0
+2022-09-07,Cash,Australian Dollar,1441,0
+2022-09-07,Cash,Brazil Real,774,0
+2022-09-07,Cash,Canadian Dollar,1480,1
+2022-09-07,Cash,Euro,11968,4
+2022-09-07,Cash,Mexican Peso,1152,1
+2022-09-07,Cash,Ruble,1643,0
+2022-09-07,Cash,Rupee,2057,1
+2022-09-07,Cash,Saudi Riyal,1004,1
+2022-09-07,Cash,Shekel,2104,1
+2022-09-07,Cash,Swiss Franc,2508,0
+2022-09-07,Cash,UK Pound,1967,1
+2022-09-07,Cash,US Dollar,19767,2
+2022-09-07,Cash,Yen,1664,2
+2022-09-07,Cash,Yuan,2150,0
+2022-09-07,Cheque,Australian Dollar,5640,2
+2022-09-07,Cheque,Brazil Real,2884,0
+2022-09-07,Cheque,Canadian Dollar,5685,0
+2022-09-07,Cheque,Euro,47089,6
+2022-09-07,Cheque,Mexican Peso,4513,0
+2022-09-07,Cheque,Ruble,6310,1
+2022-09-07,Cheque,Rupee,7831,1
+2022-09-07,Cheque,Saudi Riyal,3704,0
+2022-09-07,Cheque,Shekel,7938,1
+2022-09-07,Cheque,Swiss Franc,9555,3
+2022-09-07,Cheque,UK Pound,7314,0
+2022-09-07,Cheque,US Dollar,75578,11
+2022-09-07,Cheque,Yen,6203,0
+2022-09-07,Cheque,Yuan,8305,4
+2022-09-07,Credit Card,Australian Dollar,4036,0
+2022-09-07,Credit Card,Brazil Real,2012,1
+2022-09-07,Credit Card,Canadian Dollar,4035,0
+2022-09-07,Credit Card,Euro,33686,5
+2022-09-07,Credit Card,Mexican Peso,3155,0
+2022-09-07,Credit Card,Ruble,4527,1
+2022-09-07,Credit Card,Rupee,5397,1
+2022-09-07,Credit Card,Saudi Riyal,2584,0
+2022-09-07,Credit Card,Shekel,5565,0
+2022-09-07,Credit Card,Swiss Franc,6788,0
+2022-09-07,Credit Card,UK Pound,5132,3
+2022-09-07,Credit Card,US Dollar,54123,14
+2022-09-07,Credit Card,Yen,4441,1
+2022-09-07,Credit Card,Yuan,5929,0
+2022-09-07,Wire,Australian Dollar,526,0
+2022-09-07,Wire,Bitcoin,3,0
+2022-09-07,Wire,Brazil Real,274,0
+2022-09-07,Wire,Canadian Dollar,507,0
+2022-09-07,Wire,Euro,4252,0
+2022-09-07,Wire,Mexican Peso,433,0
+2022-09-07,Wire,Ruble,597,0
+2022-09-07,Wire,Rupee,716,0
+2022-09-07,Wire,Saudi Riyal,381,0
+2022-09-07,Wire,Shekel,742,0
+2022-09-07,Wire,Swiss Franc,908,0
+2022-09-07,Wire,UK Pound,701,0
+2022-09-07,Wire,US Dollar,6974,0
+2022-09-07,Wire,Yen,571,0
+2022-09-07,Wire,Yuan,761,0
+2022-09-08,ACH,Australian Dollar,1429,14
+2022-09-08,ACH,Bitcoin,3,0
+2022-09-08,ACH,Brazil Real,716,4
+2022-09-08,ACH,Canadian Dollar,1635,8
+2022-09-08,ACH,Euro,13525,163
+2022-09-08,ACH,Mexican Peso,1156,6
+2022-09-08,ACH,Ruble,1746,12
+2022-09-08,ACH,Rupee,1954,11
+2022-09-08,ACH,Saudi Riyal,1002,27
+2022-09-08,ACH,Shekel,1952,6
+2022-09-08,ACH,Swiss Franc,2303,14
+2022-09-08,ACH,UK Pound,2086,7
+2022-09-08,ACH,US Dollar,23822,165
+2022-09-08,ACH,Yen,1796,16
+2022-09-08,ACH,Yuan,3314,12
+2022-09-08,Bitcoin,Bitcoin,14339,9
+2022-09-08,Bitcoin,Euro,4,0
+2022-09-08,Bitcoin,Rupee,1,0
+2022-09-08,Bitcoin,Swiss Franc,1,0
+2022-09-08,Bitcoin,US Dollar,2,0
+2022-09-08,Cash,Australian Dollar,1441,1
+2022-09-08,Cash,Brazil Real,774,0
+2022-09-08,Cash,Canadian Dollar,1480,2
+2022-09-08,Cash,Euro,11968,1
+2022-09-08,Cash,Mexican Peso,1152,0
+2022-09-08,Cash,Ruble,1643,0
+2022-09-08,Cash,Rupee,2057,1
+2022-09-08,Cash,Saudi Riyal,1004,2
+2022-09-08,Cash,Shekel,2104,0
+2022-09-08,Cash,Swiss Franc,2508,0
+2022-09-08,Cash,UK Pound,1967,0
+2022-09-08,Cash,US Dollar,19766,4
+2022-09-08,Cash,Yen,1664,0
+2022-09-08,Cash,Yuan,2150,0
+2022-09-08,Cheque,Australian Dollar,5641,1
+2022-09-08,Cheque,Brazil Real,2884,0
+2022-09-08,Cheque,Canadian Dollar,5682,0
+2022-09-08,Cheque,Euro,47103,8
+2022-09-08,Cheque,Mexican Peso,4516,2
+2022-09-08,Cheque,Ruble,6309,0
+2022-09-08,Cheque,Rupee,7829,1
+2022-09-08,Cheque,Saudi Riyal,3708,1
+2022-09-08,Cheque,Shekel,7928,0
+2022-09-08,Cheque,Swiss Franc,9551,0
+2022-09-08,Cheque,UK Pound,7317,1
+2022-09-08,Cheque,US Dollar,75586,11
+2022-09-08,Cheque,Yen,6202,3
+2022-09-08,Cheque,Yuan,8303,2
+2022-09-08,Credit Card,Australian Dollar,4034,1
+2022-09-08,Credit Card,Brazil Real,2008,0
+2022-09-08,Credit Card,Canadian Dollar,4038,2
+2022-09-08,Credit Card,Euro,33695,6
+2022-09-08,Credit Card,Mexican Peso,3156,1
+2022-09-08,Credit Card,Ruble,4527,0
+2022-09-08,Credit Card,Rupee,5398,1
+2022-09-08,Credit Card,Saudi Riyal,2584,1
+2022-09-08,Credit Card,Shekel,5559,0
+2022-09-08,Credit Card,Swiss Franc,6796,1
+2022-09-08,Credit Card,UK Pound,5132,1
+2022-09-08,Credit Card,US Dollar,54103,9
+2022-09-08,Credit Card,Yen,4446,1
+2022-09-08,Credit Card,Yuan,5931,0
+2022-09-08,Wire,Australian Dollar,526,0
+2022-09-08,Wire,Bitcoin,1,0
+2022-09-08,Wire,Brazil Real,274,0
+2022-09-08,Wire,Canadian Dollar,507,0
+2022-09-08,Wire,Euro,4246,0
+2022-09-08,Wire,Mexican Peso,433,0
+2022-09-08,Wire,Ruble,597,0
+2022-09-08,Wire,Rupee,717,0
+2022-09-08,Wire,Saudi Riyal,381,0
+2022-09-08,Wire,Shekel,742,0
+2022-09-08,Wire,Swiss Franc,906,0
+2022-09-08,Wire,UK Pound,704,0
+2022-09-08,Wire,US Dollar,6972,0
+2022-09-08,Wire,Yen,571,0
+2022-09-08,Wire,Yuan,766,0
+2022-09-09,ACH,Australian Dollar,2233,15
+2022-09-09,ACH,Bitcoin,4,0
+2022-09-09,ACH,Brazil Real,1392,1
+2022-09-09,ACH,Canadian Dollar,2498,6
+2022-09-09,ACH,Euro,20488,116
+2022-09-09,ACH,Mexican Peso,1825,11
+2022-09-09,ACH,Ruble,2502,7
+2022-09-09,ACH,Rupee,3556,10
+2022-09-09,ACH,Saudi Riyal,1435,37
+2022-09-09,ACH,Shekel,3145,9
+2022-09-09,ACH,Swiss Franc,3606,8
+2022-09-09,ACH,UK Pound,3367,10
+2022-09-09,ACH,US Dollar,35465,152
+2022-09-09,ACH,Yen,2725,14
+2022-09-09,ACH,Yuan,4543,22
+2022-09-09,Bitcoin,Bitcoin,18189,9
+2022-09-09,Bitcoin,Euro,4,0
+2022-09-09,Bitcoin,Rupee,1,0
+2022-09-09,Bitcoin,Swiss Franc,1,0
+2022-09-09,Bitcoin,US Dollar,3,0
+2022-09-09,Cash,Australian Dollar,1984,0
+2022-09-09,Cash,Brazil Real,1047,0
+2022-09-09,Cash,Canadian Dollar,2024,0
+2022-09-09,Cash,Euro,16609,3
+2022-09-09,Cash,Mexican Peso,1577,1
+2022-09-09,Cash,Ruble,2299,0
+2022-09-09,Cash,Rupee,2794,1
+2022-09-09,Cash,Saudi Riyal,1367,1
+2022-09-09,Cash,Shekel,2894,1
+2022-09-09,Cash,Swiss Franc,3452,0
+2022-09-09,Cash,UK Pound,2645,1
+2022-09-09,Cash,US Dollar,27499,5
+2022-09-09,Cash,Yen,2315,0
+2022-09-09,Cash,Yuan,2965,1
+2022-09-09,Cheque,Australian Dollar,7516,1
+2022-09-09,Cheque,Brazil Real,3907,0
+2022-09-09,Cheque,Canadian Dollar,7613,1
+2022-09-09,Cheque,Euro,63381,15
+2022-09-09,Cheque,Mexican Peso,6044,2
+2022-09-09,Cheque,Ruble,8607,0
+2022-09-09,Cheque,Rupee,10355,0
+2022-09-09,Cheque,Saudi Riyal,4947,2
+2022-09-09,Cheque,Shekel,10785,0
+2022-09-09,Cheque,Swiss Franc,12885,2
+2022-09-09,Cheque,UK Pound,9735,2
+2022-09-09,Cheque,US Dollar,102311,23
+2022-09-09,Cheque,Yen,8385,0
+2022-09-09,Cheque,Yuan,11103,0
+2022-09-09,Credit Card,Australian Dollar,5252,1
+2022-09-09,Credit Card,Brazil Real,2621,0
+2022-09-09,Credit Card,Canadian Dollar,5284,0
+2022-09-09,Credit Card,Euro,44175,9
+2022-09-09,Credit Card,Mexican Peso,4109,0
+2022-09-09,Credit Card,Ruble,5974,2
+2022-09-09,Credit Card,Rupee,7009,1
+2022-09-09,Credit Card,Saudi Riyal,3299,0
+2022-09-09,Credit Card,Shekel,7371,0
+2022-09-09,Credit Card,Swiss Franc,8970,0
+2022-09-09,Credit Card,UK Pound,6668,2
+2022-09-09,Credit Card,US Dollar,71174,9
+2022-09-09,Credit Card,Yen,5789,1
+2022-09-09,Credit Card,Yuan,7716,0
+2022-09-09,Wire,Australian Dollar,664,0
+2022-09-09,Wire,Bitcoin,2,0
+2022-09-09,Wire,Brazil Real,358,0
+2022-09-09,Wire,Canadian Dollar,650,0
+2022-09-09,Wire,Euro,5344,0
+2022-09-09,Wire,Mexican Peso,535,0
+2022-09-09,Wire,Ruble,751,0
+2022-09-09,Wire,Rupee,896,0
+2022-09-09,Wire,Saudi Riyal,468,0
+2022-09-09,Wire,Shekel,926,0
+2022-09-09,Wire,Swiss Franc,1106,0
+2022-09-09,Wire,UK Pound,863,0
+2022-09-09,Wire,US Dollar,8752,0
+2022-09-09,Wire,Yen,731,0
+2022-09-09,Wire,Yuan,983,0
+2022-09-10,ACH,Australian Dollar,713,10
+2022-09-10,ACH,Bitcoin,4,0
+2022-09-10,ACH,Brazil Real,399,8
+2022-09-10,ACH,Canadian Dollar,886,8
+2022-09-10,ACH,Euro,7216,107
+2022-09-10,ACH,Mexican Peso,574,7
+2022-09-10,ACH,Ruble,865,12
+2022-09-10,ACH,Rupee,1037,8
+2022-09-10,ACH,Saudi Riyal,529,37
+2022-09-10,ACH,Shekel,1116,7
+2022-09-10,ACH,Swiss Franc,1320,13
+2022-09-10,ACH,UK Pound,1106,6
+2022-09-10,ACH,US Dollar,12112,170
+2022-09-10,ACH,Yen,851,15
+2022-09-10,ACH,Yuan,1683,8
+2022-09-10,Bitcoin,Bitcoin,6126,1
+2022-09-10,Bitcoin,Euro,3,0
+2022-09-10,Bitcoin,Rupee,1,0
+2022-09-10,Bitcoin,US Dollar,1,0
+2022-09-10,Cash,Australian Dollar,535,0
+2022-09-10,Cash,Brazil Real,273,0
+2022-09-10,Cash,Canadian Dollar,560,0
+2022-09-10,Cash,Euro,4761,0
+2022-09-10,Cash,Mexican Peso,459,0
+2022-09-10,Cash,Ruble,673,0
+2022-09-10,Cash,Rupee,806,0
+2022-09-10,Cash,Saudi Riyal,397,1
+2022-09-10,Cash,Shekel,792,0
+2022-09-10,Cash,Swiss Franc,1022,1
+2022-09-10,Cash,UK Pound,801,1
+2022-09-10,Cash,US Dollar,7682,1
+2022-09-10,Cash,Yen,674,1
+2022-09-10,Cash,Yuan,831,0
+2022-09-10,Cheque,Australian Dollar,2249,0
+2022-09-10,Cheque,Brazil Real,1159,0
+2022-09-10,Cheque,Canadian Dollar,2281,0
+2022-09-10,Cheque,Euro,19000,2
+2022-09-10,Cheque,Mexican Peso,1826,1
+2022-09-10,Cheque,Ruble,2522,1
+2022-09-10,Cheque,Rupee,3065,0
+2022-09-10,Cheque,Saudi Riyal,1434,0
+2022-09-10,Cheque,Shekel,3050,0
+2022-09-10,Cheque,Swiss Franc,3820,3
+2022-09-10,Cheque,UK Pound,3033,1
+2022-09-10,Cheque,US Dollar,30147,4
+2022-09-10,Cheque,Yen,2498,0
+2022-09-10,Cheque,Yuan,3350,0
+2022-09-10,Credit Card,Australian Dollar,1860,0
+2022-09-10,Credit Card,Brazil Real,952,0
+2022-09-10,Credit Card,Canadian Dollar,1890,0
+2022-09-10,Credit Card,Euro,15559,3
+2022-09-10,Credit Card,Mexican Peso,1438,0
+2022-09-10,Credit Card,Ruble,2084,0
+2022-09-10,Credit Card,Rupee,2406,0
+2022-09-10,Credit Card,Saudi Riyal,1141,0
+2022-09-10,Credit Card,Shekel,2427,0
+2022-09-10,Credit Card,Swiss Franc,3129,0
+2022-09-10,Credit Card,UK Pound,2419,0
+2022-09-10,Credit Card,US Dollar,24716,4
+2022-09-10,Credit Card,Yen,2079,1
+2022-09-10,Credit Card,Yuan,2736,0
+2022-09-10,Wire,Australian Dollar,214,0
+2022-09-10,Wire,Bitcoin,2,0
+2022-09-10,Wire,Brazil Real,99,0
+2022-09-10,Wire,Canadian Dollar,207,0
+2022-09-10,Wire,Euro,1691,0
+2022-09-10,Wire,Mexican Peso,176,0
+2022-09-10,Wire,Ruble,236,0
+2022-09-10,Wire,Rupee,274,0
+2022-09-10,Wire,Saudi Riyal,158,0
+2022-09-10,Wire,Shekel,246,0
+2022-09-10,Wire,Swiss Franc,367,0
+2022-09-10,Wire,UK Pound,285,0
+2022-09-10,Wire,US Dollar,2759,0
+2022-09-10,Wire,Yen,242,0
+2022-09-10,Wire,Yuan,291,0
+2022-09-11,ACH,Australian Dollar,8,7
+2022-09-11,ACH,Bitcoin,1,0
+2022-09-11,ACH,Brazil Real,5,3
+2022-09-11,ACH,Canadian Dollar,11,4
+2022-09-11,ACH,Euro,100,60
+2022-09-11,ACH,Mexican Peso,8,8
+2022-09-11,ACH,Ruble,16,9
+2022-09-11,ACH,Rupee,19,10
+2022-09-11,ACH,Saudi Riyal,30,25
+2022-09-11,ACH,Shekel,1,1
+2022-09-11,ACH,Swiss Franc,7,3
+2022-09-11,ACH,UK Pound,10,2
+2022-09-11,ACH,US Dollar,147,88
+2022-09-11,ACH,Yen,13,7
+2022-09-11,ACH,Yuan,20,5
+2022-09-12,ACH,Australian Dollar,10,6
+2022-09-12,ACH,Brazil Real,8,5
+2022-09-12,ACH,Canadian Dollar,5,4
+2022-09-12,ACH,Euro,74,36
+2022-09-12,ACH,Mexican Peso,6,2
+2022-09-12,ACH,Ruble,5,2
+2022-09-12,ACH,Rupee,9,3
+2022-09-12,ACH,Saudi Riyal,19,18
+2022-09-12,ACH,Shekel,1,0
+2022-09-12,ACH,Swiss Franc,6,2
+2022-09-12,ACH,UK Pound,5,2
+2022-09-12,ACH,US Dollar,107,74
+2022-09-12,ACH,Yen,17,12
+2022-09-12,ACH,Yuan,9,4
+2022-09-13,ACH,Australian Dollar,6,3
+2022-09-13,ACH,Canadian Dollar,1,1
+2022-09-13,ACH,Euro,48,25
+2022-09-13,ACH,Mexican Peso,7,3
+2022-09-13,ACH,Ruble,4,1
+2022-09-13,ACH,Rupee,11,4
+2022-09-13,ACH,Saudi Riyal,12,11
+2022-09-13,ACH,Shekel,1,0
+2022-09-13,ACH,Swiss Franc,10,8
+2022-09-13,ACH,US Dollar,56,32
+2022-09-13,ACH,Yen,21,15
+2022-09-13,ACH,Yuan,7,3
+2022-09-14,ACH,Australian Dollar,1,0
+2022-09-14,ACH,Brazil Real,3,0
+2022-09-14,ACH,Canadian Dollar,4,2
+2022-09-14,ACH,Euro,25,17
+2022-09-14,ACH,Mexican Peso,5,1
+2022-09-14,ACH,Ruble,1,0
+2022-09-14,ACH,Saudi Riyal,4,4
+2022-09-14,ACH,Swiss Franc,20,17
+2022-09-14,ACH,UK Pound,3,1
+2022-09-14,ACH,US Dollar,51,27
+2022-09-14,ACH,Yen,3,0
+2022-09-14,ACH,Yuan,1,1
+2022-09-15,ACH,Australian Dollar,3,1
+2022-09-15,ACH,Canadian Dollar,1,1
+2022-09-15,ACH,Euro,9,6
+2022-09-15,ACH,Mexican Peso,1,0
+2022-09-15,ACH,Rupee,2,2
+2022-09-15,ACH,Saudi Riyal,6,5
+2022-09-15,ACH,UK Pound,1,1
+2022-09-15,ACH,US Dollar,17,8
+2022-09-15,ACH,Yen,4,2
+2022-09-15,ACH,Yuan,2,2
+2022-09-16,ACH,Australian Dollar,1,0
+2022-09-16,ACH,Euro,9,9
+2022-09-16,ACH,Mexican Peso,4,0
+2022-09-16,ACH,Ruble,2,2
+2022-09-16,ACH,Saudi Riyal,3,3
+2022-09-16,ACH,Shekel,2,2
+2022-09-16,ACH,UK Pound,2,2
+2022-09-16,ACH,US Dollar,20,8
+2022-09-16,ACH,Yen,3,0
+2022-09-17,ACH,Euro,6,6
+2022-09-17,ACH,Saudi Riyal,5,5
+2022-09-17,ACH,Swiss Franc,1,1
+2022-09-17,ACH,UK Pound,1,1
+2022-09-17,ACH,US Dollar,10,2
+2022-09-18,ACH,Euro,2,2
+2022-09-18,ACH,Saudi Riyal,1,1
+2022-09-18,ACH,US Dollar,8,5
