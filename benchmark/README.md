@@ -58,3 +58,5 @@ The script requires matching hashes before training. It checks the DDESONN resul
 [Network feature tests and matched Keras results](network.md)
 
 [Counterparty features and matched recall comparison](relationships.md)
+
+[Equal-budget tuning at a 70% validation precision target](payment.md)
