@@ -1,0 +1,7 @@
+duckdb==2.0.1
+networkx==3.7
+numpy==2.5.5
+scikit-learn==1.10.0
+kaggle==2.2.5
+six==1.17.0
+igraph==1.0.0

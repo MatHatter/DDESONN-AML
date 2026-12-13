@@ -22,3 +22,7 @@ artifacts/
 Rplots.pdf
 
 !tableau/Data/HI-Small_daily.csv
+
+!docs/metrics.csv
+!docs/validation.csv
+!docs/sensitivity.csv
