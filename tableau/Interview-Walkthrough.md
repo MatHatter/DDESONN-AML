@@ -42,3 +42,13 @@
 - **Explain the dollar difference** — Open 05 Financial exposure. The reference is always model 01. Correctly flagged and missed dollars add up to the same labeled total for every model.
 - **Demonstrate a single day** — Return to Compare two models. Select Custom and set both sliders to 9. Model 01 raised 403 alerts, caught 256 labeled payments and generated 147 false alerts. Restore Full test.
 - **Discuss published research** — Open 09 Research notes. The published test transactions were unconfirmed, so the scores cannot establish which approach is superior.
+
+### Optional financial demonstration
+
+Select Full test, A = 01 and B = 02. Click **Dollar recall**.
+
+“DDESONN flagged 68.78% of labeled payments across all currencies. Looking specifically at US dollars, it flagged $193.99 million out of $198.99 million, or 97.49%. That tells me how much labeled value we identified. It does not tell me what a bank recovered.”
+
+Point to September 9 in the $100K to under $1M row. “On this day we missed 69.10% of the labeled dollars in this range. A strong total can hide gaps.”
+
+Click **Review capacity**. “If investigators reviewed the highest-scoring 5% of payments, they would cover 98.99% of the labeled USD. That means 43,195 reviews compared with 1,442 at our original cutoff. I would check staffing capacity before recommending that trade-off.”

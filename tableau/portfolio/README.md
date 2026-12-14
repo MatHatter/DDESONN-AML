@@ -37,3 +37,21 @@ mkdir -p artifacts/tableau
 ```
 
 Intermediate workbooks stay under ignored artifacts/tableau. Desktop edits to the supplied file are preserved separately. The earlier comparison scripts and CSVs support the template build. Use the six portfolio CSVs for current reporting.
+
+## Dollar recall and review capacity
+
+Open **Compare two models**, then **Dollar recall** and **Review capacity**. All three share the model pair and test period. Only Custom reads the slider values. The historical calendar and full-period investigation examples keep their original scope.
+
+Dollar recall is correctly alerted labeled USD divided by total labeled USD in the selection. Count recall includes all currencies. Neither estimates money recovered. Each heatmap cell uses the payment amount at the time of the transaction, with inclusive lower bounds and exclusive upper bounds. A blank means no labeled dollars in that cell.
+
+The precision–recall curve groups tied scores at a common cutoff and displays a sample of the complete curve. The horizontal and vertical axes represent count recall and precision. The cumulative gains chart ranks all payments in the selected period by descending score, breaking ties by ascending transaction ID. A 5% workload rounds up to a whole payment. The ranking is retrospective, with no daily quota. Do not use the test curves to choose production cutoffs.
+
+To refresh from the repository root with the original score files, database and Python dependencies available, run these commands in order.
+
+```sh
+python tableau/portfolio/risk_data.py
+python tableau/portfolio/risk_views.py
+python tableau/portfolio/verify_dynamic.py
+```
+
+The packaged risk.csv contains one set of results per model and contiguous test window. Period = 100 × first September day + last September day. Filter to one period, model and chart before aggregating. Never sum across overlapping periods. The original scores and raw payments are not required to open the workbook.

@@ -8,10 +8,10 @@ folder=Path(__file__).resolve().parent
 with zipfile.ZipFile(folder.parent/'AML-Portfolio-Connected.twbx') as z:
     assert z.testzip() is None
     r=ET.fromstring(z.read('AML-Portfolio-Connected.twb'))
-    assert len(r.find('dashboards'))==13
+    assert len(r.find('dashboards'))==15
     assert r.find("dashboards/dashboard[@name='Presenter script']") is not None
     extracts=[k for k in z.namelist() if k.endswith('.csv')]
-    assert len(extracts)==6
+    assert len(extracts)==7
     for key in extracts:
         assert z.read(key)==(folder/'data'/Path(key).name).read_bytes(),key
 
@@ -73,3 +73,68 @@ for s,e,start,end,period in cases:
             count+=1
             if a==names[0] and b==names[1] and s==9 and e in [10,18]:print(s,e,got[:3],got[21:24])
 print(count,'checks')
+
+# Check every model and date range against the original posted daily figures.
+from collections import defaultdict
+from decimal import Decimal
+risk=defaultdict(lambda:defaultdict(list))
+for t in load('risk.csv'):
+    risk[t['Model'],int(t['Period'])][t['Chart']].append(t)
+assert len(risk)==880
+for (model,period),plots in risk.items():
+    start,end=divmod(period,100)
+    assert 9<=start<=end<=18
+    days=[x for x in daily if model==x['model'] and start<=int(x['day'])<=end]
+    def total(k):
+        return sum(Decimal(x[k]) for x in days)
+    n=int(total('transactions'))
+    target=total('usd_labeled')
+    caught=total('usd_caught')
+    def close(v,w):
+        assert isclose(float(v),float(w),abs_tol=1e-8),(v,w)
+    summary,=plots['Summary']
+    close(summary['Value'],caught/target)
+    close(summary['Share'],total('caught')/total('labeled'))
+    close(summary['Reviews'],total('alerts'))
+    close(summary['USD'],caught)
+    assert len(plots['Mix'])==2
+    for t in plots['Mix']:
+        close(t['Value'],(caught if t['Status']=='Detected' else target-caught)/target)
+    for x in days:
+        day=int(x['day'])
+        cells=[t for t in plots['Heat'] if int(t['Point'])==day]
+        assert len(cells)==5
+        close(sum(Decimal(t['USD']) for t in cells),x['usd_missed'])
+        for cell in cells:
+            if cell['Value']=='':assert Decimal(cell['USD'])==0
+            else:assert 0<=float(cell['Value'])<=1
+        trend,=[t for t in plots['Trend'] if int(t['Point'])==day]
+        close(trend['Value'],Decimal(x['usd_caught'])/Decimal(x['usd_labeled']))
+    five,=plots['Five']
+    assert int(five['Reviews'])==(n+19)//20
+    for kind in ('PR','Gain'):
+        points=plots[kind]
+        assert int(points[-1]['Reviews'])==n
+        close(points[-1]['Share'],1)
+        if kind=='PR':close(points[-1]['Value'],total('labeled')/n)
+        else:
+            close(points[-1]['Value'],1)
+            close(next(t['Value'] for t in points if t['Reviews']==five['Reviews']),five['Value'])
+        for i,t in enumerate(points):
+            assert 0<=float(t['Value'])<=1
+            if kind=='Gain':close(t['Value'],Decimal(t['USD'])/target)
+            if i:
+                prev=points[i-1]
+                assert int(prev['Reviews'])<int(t['Reviews'])
+                assert float(prev['Share'])<=float(t['Share'])
+                if kind=='Gain':assert float(prev['Value'])<=float(t['Value'])
+                else:assert float(prev['Cutoff'])>float(t['Cutoff'])
+for tab in ('Dollar recall','Review capacity'):
+    d=r.find(f"./dashboards/dashboard[@name='{tab}']")
+    assert {z.get('param') for z in d.iter('zone') if z.get('param')}=={'[Parameters].['+p+']' for p in ('Model A','Model B','Start day','End day','Test period')}
+    for zone in d.iter('zone'):
+        if not zone.get('name'):continue
+        sheet=r.find("./worksheets/worksheet[@name='"+zone.get('name')+"']")
+        f=sheet.find(".//column[@datatype='boolean']/calculation").get('formula')
+        assert '[Model '+zone.get('name')[0]+']' in f and '[Test period]' in f and '910' in f and '918' in f
+print('Verified risk views across',len(risk),'model periods')
