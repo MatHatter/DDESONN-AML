@@ -54,7 +54,7 @@ See the [research roadmap](docs/roadmap.md) and [data handling guide](data/READM
 
 ## Historical overview
 
-Open [AML-Overview.twb](tableau/AML-Overview.twb) in Tableau Desktop with its adjacent Data directory intact. Blue marks show historical observations. Orange and red are reserved for future review alerts and high-risk predictions. The included daily counts are aggregated from [IBM AML-World HI-Small](https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml). The connected portfolio also includes synthetic account identifiers for case review.
+Open [AML-Portfolio-Connected.twbx](tableau/AML-Portfolio-Connected.twbx) in Tableau Desktop. The packaged workbook includes its data. The included daily counts are aggregated from [IBM AML-World HI-Small](https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml). The connected portfolio also includes synthetic account identifiers for case review.
 
 See the [chronological experiment](docs/experiment.md) for eight DDESONN configurations, full validation and test metrics, and reproduction steps. The [recovery notes](docs/roadmap.md) describe the earlier session.
 

@@ -11,7 +11,7 @@ parser.add_argument("--best-only", action="store_true", help="Show the leading m
 args = parser.parse_args()
 
 folder = Path(__file__).resolve().parent
-root = ET.parse(folder.parent / "AML-Overview.twb").getroot()
+root = ET.parse(folder.parent / "overview-template.xml").getroot()
 data = list(csv.DictReader((folder / "model-daily.csv").open()))
 with (folder / "usd-daily.csv").open() as usd_file:
     usd = {(r["model"],r["date"]):r for r in csv.DictReader(usd_file)}
