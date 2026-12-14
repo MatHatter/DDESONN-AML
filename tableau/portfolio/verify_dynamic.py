@@ -135,6 +135,10 @@ for tab in ('Dollar recall','Review capacity'):
     for zone in d.iter('zone'):
         if not zone.get('name'):continue
         sheet=r.find("./worksheets/worksheet[@name='"+zone.get('name')+"']")
+        if zone.get('name').startswith('Pair '):
+            assert tab=='Dollar recall' and zone.get('name') in {f'Pair {m} {side}' for m in ('Review alerts','False alerts') for side in 'AB'}
+            assert sheet is not None
+            continue
         f=sheet.find(".//column[@datatype='boolean']/calculation").get('formula')
         assert '[Model '+zone.get('name')[0]+']' in f and '[Test period]' in f and '910' in f and '918' in f
 print('Verified risk views across',len(risk),'model periods')
@@ -159,3 +163,20 @@ for start,end,s,e,period in cases:
         dates=str(start) if start==end else f'{start}–{end}'
         assert line==f'Sep {dates}   |   Of {int(v[3])} alerts, {int(v[4])} matched laundering labels and {int(v[5])} were false alerts. The model missed {int(v[6])} labeled payments.', (line,dates,v)
 print(len(cases)*len(names),'executive checks')
+
+tabs=[w for w in r.find('windows') if w.get('class')=='dashboard']
+assert all(w.get('tab-color') for w in tabs)
+assert [w.get('name') for w in tabs[:2]]==['01 Executive overview','Dollar recall']
+for name in ('01 Executive overview','Dollar recall','Presenter script'):
+    zones=list(r.find(f"./dashboards/dashboard[@name='{name}']").iter('zone'))
+    for i,z in enumerate(zones):
+        for axis,span in [('x','w'),('y','h')]:
+            assert 0<=int(z.get(axis))<int(z.get(axis))+int(z.get(span))<=100000
+        for other in zones[:i]:
+            assert any(max(int(q.get(axis)) for q in (z,other))>=min(int(q.get(axis))+int(q.get(span)) for q in (z,other)) for axis,span in [('x','w'),('y','h')]),(name,z.attrib,other.attrib)
+for side in 'AB':
+    for metric in ['Daily dollar recall','Missed USD by payment size','USD composition']:
+        node=r.find(f"./worksheets/worksheet[@name='{side} • {metric}']")
+        assert node.find('.//encodings/text') is None
+        assert node.find(".//format[@attr='mark-labels-show']").get('value')=='false'
+print('Dashboard tabs, label settings and zone bounds verified')

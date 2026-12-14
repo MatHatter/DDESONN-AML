@@ -75,7 +75,7 @@ def tab(name,title,sub):
  d.append(copy(pair.find('datasources')));d.append(copy(dep));zones=add(d,'zones');uid(d)
  win=E.Element('window',name=name,**{'class':'dashboard'});windows.append(win)
  vp=add(win,'viewpoints');add(win,'active',id='-1');uid(win)
- note(title,2000,700,96000,4000,20,'#103558')
+ note(title,2000,500,96000,4000,19,'#103558')
  note(sub,2000,4650,96000,3600,11)
  for k,x,width in zip(chosen,[2000,26500,75500,87000,51500],[23300,23300,10800,11000,22800]):
   add(zones,'zone',id=len(zones)+1,x=x,w=width,y=8300,h=9850 if k=='Test period' else 7800,mode={'Start day':'slider','End day':'slider','Test period':'list'}.get(k,'compact'),param='[Parameters].['+k+']',type_v2='paramctrl')
@@ -106,36 +106,42 @@ def chart(side,kind,title,x,y,w,h,metric='Value'):
  def channel(tag,k):add(enc,tag,column=ref(k))
  rows=columns=''
  if kind=='Heat':
-  rows=ref('Band');columns=ref('Day');channel('color','Miss level');channel('text','Value');channel('tooltip','USD')
+  rows=ref('Band');columns=ref('Day');channel('color','Miss level');channel('tooltip','Value');channel('tooltip','USD')
  elif kind=='Mix':
   columns=ref('Dollar rate');channel('color','Status');channel('tooltip','USD')
  elif kind=='Trend':
-  rows=ref('Dollar rate');columns=ref('Day');channel('text','Value')
+  rows=ref('Dollar rate');columns=ref('Day');channel('tooltip','Value')
  elif kind in ('PR','Gain'):
   rows=ref('Precision rate' if kind=='PR' else 'Dollar rate');columns=ref('Recall rate' if kind=='PR' else 'Review share')
   channel('path','Point');channel('tooltip','Reviews');channel('tooltip','Cutoff' if kind=='PR' else 'USD')
  else:channel('text',metric)
  st=add(add(pane,'style'),'style-rule',element='mark')
  if kind not in ('Mix','Heat'):add(st,'format',attr='color',value='#007568' if side=='A' else '#43479D')
- if kind in ['Heat','Trend']:add(st,'format',attr='mark-labels-show',value='true')
+ if kind in ['Heat','Trend','Mix']:add(st,'format',attr='mark-labels-show',value='false')
  if kind=='Heat':add(st,'format',attr='size',value='1.5')
- add(st,'format',attr='font-size',value='9' if kind in ('Heat','Trend') else '14')
+ add(st,'format',attr='font-size',value='9' if kind in ('Heat','Trend') else '13')
  add(table,'rows').text=rows;add(table,'cols').text=columns;uid(node)
  add(zones,'zone',id=len(zones)+1,x=x,y=y,w=w,h=h,name=name,show_title='false')
  add(add(vp,'viewpoint',name=name),'zoom',type='entire-view')
  win=copy(find(r.find('windows'),'Selected model'));win.set('name',name);win.remove(win.find('simple-id'));uid(win);windows.append(win)
-tab('Dollar recall','How much laundering did each model flag?','Count recall covers all currencies. Dollar recall divides correctly flagged USD by all labeled laundering USD. These are simulated payments. Flagged amounts are not recovered funds.')
+tab('Dollar recall','Which model flagged more dollars, and how many reviews did it take?','Count recall covers all currencies. Dollar recall divides correctly flagged USD by all labeled laundering USD. These are simulated payments. Flagged amounts are not recovered funds.')
 for side,x in zip('AB',[2000,51000]):
  for j,(label,key) in enumerate([('Count recall','Share'),('Dollar recall','Value'),('USD detected','USD')]):
   offset=[0,13100,26500][j];width=[13000,13300,20100][j]
   note(side+'   '+label,x+offset,18400,width,3000,12,'#103558')
   chart(side,'Summary',label,x+offset,21400,width,3800,key)
  chart(side,'Mix','USD composition',x,29600,46800,8500)
- chart(side,'Trend','Daily dollar recall',x,42600,46800,17800)
-note('100% of labeled USD     •     Teal = detected     /     Red = missed     •     Hover for amounts. Each side uses the same dates.',2000,25900,96500,3400,12,'#103558')
-note('Daily dollar recall     •     A on the left, B on the right. A high percentage on a quiet day may reflect only a few payments.',2000,38900,95800,3500,12,'#103558')
+ for j,metric in enumerate(['Review alerts','False alerts']):
+  left=x+23600*j
+  name='Pair '+metric+' '+side
+  note(metric,left,38700,11900,4000,11,'#103558')
+  add(zones,'zone',id=len(zones)+1,x=left+11900,y=38300,w=10500,h=4650,name=name,show_title='false')
+  add(add(vp,'viewpoint',name=name),'zoom',type='entire-view')
+ chart(side,'Trend','Daily dollar recall',x,47400,46800,13000)
+note('Labeled USD     •     Teal = detected     /     Red = missed     •     Compare the red segments, then check the review workload below.',2000,25900,96500,3400,12,'#103558')
+note('Daily dollar recall     •     Hover for percentages. A quiet day may have only a few labeled payments.',2000,43600,95800,3500,12,'#103558')
 note('Where were dollars missed?     •     Select either model above. Each cell shows the share missed within that day and payment range.',2000,61400,96500,3400,12,'#103558')
-note('Teal = 0%     •     Pale yellow = under 25%     •     Orange = 25% to under 50%     •     Red = at least 50%     •     Blank = no labeled USD. Hover for missed dollars.',2000,64900,96000,3200)
+note('Teal = 0%     •     Pale yellow = under 25%     •     Orange = 25% to under 50%     •     Red = at least 50%     •     Gray = no labeled USD. Hover for details.',2000,64900,96000,3200)
 for side,y in zip('AB',[68400,83700]):
  note(side,1600,y+4000,2700,4500,16,'#103558')
  chart(side,'Heat','Missed USD by payment size',4300,y,93500,14800)
@@ -160,24 +166,52 @@ for tag in ['worksheet','dashboard','window','datasource']:
  s=re.sub(pattern,'',s,flags=re.S)
 for end,items in [('datasources',[src]),('worksheets',sheets),('dashboards',dashboards)]:
  s=s.replace('</'+end+'>',''.join(map(xml,items))+'</'+end+'>',1)
-pos=s.index("<window class='dashboard' name='08 Investigation'")
-s=s[:pos]+''.join(map(xml,windows))+s[pos:]
-if 'Optional financial demo' not in s:
- i=s.index("<dashboard name='Presenter script'")
- j=s.index('</dashboard>',i)
- t=s[i:j].replace("height='1080'","height='1296'")
- t=re.sub(r" (y|h)='(\d+)'",lambda m:f" {m[1]}='{round(int(m[2])*5/6)}'",t)
- zones=E.Element('zones')
- note('Optional financial demo   /   Full test, model 01 versus 02',2400,83400,95400,3400,14,'#075BA2')
- note('Click Dollar recall. “We caught 68.78% of labeled payments across currencies and 97.49% of the labeled US dollar value. Flagging money does not mean we recovered it.” Point to Sep 9 in the $100K to under $1M row. Model A missed 69.10% of those dollars.',2400,87000,95000,5700,11)
- note('Click Review capacity. “Reviewing the top 5% by score would cover 98.99% of labeled USD, but that would mean 43,195 reviews. Could the team handle that many?” Hover over a curve to explore other workloads.',2400,93100,95000,6200,11)
- for i2,o in enumerate(zones,101):o.set('id',str(i2))
- s=s[:i]+t.replace('</zones>',''.join(map(xml,zones))+'</zones>')+s[j:]
+pos=s.index('</window>',s.index('name="01 Executive overview"',s.index('<windows ')))+9
+s=s[:pos]+''.join(xml(w) for w in windows if w.get('class')=='dashboard')+s[pos:]
+s=s.replace('</windows>',''.join(xml(w) for w in windows if w.get('class')=='worksheet')+'</windows>',1)
+# Match the speaking notes to the two adjacent presentation tabs.
+def tab_color(match):
+ tag=match[0]
+ title=re.search(r""" name=['"]([^'"]+)""",tag)[1]
+ color='#2676BF' if title in ('01 Executive overview','Dollar recall') else '#008477' if title=='Presenter script' else '#A89DC3' if title[:2] in ('06','07','08') else '#95A9BE'
+ return re.sub(r""" tab-color=['"][^'"]+['"]""",'',tag)[:-1]+f' tab-color="{color}">'
+s=re.sub(r"""<window [^>]*class=['"]dashboard['"][^>]*>""",tab_color,s)
+s=re.sub('STEP [1-4] OF 4   +/   +','',s)
+s=s.replace('How much work would investigators receive?', 'How much laundering did we flag?')
+s=s.replace('How much laundering did we flag, and how many alerts did it take?', 'How many laundering dollars did we flag?')
+s=re.sub('Use the tabs below    /    Presenter script[^<]+','Next   /   Select the blue Dollar recall tab to compare missed dollars and false alerts. The teal tab contains the presenter script.',s)
+s=s.replace('Next, open 08 Investigation. Compare cases 5, 1 and 3 to see a correct alert, a false alert and a missed payment.','Open Dollar recall to compare the share of labeled dollars missed and the number of false alerts.')
+guide=find(r.find('dashboards'),'Presenter script')
+guide.find('size').attrib.update(minheight='830',maxheight='830',minwidth='1330',maxwidth='1330')
+zones=guide.find('zones')
+zones.clear()
+lines=[line.strip('# *') for line in (here.parent/'Interview-Walkthrough.md').read_text().splitlines() if line.strip()]
+assert len(lines)==14
+note(lines[1],2700,1800,94000,5000,12,'#007668')
+note(lines[0],2700,6800,94000,7300,22,'#103558')
+note(lines[2],2700,14700,94300,9200,12)
+for j,y in enumerate([25000,44900,64800]):
+ note(lines[3+j*3],2700,y,37000,5200,13,'#1664A5')
+ note(lines[4+j*3],2700,y+5400,36000,13800,11)
+ note(lines[5+j*3],40500,y,56500,19300,13,'#103558')
+note(lines[12],2700,85000,95000,4800,12,'#007668')
+note(lines[13],2700,90000,94500,9300,11)
+s=re.sub(r"""<dashboard name=['"]Presenter script['"]>.*?</dashboard>""",lambda _:xml(guide),s,flags=re.S)
+# Bring the two dollar totals up to the opening row beside missed USD and recall.
+def arrange(match):
+ node=E.fromstring(match[0])
+ by_id={int(z.get('id')):z for z in node.iter('zone')}
+ for y,row in [(28300,[29,25,34,27]),(40200,[21,36,11,15])]:
+  for j,key in enumerate(row):
+   for inc in (0,1):
+    by_id[key+inc].attrib.update(x=str(2300+24000*j),y=str(y+4100*inc))
+ return xml(node)
+s=re.sub(r'''<dashboard name=['"]01 Executive overview['"]>.*?</dashboard>''',arrange,s,flags=re.S)
 files[fname]=s.encode()
 files['Data/Data/risk.csv']=(here/'data/risk.csv').read_bytes()
 check=E.fromstring(s)
 assert len(check.find('dashboards'))==15
-assert len(check.find('worksheets'))==124+len(sheets)
+assert len(check.find('worksheets'))==127+len(sheets)
 with ZipFile(book.with_suffix('.tmp'),'w',ZIP_DEFLATED) as out:
  for k,v in files.items():out.writestr(k,v)
 book.with_suffix('.tmp').replace(book)
