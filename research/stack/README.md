@@ -1,0 +1,11 @@
+# Standalone baselines and an XGBoost score as a feature
+
+The standalone models use the same 97 inputs and transaction splits as the [tuning study](../tune97). Logistic regression and XGBoost fit the original 48,237 sampled rows with positive weight two. The autoencoder learns to reconstruct the 45,940 labeled-negative training rows with a 32–8–32 network. Its mean squared reconstruction error ranks unusual transactions. These are fixed baseline recipes. The autoencoder reached the 60-epoch limit before convergence.
+
+For stacking, each training day after September 3 gets a score from a tree fitted exclusively to earlier sampled training days. September 3 has no earlier eligible rows and receives a neutral standardized score of zero. The tree excludes the existing Isolation Forest score because it was fitted across the entire training period. The remaining inputs use historical features and the existing training-only affine scaling. Trees use the ordering of feature values. Validation and test scores use a tree fitted through September 7. Score scaling uses only the earlier-day predictions generated within the training split. Both neural models append exactly the same score to their unchanged 97 columns.
+
+The stacked models use both settings selected in the previous study, shared initial parameters within each framework pair, and three-seed ensembles. All thresholds maximize recall subject to 70% validation precision on 482,773 rows. A model with no qualifying nonempty alert set issues zero alerts. Test metrics cover all 863,900 rows. See the [standalone results](baselines.csv), [validation comparisons](compare-valid.csv) and [test comparisons](compare-test.csv).
+
+Run `bash research/stack/run.sh` from the repo root after the 97-feature tuning experiment. It uses the existing Python and R environments and installs the CPU XGBoost wheel under the experiment directory.
+
+XGBoost scored 66.76% test F1 and logistic regression scored 64.86%. The autoencoder had no qualifying validation cutoff and achieved 11.05% test average precision. Adding the tree score lowered DDESONN test F1 at both settings. It lifted Keras from 66.79% to 69.73% at 24 units and 0.125, while lowering performance at Keras's previous winning settings. These are retrospective comparisons on the existing test period.
