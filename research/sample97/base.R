@@ -1,0 +1,11 @@
+source("R/flow_inputs.R")
+z <- load_flow("train",1862302)
+m <- readRDS("benchmark/enhanced.rds")
+original <- matrix(readBin("artifacts/tune97/train.meta","double",48237*3),48237)
+i <- match(original[,1],z[,1])
+stopifnot(all(z[i,1:3]==original),sum(z[,3])==2297)
+set.seed(2026)
+extra <- sample(setdiff(which(z[,3]==0),i),40*2297)
+rows <- z[c(i,extra),]
+writeBin(as.double(rows[,1:3]),"artifacts/sample97/train.meta")
+writeBin(as.double(scale(rows[,m$cols],m$center,m$spread)),"artifacts/sample97/base.x")

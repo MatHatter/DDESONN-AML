@@ -1,0 +1,3 @@
+model,split,seed,epoch,threshold,tp,fp,fn,tn,precision,recall,f1,accuracy,specificity,false_positive_rate,average_precision,pr_auc,roc_auc
+multi-pna-eu,valid,42,3,inf,0,0,539,482234,,0.0,0.0,0.9988835332547595,1.0,0.0,0.059998685637141336,0.05959077232019715,0.9700904736330632
+multi-pna-eu,test,42,3,inf,0,0,1611,862289,,0.0,0.0,0.9981352008334298,1.0,0.0,0.07999356517203329,0.07981921217016594,0.9556106925339141

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AML model comparison</title>
+<style>
+:root{font:15px system-ui;color:#112b4a;background:#f4f7fb;--blue:#2162a5;--orange:#ad4b05;--red:#b52936;--border:#d9e3ed}
+*{box-sizing:border-box}body{margin:0}header{background:#0e2d50;color:white;padding:30px max(5vw,24px)}header p{margin:.4rem 0;color:#bcd4ee}h1{margin:0;font-size:2rem}main{max-width:1250px;margin:auto;padding:24px}section{background:white;border:1px solid var(--border);border-radius:12px;padding:20px;margin-bottom:16px}h2{font-size:1.12rem;margin:0 0 12px}p{line-height:1.55}.controls,.cards{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(205px,1fr))}label{display:block;font-weight:650}input,select{width:100%;margin-top:7px;padding:6px;accent-color:var(--blue);font:inherit}output{display:block;font-weight:650;margin-top:5px}.card{padding:12px;border-left:4px solid var(--blue);background:#f3f7fc;font-size:.87rem}.card strong{display:block;font-size:1.6rem;margin-top:4px}.orange{color:var(--orange);border-color:var(--orange)}.red{color:var(--red);border-color:var(--red)}.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:.9rem}.legend span{border-left:5px solid;padding-left:6px}.blue{color:var(--blue)}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap}th,td{padding:9px 10px;text-align:right;border-bottom:1px solid var(--border)}tr td:first-child,tr th:first-child{text-align:left}tbody tr.focus{background:#eaf2fb}caption{text-align:left;margin-bottom:8px}.muted,small{color:#526377}svg{width:100%;min-width:580px;height:auto}button{font:inherit;padding:6px 12px;background:white;border:1px solid var(--border);border-radius:6px;color:inherit;cursor:pointer}
+</style>
+<script src="data.js"></script>
+</head>
+<body>
+<header><p>FRAUD RISK TECHNOLOGY / PORTFOLIO</p><h1>AML model comparison</h1><p>IBM AML-World HI-Small · Out-of-time test · September 2022</p></header>
+<main>
+<section aria-label="Filters">
+<div class="controls">
+<label>Model <input id="model" type="range" min="0" step="1"><output id="modelLabel" for="model"></output></label>
+<label>From <input id="start" type="range" min="0" step="1"><output id="startLabel" for="start"></output></label>
+<label>Through <input id="end" type="range" min="0" step="1"><output id="endLabel" for="end"></output></label>
+<label>Compare DDESONN against <select id="reference"></select></label>
+</div>
+<p class="muted">Dates are inclusive. Slide through models to update the detection metrics and chart.</p>
+</section>
+<section>
+<h2>Detection performance</h2>
+<div id="cards" class="cards" aria-live="polite"></div>
+<p class="legend"><span class="blue">Historical labeled laundering</span><span class="orange">Model-generated review alerts</span><span class="red">Flagged transactions with a historical laundering label</span></p>
+<div class="scroll"><svg id="chart" viewBox="0 0 950 236" role="img" aria-label="Daily historical labels, review alerts and labeled laundering caught"></svg></div>
+</section>
+<section>
+<h2>Potential savings · scenario estimate</h2>
+<div class="controls">
+<label>Expected benefit per detected laundering transaction ($)<input id="benefit" type="number" min="0" step="1" value="500"></label>
+<label>Review cost per alert ($)<input id="cost" type="number" min="0" step="1" value="25"></label>
+</div>
+<p class="muted">Illustrative inputs. Net benefit equals labeled laundering caught × expected benefit, minus all review alerts × review cost. Daily averages include every calendar day in the selected window. The dataset does not measure losses avoided or actual savings.</p>
+<div id="savings" class="cards" aria-live="polite"></div>
+</section>
+<section>
+<h2>All model comparisons</h2>
+<div class="scroll"><table>
+<caption class="muted" id="range"></caption>
+<thead><tr><th scope="col">Model</th><th scope="col">Caught</th><th scope="col">Missed</th><th scope="col">False alerts</th><th scope="col">Precision</th><th scope="col">Recall</th><th scope="col">F1</th><th scope="col">Net/day</th><th scope="col">DDESONN Δ/day</th></tr></thead>
+<tbody id="rows"></tbody>
+</table></div>
+<p class="muted">DDESONN Δ compares the tuned 97-feature model with each row. A positive amount favors DDESONN. Configuration comparisons reuse the same test transactions.</p>
+</section>
+<small>Dataset provenance. We used the authors’ linked HI-Small file and tried to obtain their exact historical copy. Older downloads were unavailable. Our file’s laundering label rate differs from the paper’s, so we used the best available source and report comparisons on our verified test rows.</small>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const names = [...new Set(records.map(r=>r.model))];
+const dates = [...new Set(records.map(r=>r.date))].sort();
+const anchor = 'DDESONN · 97 tuned';
+const number = n => n.toLocaleString('en-US');
+const dollars = n => new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
+const percent = (n,d) => d ? (100*n/d).toFixed(2)+'%' : '—';
+const card = (label,value,color='') => `<div class="card ${color}">${label}<strong>${value}</strong></div>`;
+const dayLabel = iso => new Date(iso+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
+$('model').max=names.length-1;
+$('model').value=names.indexOf(anchor);
+$('start').max=$('end').max=dates.length-1;
+$('start').value=0;
+$('end').value=dates.length-1;
+for (const name of names.filter(n=>n!==anchor)) $('reference').add(new Option(name,name));
+$('reference').add(new Option('Average of other configurations','mean'));
+$('reference').value='Keras · 97 tuned';
+function update(event){
+  if (+$('start').value>+$('end').value){
+    if(event?.target.id==='start') $('end').value=$('start').value;
+    else $('start').value=$('end').value;
+  }
+  const days=dates.slice(+$('start').value,+$('end').value+1);
+  const chosen=names[+$('model').value];
+  const benefit=Math.max(0,+$('benefit').value||0);
+  const cost=Math.max(0,+$('cost').value||0);
+  $('modelLabel').textContent=chosen;
+  $('startLabel').textContent=dayLabel(days[0]);
+  $('endLabel').textContent=dayLabel(days.at(-1));
+  for(const [id,label] of [['model',chosen],['start',dayLabel(days[0])],['end',dayLabel(days.at(-1))]]) $(id).setAttribute('aria-valuetext',label);
+  const grouped=Object.fromEntries(names.map(name=>[name,records.filter(r=>r.model===name&&days.includes(r.date))]));
+  const stats=Object.fromEntries(names.map(name=>{
+    const s={};
+    for(const field of ['transactions','labeled','caught','alerts','false_alerts']) s[field]=grouped[name].reduce((a,r)=>a+r[field],0);
+    s.net=s.caught*benefit-s.alerts*cost;
+    return [name,s];
+  }));
+  const s=stats[chosen];
+  $('cards').innerHTML=card('Historical labeled laundering',number(s.labeled))+card('Review alerts',number(s.alerts),'orange')+
+    card('Labeled laundering caught',number(s.caught),'red')+card('Precision',percent(s.caught,s.alerts))+
+    card('Recall',percent(s.caught,s.labeled))+card('F1',percent(2*s.caught,s.labeled+s.alerts));
+  const ref=$('reference').value;
+  const base=ref==='mean'?names.filter(n=>n!==anchor).reduce((a,n)=>a+stats[n].net,0)/(names.length-1):stats[ref].net;
+  const delta=stats[anchor].net-base;
+  $('savings').innerHTML=card('Selected model net/day',dollars(s.net/days.length))+
+    card('Tuned DDESONN net/day',dollars(stats[anchor].net/days.length))+
+    card('DDESONN difference/day',dollars(delta/days.length))+
+    card('DDESONN difference over window',dollars(delta));
+  $('range').textContent=dayLabel(days[0])+' – '+dayLabel(days.at(-1))+' · '+number(s.transactions)+' test transactions';
+  $('rows').innerHTML=names.map(name=>{
+    const v=stats[name];
+    return `<tr class="${name===chosen?'focus':''}"><td>${name}</td><td>${number(v.caught)}</td><td>${number(v.labeled-v.caught)}</td><td>${number(v.false_alerts)}</td><td>${percent(v.caught,v.alerts)}</td><td>${percent(v.caught,v.labeled)}</td><td>${percent(2*v.caught,v.labeled+v.alerts)}</td><td>${dollars(v.net/days.length)}</td><td>${dollars((stats[anchor].net-v.net)/days.length)}</td></tr>`;
+  }).join('');
+  const daily=grouped[chosen];
+  const max=Math.max(1,...daily.flatMap(r=>[r.labeled,r.alerts]));
+  const step=870/daily.length;
+  const width=Math.min(26,(step-8)/3);
+  $('chart').innerHTML=`<path d="M55 19V198H929" fill="none" stroke="#b3c1d0"/><text x="48" y="25" text-anchor="end" fill="#526377" font-size="13">${number(max)}</text><text x="48" y="201" text-anchor="end" fill="#526377" font-size="13">0</text>`+
+    daily.map((r,i)=>{
+      const center=55+step*(i+.5);
+      return ['labeled','alerts','caught'].map((key,j)=>{
+        const h=174*r[key]/max;
+        return `<rect x="${center+(j-1.5)*width}" y="${198-h}" width="${width-2}" height="${h}" fill="${['#2162a5','#ad4b05','#b52936'][j]}"><title>${dayLabel(r.date)} · ${key} · ${number(r[key])}</title></rect>`;
+      }).join('')+`<text x="${center}" y="223" text-anchor="middle" fill="#526377" font-size="13">${dayLabel(r.date)}</text>`;
+    }).join('');
+}
+document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',update));
+update();
+</script>
+</body>
+</html>
