@@ -1,6 +1,6 @@
 # Connected AML portfolio
 
-Open [the packaged Tableau workbook](../AML-Portfolio-Connected.twbx) in Tableau Desktop. The workbook is the supplied Desktop version, including its embedded data. The six files in [data](data) are exact copies for review. Editing a copy in Git does not refresh a packaged workbook.
+Open [the packaged Tableau workbook](../AML-Portfolio-Connected.twbx) in Tableau Desktop. The workbook is the supplied Desktop version, including its embedded data. The seven files in [data](data) are exact copies for review. Editing a copy in Git does not refresh a packaged workbook.
 
 ## Follow a payment into the dashboard
 
@@ -36,4 +36,22 @@ mkdir -p artifacts/tableau
 .venv/bin/python tableau/portfolio/connected.py
 ```
 
-Intermediate workbooks stay under ignored artifacts/tableau. Desktop edits to the supplied file are preserved separately. The earlier comparison scripts and CSVs support the template build. Use the six portfolio CSVs for current reporting.
+Intermediate workbooks stay under ignored artifacts/tableau. Desktop edits to the supplied file are preserved separately. The earlier comparison scripts and CSVs support the template build. Use the seven portfolio CSVs for current reporting.
+
+## Dollar recall and review capacity
+
+Open **Financial Impact**, **Heat Map** and **Model Comparison** to explore the selected test period. The executive summary always shows September 9–18. See the [walkthrough](../Interview-Walkthrough.md).
+
+Dollar recall is correctly alerted labeled USD divided by total labeled USD in the selection. Count recall includes all currencies. Neither estimates money recovered. Each heatmap cell uses the payment amount at the time of the transaction, with inclusive lower bounds and exclusive upper bounds. A blank means no labeled dollars in that cell.
+
+The precision–recall curve groups tied scores at a common cutoff and displays a sample of the complete curve. The horizontal and vertical axes represent count recall and precision. The cumulative gains chart ranks all payments in the selected period by descending score, breaking ties by ascending transaction ID. A 5% workload rounds up to a whole payment. The ranking is retrospective, with no daily quota. Do not use the test curves to choose production cutoffs.
+
+The original scripts below build an earlier layout. Run them only in a separate checkout. To check the current six-tab workbook, run only the final verification command.
+
+```sh
+python tableau/portfolio/risk_data.py
+python tableau/portfolio/risk_views.py
+python tableau/portfolio/verify_dynamic.py
+```
+
+The packaged risk.csv contains one set of results per model and contiguous test window. Period = 100 × first September day + last September day. Filter to one period, model and chart before aggregating. Never sum across overlapping periods. The original scores and raw payments are not required to open the workbook.
