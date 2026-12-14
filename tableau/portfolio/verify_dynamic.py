@@ -8,7 +8,8 @@ folder=Path(__file__).resolve().parent
 with zipfile.ZipFile(folder.parent/'AML-Portfolio-Connected.twbx') as z:
     assert z.testzip() is None
     r=ET.fromstring(z.read('AML-Portfolio-Connected.twb'))
-    assert len(r.find('dashboards'))==12
+    assert len(r.find('dashboards'))==13
+    assert r.find("dashboards/dashboard[@name='Presenter script']") is not None
     extracts=[k for k in z.namelist() if k.endswith('.csv')]
     assert len(extracts)==6
     for key in extracts:
