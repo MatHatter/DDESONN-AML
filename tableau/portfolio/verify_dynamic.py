@@ -44,6 +44,7 @@ for col in r.find("datasources/datasource[@name='comparison']"):
     f=col.find('calculation').get('formula')
     for key,token in zip(['Model A','Model B','Start day','End day'],[':a',':b',':s',':e']):
         f=f.replace('[Parameters].['+key+']',token)
+    f=f.replace('[Parameters].[Test period]',':period').replace('"',"'")
     formulas[col.get('name')]=f.replace('IF ','CASE WHEN ')
 # Tableau Desktop may reorder the columns when saving a packaged workbook.
 measures=['F1','Precision','Recall','Review alerts','Detected','False alerts','Missed',
@@ -57,11 +58,13 @@ def values(m,s,e):
     c,a,l,u,v=[sum(float(d[k]) for d in part) for k in ['caught','alerts','labeled','usd_caught','usd_missed']]
     return [2*c/(a+l), c/a if a else None,c/l,a,c,a-c,l-c,u,v,u/(e-s+1)]
 count=0
-for s,e in combinations_with_replacement(range(9,19),2):
+cases=[(s,e,s,e,'Custom · use sliders') for s,e in combinations_with_replacement(range(9,19),2)]
+cases.extend([(9,10,12,14,'Regular activity · Sep 9–10'),(9,18,11,12,'Full test · Sep 9–18'),(9,10,10,9,'Custom · use sliders')])
+for s,e,start,end,period in cases:
     vals={m:values(m,s,e) for m in names}
     for a in names:
         for b in names:
-            got=db.execute(query,dict(a=a,b=b,s=s,e=e)).fetchone()
+            got=db.execute(query,dict(a=a,b=b,s=start,e=end,period=period)).fetchone()
             expect=[]
             for i,(x,y) in enumerate(zip(vals[a],vals[b])):
                 expect.extend([x,y,None if None in (x,y) else (x-y)*(100 if i<3 else 1)])
