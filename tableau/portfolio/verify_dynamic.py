@@ -8,8 +8,8 @@ folder=Path(__file__).resolve().parent
 with zipfile.ZipFile(folder.parent/'AML-Portfolio-Connected.twbx') as z:
     assert z.testzip() is None
     r=ET.fromstring(z.read('AML-Portfolio-Connected.twb'))
-    assert len(r.find('dashboards'))==15
-    assert r.find("dashboards/dashboard[@name='Presenter script']") is not None
+    expected_tabs=['AML Overview','September Calendar','Financial Impact','Heat Map','Executive Summary','Model Comparison']
+    assert [d.get('name') for d in r.find('dashboards')]==expected_tabs
     extracts=[k for k in z.namelist() if k.endswith('.csv')]
     assert len(extracts)==7
     for key in extracts:
@@ -129,66 +129,38 @@ for (model,period),plots in risk.items():
                 assert float(prev['Share'])<=float(t['Share'])
                 if kind=='Gain':assert float(prev['Value'])<=float(t['Value'])
                 else:assert float(prev['Cutoff'])>float(t['Cutoff'])
-for tab in ('Dollar recall','Review capacity'):
+for tab in ('Financial Impact','Heat Map','Model Comparison'):
     d=r.find(f"./dashboards/dashboard[@name='{tab}']")
-    assert {z.get('param') for z in d.iter('zone') if z.get('param')}=={'[Parameters].['+p+']' for p in ('Model A','Model B','Start day','End day','Test period')}
-    for zone in d.iter('zone'):
-        if not zone.get('name'):continue
-        sheet=r.find("./worksheets/worksheet[@name='"+zone.get('name')+"']")
-        if zone.get('name').startswith('Pair '):
-            assert tab=='Dollar recall' and zone.get('name') in {f'Pair {m} {side}' for m in ('Review alerts','False alerts') for side in 'AB'}
-            assert sheet is not None
-            continue
-        f=sheet.find(".//column[@datatype='boolean']/calculation").get('formula')
-        assert '[Model '+zone.get('name')[0]+']' in f and '[Test period]' in f and '910' in f and '918' in f
+    assert {z.get('param') for z in d.iter('zone') if z.get('param')}=={'[Parameters].['+p+']' for p in ('Start day','End day','Test period')}
 print('Verified risk views across',len(risk),'model periods')
-
-# Execute the executive measures and narrative against the saved daily table.
-db.create_function('STR',1,str)
-db.create_function('INT',1,int)
-executive=[]
-for key in ('Dollar recall KPI','USD per alert KPI','Selected review summary'):
-    source=r.find(f"./datasources/datasource[@name='comparison']/column[@name='[{key}]']/calculation")
-    formula=source.get('formula')
-    assert formula==r.find(f"./worksheets/worksheet[@name='{key}']//column[@name='[{key}]']/calculation").get('formula')
-    for param,var in [('Model A',':a'),('Start day',':s'),('End day',':e'),('Test period',':period')]:
-        formula=formula.replace('[Parameters].['+param+']',var)
-    executive.append(formula.replace('IF ','CASE WHEN ').replace('"',"'").replace('+',' || '))
-for start,end,s,e,period in cases:
-    for model in names:
-        v=values(model,start,end)
-        share,per_alert,line=db.execute('select '+','.join(executive)+' from t where model=:a',dict(a=model,s=s,e=e,period=period)).fetchone()
-        close(share,v[7]/(v[7]+v[8]))
-        close(per_alert,v[7]/v[3])
-        dates=str(start) if start==end else f'{start}–{end}'
-        assert line==f'Sep {dates}   |   Of {int(v[3])} alerts, {int(v[4])} matched laundering labels and {int(v[5])} were false alerts. The model missed {int(v[6])} labeled payments.', (line,dates,v)
-print(len(cases)*len(names),'executive checks')
 
 tabs=[w for w in r.find('windows') if w.get('class')=='dashboard']
 assert all(w.get('tab-color') for w in tabs)
-assert [w.get('name') for w in tabs[:2]]==['01 Executive overview','Dollar recall']
-for name in ('01 Executive overview','Dollar recall','Presenter script'):
+assert [w.get('name') for w in tabs]==expected_tabs
+for name in ('AML Overview','Financial Impact','Executive Summary'):
     zones=list(r.find(f"./dashboards/dashboard[@name='{name}']").iter('zone'))
     for i,z in enumerate(zones):
         for axis,span in [('x','w'),('y','h')]:
             assert 0<=int(z.get(axis))<int(z.get(axis))+int(z.get(span))<=100000
         for other in zones[:i]:
             assert any(max(int(q.get(axis)) for q in (z,other))>=min(int(q.get(axis))+int(q.get(span)) for q in (z,other)) for axis,span in [('x','w'),('y','h')]),(name,z.attrib,other.attrib)
+for d in r.find('dashboards'):
+    for z in d.iter('zone'):
+        if z.get('name'):
+            assert r.find("./worksheets/worksheet[@name='"+z.get('name')+"']") is not None
 for side in 'AB':
-    for metric in ['Daily dollar recall','Missed USD by payment size','USD composition']:
-        node=r.find(f"./worksheets/worksheet[@name='{side} • {metric}']")
-        assert node.find('.//encodings/text') is None
-        assert node.find(".//format[@attr='mark-labels-show']").get('value')=='false'
-print('Dashboard tabs, label settings and zone bounds verified')
+    heat=r.find(f"./worksheets/worksheet[@name='{side} • Missed USD by payment size']")
+    assert 'Laundering dollars detected' in heat.find('.//encodings/text').get('column')
+    assert heat.find(".//column[@name='[Laundering dollars detected]']/calculation").get('formula')=='1 - [Value]'
 support=r.findall("./windows/window[@class='worksheet']")
-assert len(support)==len(r.find('worksheets'))==149
-assert all(w.get('hidden')=='true' and w.get('tab-color')=='#30C9BF' for w in support)
-assert len(tabs)==15 and all(w.get('hidden')!='true' for w in tabs)
-overview=r.find("./dashboards/dashboard[@name='01 Executive overview']")
-assert {t.get('fontcolor') for t in overview.iter('run')}=={'#183B59'}
-for z in overview.iter('zone'):
-    if z.get('name'):
-        sheet=r.find("./worksheets/worksheet[@name='"+z.get('name')+"']")
-        color=sheet.find(".//format[@attr='color']").get('value')
-        assert color==('#00766D' if z.get('name') in ('Summary USD detected','Dollar recall KPI') else '#183B59')
-print('Verified visibility, worksheet tab colors and overview palette')
+assert len(support)==len(r.find('worksheets'))
+assert all(w.get('hidden')=='true' for w in support)
+a,b=[values(m,9,18) for m in names[:2]]
+for key,expected_value in zip(['USD detected','Dollar recall','Additional USD','Extra false alerts','F1 score'],
+                              [a[7],a[7]/(a[7]+a[8]),a[7]-b[7],a[5]-b[5],a[0]]):
+    name='Full test • '+key
+    formula=r.find(f"./datasources/datasource[@name='comparison']/column[@name='[{name}]']/calculation").get('formula')
+    assert formula==r.find(f"./worksheets/worksheet[@name='{name}']//column[@name='[{name}]']/calculation").get('formula')
+    sql=formula.replace('IF ','CASE WHEN ').replace('"',"'")
+    close(db.execute('select '+sql+' from t').fetchone()[0],expected_value)
+print('Verified six dashboards and five full-test measures')

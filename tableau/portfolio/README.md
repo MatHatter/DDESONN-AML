@@ -1,6 +1,6 @@
 # Connected AML portfolio
 
-Open [the packaged Tableau workbook](../AML-Portfolio-Connected.twbx) in Tableau Desktop. The workbook is the supplied Desktop version, including its embedded data. The six files in [data](data) are exact copies for review. Editing a copy in Git does not refresh a packaged workbook.
+Open [the packaged Tableau workbook](../AML-Portfolio-Connected.twbx) in Tableau Desktop. The workbook is the supplied Desktop version, including its embedded data. The seven files in [data](data) are exact copies for review. Editing a copy in Git does not refresh a packaged workbook.
 
 ## Follow a payment into the dashboard
 
@@ -36,17 +36,17 @@ mkdir -p artifacts/tableau
 .venv/bin/python tableau/portfolio/connected.py
 ```
 
-Intermediate workbooks stay under ignored artifacts/tableau. Desktop edits to the supplied file are preserved separately. The earlier comparison scripts and CSVs support the template build. Use the six portfolio CSVs for current reporting.
+Intermediate workbooks stay under ignored artifacts/tableau. Desktop edits to the supplied file are preserved separately. The earlier comparison scripts and CSVs support the template build. Use the seven portfolio CSVs for current reporting.
 
 ## Dollar recall and review capacity
 
-Open **Compare two models**, then **Dollar recall** and **Review capacity**. All three share the model pair and test period. Only Custom reads the slider values. The historical calendar and full-period investigation examples keep their original scope.
+Open **Financial Impact**, **Heat Map** and **Model Comparison** to explore the selected test period. The executive summary always shows September 9–18. See the [walkthrough](../Interview-Walkthrough.md).
 
 Dollar recall is correctly alerted labeled USD divided by total labeled USD in the selection. Count recall includes all currencies. Neither estimates money recovered. Each heatmap cell uses the payment amount at the time of the transaction, with inclusive lower bounds and exclusive upper bounds. A blank means no labeled dollars in that cell.
 
 The precision–recall curve groups tied scores at a common cutoff and displays a sample of the complete curve. The horizontal and vertical axes represent count recall and precision. The cumulative gains chart ranks all payments in the selected period by descending score, breaking ties by ascending transaction ID. A 5% workload rounds up to a whole payment. The ranking is retrospective, with no daily quota. Do not use the test curves to choose production cutoffs.
 
-To refresh from the repository root with the original score files, database and Python dependencies available, run these commands in order.
+The original scripts below build an earlier layout. Run them only in a separate checkout. To check the current six-tab workbook, run only the final verification command.
 
 ```sh
 python tableau/portfolio/risk_data.py
