@@ -180,3 +180,15 @@ for side in 'AB':
         assert node.find('.//encodings/text') is None
         assert node.find(".//format[@attr='mark-labels-show']").get('value')=='false'
 print('Dashboard tabs, label settings and zone bounds verified')
+support=r.findall("./windows/window[@class='worksheet']")
+assert len(support)==len(r.find('worksheets'))==149
+assert all(w.get('hidden')=='true' and w.get('tab-color')=='#30C9BF' for w in support)
+assert len(tabs)==15 and all(w.get('hidden')!='true' for w in tabs)
+overview=r.find("./dashboards/dashboard[@name='01 Executive overview']")
+assert {t.get('fontcolor') for t in overview.iter('run')}=={'#183B59'}
+for z in overview.iter('zone'):
+    if z.get('name'):
+        sheet=r.find("./worksheets/worksheet[@name='"+z.get('name')+"']")
+        color=sheet.find(".//format[@attr='color']").get('value')
+        assert color==('#00766D' if z.get('name') in ('Summary USD detected','Dollar recall KPI') else '#183B59')
+print('Verified visibility, worksheet tab colors and overview palette')

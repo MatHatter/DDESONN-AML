@@ -207,6 +207,21 @@ def arrange(match):
     by_id[key+inc].attrib.update(x=str(2300+24000*j),y=str(y+4100*inc))
  return xml(node)
 s=re.sub(r'''<dashboard name=['"]01 Executive overview['"]>.*?</dashboard>''',arrange,s,flags=re.S)
+# Hide support tabs without deleting the worksheets used by dashboards.
+def support_tab(match):
+ tag=re.sub(r""" (?:hidden|tab-color)=['"][^'"]*['"]""",'',match[0])
+ return tag[:-1]+' hidden="true" tab-color="#30C9BF">'
+s=re.sub(r"""<window [^>]*class=['"]worksheet['"][^>]*>""",support_tab,s)
+navy,accent='#183B59','#00766D'
+executive=find(r.find('dashboards'),'01 Executive overview')
+summary_names={z.get('name') for z in executive.iter('zone') if z.get('name')}
+def quiet_sheet(m):
+ if m[1] not in summary_names:return m[0]
+ color=accent if m[1] in ('Summary USD detected','Dollar recall KPI') else navy
+ return re.sub(r"""(attr=['"]color['"] value=['"])#[0-9A-Fa-f]{6}""",lambda t:t[1]+color,m[0])
+s=re.sub(r"""<worksheet name=['"]([^'"]+)['"]>.*?</worksheet>""",quiet_sheet,s,flags=re.S)
+s=re.sub(r"""<dashboard name=['"]01 Executive overview['"]>.*?</dashboard>""",
+         lambda m:re.sub(r"""fontcolor=['"]#[0-9a-fA-F]{6}['"]""",'fontcolor="'+navy+'"',m[0]),s,flags=re.S)
 files[fname]=s.encode()
 files['Data/Data/risk.csv']=(here/'data/risk.csv').read_bytes()
 check=E.fromstring(s)
