@@ -4,9 +4,11 @@
 
 ### 1 · 01 Executive overview | 25 seconds
 
-**Point to Review alerts, Detected and False alerts.**
+**Select 01 DDESONN + Logistic and Full test. Point to Count recall, Dollar recall, USD missed and USD detected per alert.**
 
-“I built this portfolio project to answer a question for an investigations team. How many suspicious payments can we catch without giving the team more alerts than it can review? Across the full test, this model raised 1,442 alerts. Of those, 1,108 matched laundering labels and 334 were false alerts. It also missed 503 labeled payments.”
+“I built this project to answer a question for investigators. How much laundering could we flag with a limited review team? In the September 9–18 test, we caught 68.78% of labeled payments across all currencies. Looking only at US dollar payments, we flagged 97.49% of labeled value. That still left $5 million undetected.”
+
+**Point to the alert summary.** “The team would receive 1,442 alerts, including 334 false alerts. That works out to roughly $134,527 in correctly flagged USD per alert. We don’t know what a bank would actually recover.”
 
 ### 2 · September calendar | 20 seconds
 
@@ -25,6 +27,8 @@
 “Now we’re looking at September 9 and 10, which contain almost all the test payments. The same models scored 57.83% and 58.18%. Keras was slightly ahead on F1, but DDESONN flagged about $8.77 million more per day in correctly identified US dollar payments. We don’t know how much money a bank could have recovered.”
 
 **Click Full test again.** The daily difference returns to $1.76 million. The full period adds eight low-volume days. Neither average is a forecast.
+
+**For a longer demo**, visit Dollar recall and Review capacity before opening case 5. Use the optional lines below.
 
 ### 4 · 08 Investigation | 30 seconds
 

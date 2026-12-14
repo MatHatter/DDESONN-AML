@@ -138,3 +138,24 @@ for tab in ('Dollar recall','Review capacity'):
         f=sheet.find(".//column[@datatype='boolean']/calculation").get('formula')
         assert '[Model '+zone.get('name')[0]+']' in f and '[Test period]' in f and '910' in f and '918' in f
 print('Verified risk views across',len(risk),'model periods')
+
+# Execute the executive measures and narrative against the saved daily table.
+db.create_function('STR',1,str)
+db.create_function('INT',1,int)
+executive=[]
+for key in ('Dollar recall KPI','USD per alert KPI','Selected review summary'):
+    source=r.find(f"./datasources/datasource[@name='comparison']/column[@name='[{key}]']/calculation")
+    formula=source.get('formula')
+    assert formula==r.find(f"./worksheets/worksheet[@name='{key}']//column[@name='[{key}]']/calculation").get('formula')
+    for param,var in [('Model A',':a'),('Start day',':s'),('End day',':e'),('Test period',':period')]:
+        formula=formula.replace('[Parameters].['+param+']',var)
+    executive.append(formula.replace('IF ','CASE WHEN ').replace('"',"'").replace('+',' || '))
+for start,end,s,e,period in cases:
+    for model in names:
+        v=values(model,start,end)
+        share,per_alert,line=db.execute('select '+','.join(executive)+' from t where model=:a',dict(a=model,s=s,e=e,period=period)).fetchone()
+        close(share,v[7]/(v[7]+v[8]))
+        close(per_alert,v[7]/v[3])
+        dates=str(start) if start==end else f'{start}–{end}'
+        assert line==f'Sep {dates}   |   Of {int(v[3])} alerts, {int(v[4])} matched laundering labels and {int(v[5])} were false alerts. The model missed {int(v[6])} labeled payments.', (line,dates,v)
+print(len(cases)*len(names),'executive checks')
