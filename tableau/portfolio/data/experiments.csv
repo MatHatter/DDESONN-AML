@@ -1,0 +1,155 @@
+Input,Network,day,caught,alerts,labeled
+Logistic regression,DDESONN • 1 Validation,8,282,402,539
+Logistic regression,DDESONN • 2 Test,9,256,403,514
+Logistic regression,DDESONN • 2 Test,10,246,377,442
+Logistic regression,DDESONN • 2 Test,11,203,232,232
+Logistic regression,DDESONN • 2 Test,12,162,172,170
+Logistic regression,DDESONN • 2 Test,13,99,107,106
+Logistic regression,DDESONN • 2 Test,14,66,74,70
+Logistic regression,DDESONN • 2 Test,15,28,29,28
+Logistic regression,DDESONN • 2 Test,16,26,26,26
+Logistic regression,DDESONN • 2 Test,17,14,14,15
+Logistic regression,DDESONN • 2 Test,18,8,8,8
+Logistic + random forest,Keras • 1 Validation,8,287,403,539
+Logistic + random forest,Keras • 2 Test,9,256,398,514
+Logistic + random forest,Keras • 2 Test,10,242,358,442
+Logistic + random forest,Keras • 2 Test,11,200,226,232
+Logistic + random forest,Keras • 2 Test,12,158,168,170
+Logistic + random forest,Keras • 2 Test,13,96,104,106
+Logistic + random forest,Keras • 2 Test,14,67,75,70
+Logistic + random forest,Keras • 2 Test,15,27,28,28
+Logistic + random forest,Keras • 2 Test,16,26,26,26
+Logistic + random forest,Keras • 2 Test,17,14,14,15
+Logistic + random forest,Keras • 2 Test,18,8,8,8
+Logistic regression,Keras • 1 Validation,8,281,399,539
+Logistic regression,Keras • 2 Test,9,248,384,514
+Logistic regression,Keras • 2 Test,10,241,345,442
+Logistic regression,Keras • 2 Test,11,194,223,232
+Logistic regression,Keras • 2 Test,12,158,168,170
+Logistic regression,Keras • 2 Test,13,94,102,106
+Logistic regression,Keras • 2 Test,14,65,73,70
+Logistic regression,Keras • 2 Test,15,27,28,28
+Logistic regression,Keras • 2 Test,16,26,26,26
+Logistic regression,Keras • 2 Test,17,14,14,15
+Logistic regression,Keras • 2 Test,18,8,8,8
+Random forest,DDESONN • 1 Validation,8,290,402,539
+Random forest,DDESONN • 2 Test,9,255,420,514
+Random forest,DDESONN • 2 Test,10,248,375,442
+Random forest,DDESONN • 2 Test,11,202,228,232
+Random forest,DDESONN • 2 Test,12,155,165,170
+Random forest,DDESONN • 2 Test,13,97,105,106
+Random forest,DDESONN • 2 Test,14,67,75,70
+Random forest,DDESONN • 2 Test,15,27,28,28
+Random forest,DDESONN • 2 Test,16,26,26,26
+Random forest,DDESONN • 2 Test,17,14,14,15
+Random forest,DDESONN • 2 Test,18,8,8,8
+XGBoost,Keras • 1 Validation,8,296,422,539
+XGBoost,Keras • 2 Test,9,262,453,514
+XGBoost,Keras • 2 Test,10,255,411,442
+XGBoost,Keras • 2 Test,11,208,237,232
+XGBoost,Keras • 2 Test,12,164,175,170
+XGBoost,Keras • 2 Test,13,98,106,106
+XGBoost,Keras • 2 Test,14,69,77,70
+XGBoost,Keras • 2 Test,15,27,28,28
+XGBoost,Keras • 2 Test,16,26,26,26
+XGBoost,Keras • 2 Test,17,14,14,15
+XGBoost,Keras • 2 Test,18,8,8,8
+Random forest,Keras • 1 Validation,8,293,415,539
+Random forest,Keras • 2 Test,9,260,425,514
+Random forest,Keras • 2 Test,10,243,374,442
+Random forest,Keras • 2 Test,11,203,232,232
+Random forest,Keras • 2 Test,12,159,170,170
+Random forest,Keras • 2 Test,13,95,103,106
+Random forest,Keras • 2 Test,14,67,75,70
+Random forest,Keras • 2 Test,15,27,28,28
+Random forest,Keras • 2 Test,16,26,26,26
+Random forest,Keras • 2 Test,17,14,14,15
+Random forest,Keras • 2 Test,18,8,8,8
+LightGBM,DDESONN • 1 Validation,8,288,395,539
+LightGBM,DDESONN • 2 Test,9,252,397,514
+LightGBM,DDESONN • 2 Test,10,244,384,442
+LightGBM,DDESONN • 2 Test,11,197,225,232
+LightGBM,DDESONN • 2 Test,12,160,170,170
+LightGBM,DDESONN • 2 Test,13,98,106,106
+LightGBM,DDESONN • 2 Test,14,66,73,70
+LightGBM,DDESONN • 2 Test,15,26,27,28
+LightGBM,DDESONN • 2 Test,16,26,26,26
+LightGBM,DDESONN • 2 Test,17,13,13,15
+LightGBM,DDESONN • 2 Test,18,8,8,8
+Autoencoder*,Keras • 1 Validation,8,265,378,539
+Autoencoder*,Keras • 2 Test,9,242,362,514
+Autoencoder*,Keras • 2 Test,10,235,341,442
+Autoencoder*,Keras • 2 Test,11,188,218,232
+Autoencoder*,Keras • 2 Test,12,159,169,170
+Autoencoder*,Keras • 2 Test,13,94,102,106
+Autoencoder*,Keras • 2 Test,14,64,72,70
+Autoencoder*,Keras • 2 Test,15,27,28,28
+Autoencoder*,Keras • 2 Test,16,26,26,26
+Autoencoder*,Keras • 2 Test,17,14,14,15
+Autoencoder*,Keras • 2 Test,18,8,8,8
+CatBoost,DDESONN • 1 Validation,8,289,409,539
+CatBoost,DDESONN • 2 Test,9,256,424,514
+CatBoost,DDESONN • 2 Test,10,248,398,442
+CatBoost,DDESONN • 2 Test,11,202,230,232
+CatBoost,DDESONN • 2 Test,12,162,172,170
+CatBoost,DDESONN • 2 Test,13,98,106,106
+CatBoost,DDESONN • 2 Test,14,67,75,70
+CatBoost,DDESONN • 2 Test,15,27,28,28
+CatBoost,DDESONN • 2 Test,16,26,26,26
+CatBoost,DDESONN • 2 Test,17,13,13,15
+CatBoost,DDESONN • 2 Test,18,8,8,8
+Logistic + random forest,DDESONN • 1 Validation,8,289,406,539
+Logistic + random forest,DDESONN • 2 Test,9,253,412,514
+Logistic + random forest,DDESONN • 2 Test,10,243,371,442
+Logistic + random forest,DDESONN • 2 Test,11,199,226,232
+Logistic + random forest,DDESONN • 2 Test,12,157,167,170
+Logistic + random forest,DDESONN • 2 Test,13,97,105,106
+Logistic + random forest,DDESONN • 2 Test,14,66,74,70
+Logistic + random forest,DDESONN • 2 Test,15,27,28,28
+Logistic + random forest,DDESONN • 2 Test,16,26,26,26
+Logistic + random forest,DDESONN • 2 Test,17,13,13,15
+Logistic + random forest,DDESONN • 2 Test,18,8,8,8
+LightGBM,Keras • 1 Validation,8,290,411,539
+LightGBM,Keras • 2 Test,9,259,434,514
+LightGBM,Keras • 2 Test,10,245,399,442
+LightGBM,Keras • 2 Test,11,204,233,232
+LightGBM,Keras • 2 Test,12,164,174,170
+LightGBM,Keras • 2 Test,13,98,106,106
+LightGBM,Keras • 2 Test,14,68,76,70
+LightGBM,Keras • 2 Test,15,27,28,28
+LightGBM,Keras • 2 Test,16,26,26,26
+LightGBM,Keras • 2 Test,17,14,14,15
+LightGBM,Keras • 2 Test,18,8,8,8
+Autoencoder*,DDESONN • 1 Validation,8,279,393,539
+Autoencoder*,DDESONN • 2 Test,9,253,394,514
+Autoencoder*,DDESONN • 2 Test,10,241,381,442
+Autoencoder*,DDESONN • 2 Test,11,197,226,232
+Autoencoder*,DDESONN • 2 Test,12,156,166,170
+Autoencoder*,DDESONN • 2 Test,13,96,104,106
+Autoencoder*,DDESONN • 2 Test,14,65,73,70
+Autoencoder*,DDESONN • 2 Test,15,26,27,28
+Autoencoder*,DDESONN • 2 Test,16,26,26,26
+Autoencoder*,DDESONN • 2 Test,17,15,15,15
+Autoencoder*,DDESONN • 2 Test,18,8,8,8
+CatBoost,Keras • 1 Validation,8,286,405,539
+CatBoost,Keras • 2 Test,9,258,423,514
+CatBoost,Keras • 2 Test,10,243,410,442
+CatBoost,Keras • 2 Test,11,204,233,232
+CatBoost,Keras • 2 Test,12,161,172,170
+CatBoost,Keras • 2 Test,13,97,105,106
+CatBoost,Keras • 2 Test,14,69,77,70
+CatBoost,Keras • 2 Test,15,27,28,28
+CatBoost,Keras • 2 Test,16,26,26,26
+CatBoost,Keras • 2 Test,17,13,13,15
+CatBoost,Keras • 2 Test,18,8,8,8
+XGBoost,DDESONN • 1 Validation,8,289,405,539
+XGBoost,DDESONN • 2 Test,9,255,436,514
+XGBoost,DDESONN • 2 Test,10,254,420,442
+XGBoost,DDESONN • 2 Test,11,202,230,232
+XGBoost,DDESONN • 2 Test,12,160,170,170
+XGBoost,DDESONN • 2 Test,13,100,108,106
+XGBoost,DDESONN • 2 Test,14,67,74,70
+XGBoost,DDESONN • 2 Test,15,27,28,28
+XGBoost,DDESONN • 2 Test,16,25,25,26
+XGBoost,DDESONN • 2 Test,17,14,14,15
+XGBoost,DDESONN • 2 Test,18,8,8,8

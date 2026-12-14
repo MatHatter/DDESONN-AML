@@ -1,0 +1,2 @@
+"tag","method","weight","cutoff","tp","fp","tn","fn","precision","recall","f1","specificity","false_positive_rate","accuracy","average_precision","pr_auc","roc_auc"
+"test","DDESONN + Keras",0.5,0.892050678518709,1069,320,861969,542,0.769618430525558,0.663563004345127,0.712666666666667,0.999628894720911,0.000371105279088565,0.999002199328626,0.710939030008983,0.710881030990776,0.990457264440152

@@ -1,0 +1,1121 @@
+Model,Measure,day,caught,alerts,labeled,dollars
+01  DDESONN + Logistic,1 F1,9,256,403,514,61356173.19
+01  DDESONN + Logistic,2 Precision,9,256,403,514,61356173.19
+01  DDESONN + Logistic,3 Recall,9,256,403,514,61356173.19
+01  DDESONN + Logistic,4 Detected,9,256,403,514,61356173.19
+01  DDESONN + Logistic,5 False alerts,9,256,403,514,61356173.19
+01  DDESONN + Logistic,6 Missed,9,256,403,514,61356173.19
+01  DDESONN + Logistic,7 USD detected,9,256,403,514,61356173.19
+01  DDESONN + Logistic,1 F1,10,246,377,442,44476388.88
+01  DDESONN + Logistic,2 Precision,10,246,377,442,44476388.88
+01  DDESONN + Logistic,3 Recall,10,246,377,442,44476388.88
+01  DDESONN + Logistic,4 Detected,10,246,377,442,44476388.88
+01  DDESONN + Logistic,5 False alerts,10,246,377,442,44476388.88
+01  DDESONN + Logistic,6 Missed,10,246,377,442,44476388.88
+01  DDESONN + Logistic,7 USD detected,10,246,377,442,44476388.88
+01  DDESONN + Logistic,1 F1,11,203,232,232,61921461.27
+01  DDESONN + Logistic,2 Precision,11,203,232,232,61921461.27
+01  DDESONN + Logistic,3 Recall,11,203,232,232,61921461.27
+01  DDESONN + Logistic,4 Detected,11,203,232,232,61921461.27
+01  DDESONN + Logistic,5 False alerts,11,203,232,232,61921461.27
+01  DDESONN + Logistic,6 Missed,11,203,232,232,61921461.27
+01  DDESONN + Logistic,7 USD detected,11,203,232,232,61921461.27
+01  DDESONN + Logistic,1 F1,12,162,172,170,1166010.73
+01  DDESONN + Logistic,2 Precision,12,162,172,170,1166010.73
+01  DDESONN + Logistic,3 Recall,12,162,172,170,1166010.73
+01  DDESONN + Logistic,4 Detected,12,162,172,170,1166010.73
+01  DDESONN + Logistic,5 False alerts,12,162,172,170,1166010.73
+01  DDESONN + Logistic,6 Missed,12,162,172,170,1166010.73
+01  DDESONN + Logistic,7 USD detected,12,162,172,170,1166010.73
+01  DDESONN + Logistic,1 F1,13,99,107,106,11728632.56
+01  DDESONN + Logistic,2 Precision,13,99,107,106,11728632.56
+01  DDESONN + Logistic,3 Recall,13,99,107,106,11728632.56
+01  DDESONN + Logistic,4 Detected,13,99,107,106,11728632.56
+01  DDESONN + Logistic,5 False alerts,13,99,107,106,11728632.56
+01  DDESONN + Logistic,6 Missed,13,99,107,106,11728632.56
+01  DDESONN + Logistic,7 USD detected,13,99,107,106,11728632.56
+01  DDESONN + Logistic,1 F1,14,66,74,70,13099819.34
+01  DDESONN + Logistic,2 Precision,14,66,74,70,13099819.34
+01  DDESONN + Logistic,3 Recall,14,66,74,70,13099819.34
+01  DDESONN + Logistic,4 Detected,14,66,74,70,13099819.34
+01  DDESONN + Logistic,5 False alerts,14,66,74,70,13099819.34
+01  DDESONN + Logistic,6 Missed,14,66,74,70,13099819.34
+01  DDESONN + Logistic,7 USD detected,14,66,74,70,13099819.34
+01  DDESONN + Logistic,1 F1,15,28,29,28,93256.32
+01  DDESONN + Logistic,2 Precision,15,28,29,28,93256.32
+01  DDESONN + Logistic,3 Recall,15,28,29,28,93256.32
+01  DDESONN + Logistic,4 Detected,15,28,29,28,93256.32
+01  DDESONN + Logistic,5 False alerts,15,28,29,28,93256.32
+01  DDESONN + Logistic,6 Missed,15,28,29,28,93256.32
+01  DDESONN + Logistic,7 USD detected,15,28,29,28,93256.32
+01  DDESONN + Logistic,1 F1,16,26,26,26,111250.22
+01  DDESONN + Logistic,2 Precision,16,26,26,26,111250.22
+01  DDESONN + Logistic,3 Recall,16,26,26,26,111250.22
+01  DDESONN + Logistic,4 Detected,16,26,26,26,111250.22
+01  DDESONN + Logistic,5 False alerts,16,26,26,26,111250.22
+01  DDESONN + Logistic,6 Missed,16,26,26,26,111250.22
+01  DDESONN + Logistic,7 USD detected,16,26,26,26,111250.22
+01  DDESONN + Logistic,1 F1,17,14,14,15,6629.49
+01  DDESONN + Logistic,2 Precision,17,14,14,15,6629.49
+01  DDESONN + Logistic,3 Recall,17,14,14,15,6629.49
+01  DDESONN + Logistic,4 Detected,17,14,14,15,6629.49
+01  DDESONN + Logistic,5 False alerts,17,14,14,15,6629.49
+01  DDESONN + Logistic,6 Missed,17,14,14,15,6629.49
+01  DDESONN + Logistic,7 USD detected,17,14,14,15,6629.49
+01  DDESONN + Logistic,1 F1,18,8,8,8,27839.54
+01  DDESONN + Logistic,2 Precision,18,8,8,8,27839.54
+01  DDESONN + Logistic,3 Recall,18,8,8,8,27839.54
+01  DDESONN + Logistic,4 Detected,18,8,8,8,27839.54
+01  DDESONN + Logistic,5 False alerts,18,8,8,8,27839.54
+01  DDESONN + Logistic,6 Missed,18,8,8,8,27839.54
+01  DDESONN + Logistic,7 USD detected,18,8,8,8,27839.54
+02  Keras + Logistic + RF,1 F1,9,256,398,514,43829331.79
+02  Keras + Logistic + RF,2 Precision,9,256,398,514,43829331.79
+02  Keras + Logistic + RF,3 Recall,9,256,398,514,43829331.79
+02  Keras + Logistic + RF,4 Detected,9,256,398,514,43829331.79
+02  Keras + Logistic + RF,5 False alerts,9,256,398,514,43829331.79
+02  Keras + Logistic + RF,6 Missed,9,256,398,514,43829331.79
+02  Keras + Logistic + RF,7 USD detected,9,256,398,514,43829331.79
+02  Keras + Logistic + RF,1 F1,10,242,358,442,44467481.61
+02  Keras + Logistic + RF,2 Precision,10,242,358,442,44467481.61
+02  Keras + Logistic + RF,3 Recall,10,242,358,442,44467481.61
+02  Keras + Logistic + RF,4 Detected,10,242,358,442,44467481.61
+02  Keras + Logistic + RF,5 False alerts,10,242,358,442,44467481.61
+02  Keras + Logistic + RF,6 Missed,10,242,358,442,44467481.61
+02  Keras + Logistic + RF,7 USD detected,10,242,358,442,44467481.61
+02  Keras + Logistic + RF,1 F1,11,200,226,232,61897744.1
+02  Keras + Logistic + RF,2 Precision,11,200,226,232,61897744.1
+02  Keras + Logistic + RF,3 Recall,11,200,226,232,61897744.1
+02  Keras + Logistic + RF,4 Detected,11,200,226,232,61897744.1
+02  Keras + Logistic + RF,5 False alerts,11,200,226,232,61897744.1
+02  Keras + Logistic + RF,6 Missed,11,200,226,232,61897744.1
+02  Keras + Logistic + RF,7 USD detected,11,200,226,232,61897744.1
+02  Keras + Logistic + RF,1 F1,12,158,168,170,1132736.54
+02  Keras + Logistic + RF,2 Precision,12,158,168,170,1132736.54
+02  Keras + Logistic + RF,3 Recall,12,158,168,170,1132736.54
+02  Keras + Logistic + RF,4 Detected,12,158,168,170,1132736.54
+02  Keras + Logistic + RF,5 False alerts,12,158,168,170,1132736.54
+02  Keras + Logistic + RF,6 Missed,12,158,168,170,1132736.54
+02  Keras + Logistic + RF,7 USD detected,12,158,168,170,1132736.54
+02  Keras + Logistic + RF,1 F1,13,96,104,106,11693858.43
+02  Keras + Logistic + RF,2 Precision,13,96,104,106,11693858.43
+02  Keras + Logistic + RF,3 Recall,13,96,104,106,11693858.43
+02  Keras + Logistic + RF,4 Detected,13,96,104,106,11693858.43
+02  Keras + Logistic + RF,5 False alerts,13,96,104,106,11693858.43
+02  Keras + Logistic + RF,6 Missed,13,96,104,106,11693858.43
+02  Keras + Logistic + RF,7 USD detected,13,96,104,106,11693858.43
+02  Keras + Logistic + RF,1 F1,14,67,75,70,13105851.24
+02  Keras + Logistic + RF,2 Precision,14,67,75,70,13105851.24
+02  Keras + Logistic + RF,3 Recall,14,67,75,70,13105851.24
+02  Keras + Logistic + RF,4 Detected,14,67,75,70,13105851.24
+02  Keras + Logistic + RF,5 False alerts,14,67,75,70,13105851.24
+02  Keras + Logistic + RF,6 Missed,14,67,75,70,13105851.24
+02  Keras + Logistic + RF,7 USD detected,14,67,75,70,13105851.24
+02  Keras + Logistic + RF,1 F1,15,27,28,28,93256.32
+02  Keras + Logistic + RF,2 Precision,15,27,28,28,93256.32
+02  Keras + Logistic + RF,3 Recall,15,27,28,28,93256.32
+02  Keras + Logistic + RF,4 Detected,15,27,28,28,93256.32
+02  Keras + Logistic + RF,5 False alerts,15,27,28,28,93256.32
+02  Keras + Logistic + RF,6 Missed,15,27,28,28,93256.32
+02  Keras + Logistic + RF,7 USD detected,15,27,28,28,93256.32
+02  Keras + Logistic + RF,1 F1,16,26,26,26,111250.22
+02  Keras + Logistic + RF,2 Precision,16,26,26,26,111250.22
+02  Keras + Logistic + RF,3 Recall,16,26,26,26,111250.22
+02  Keras + Logistic + RF,4 Detected,16,26,26,26,111250.22
+02  Keras + Logistic + RF,5 False alerts,16,26,26,26,111250.22
+02  Keras + Logistic + RF,6 Missed,16,26,26,26,111250.22
+02  Keras + Logistic + RF,7 USD detected,16,26,26,26,111250.22
+02  Keras + Logistic + RF,1 F1,17,14,14,15,12244.98
+02  Keras + Logistic + RF,2 Precision,17,14,14,15,12244.98
+02  Keras + Logistic + RF,3 Recall,17,14,14,15,12244.98
+02  Keras + Logistic + RF,4 Detected,17,14,14,15,12244.98
+02  Keras + Logistic + RF,5 False alerts,17,14,14,15,12244.98
+02  Keras + Logistic + RF,6 Missed,17,14,14,15,12244.98
+02  Keras + Logistic + RF,7 USD detected,17,14,14,15,12244.98
+02  Keras + Logistic + RF,1 F1,18,8,8,8,27839.54
+02  Keras + Logistic + RF,2 Precision,18,8,8,8,27839.54
+02  Keras + Logistic + RF,3 Recall,18,8,8,8,27839.54
+02  Keras + Logistic + RF,4 Detected,18,8,8,8,27839.54
+02  Keras + Logistic + RF,5 False alerts,18,8,8,8,27839.54
+02  Keras + Logistic + RF,6 Missed,18,8,8,8,27839.54
+02  Keras + Logistic + RF,7 USD detected,18,8,8,8,27839.54
+03  Keras + Logistic,1 F1,9,248,384,514,43807754.31
+03  Keras + Logistic,2 Precision,9,248,384,514,43807754.31
+03  Keras + Logistic,3 Recall,9,248,384,514,43807754.31
+03  Keras + Logistic,4 Detected,9,248,384,514,43807754.31
+03  Keras + Logistic,5 False alerts,9,248,384,514,43807754.31
+03  Keras + Logistic,6 Missed,9,248,384,514,43807754.31
+03  Keras + Logistic,7 USD detected,9,248,384,514,43807754.31
+03  Keras + Logistic,1 F1,10,241,345,442,44445750.67
+03  Keras + Logistic,2 Precision,10,241,345,442,44445750.67
+03  Keras + Logistic,3 Recall,10,241,345,442,44445750.67
+03  Keras + Logistic,4 Detected,10,241,345,442,44445750.67
+03  Keras + Logistic,5 False alerts,10,241,345,442,44445750.67
+03  Keras + Logistic,6 Missed,10,241,345,442,44445750.67
+03  Keras + Logistic,7 USD detected,10,241,345,442,44445750.67
+03  Keras + Logistic,1 F1,11,194,223,232,61812003.65
+03  Keras + Logistic,2 Precision,11,194,223,232,61812003.65
+03  Keras + Logistic,3 Recall,11,194,223,232,61812003.65
+03  Keras + Logistic,4 Detected,11,194,223,232,61812003.65
+03  Keras + Logistic,5 False alerts,11,194,223,232,61812003.65
+03  Keras + Logistic,6 Missed,11,194,223,232,61812003.65
+03  Keras + Logistic,7 USD detected,11,194,223,232,61812003.65
+03  Keras + Logistic,1 F1,12,158,168,170,1145098.81
+03  Keras + Logistic,2 Precision,12,158,168,170,1145098.81
+03  Keras + Logistic,3 Recall,12,158,168,170,1145098.81
+03  Keras + Logistic,4 Detected,12,158,168,170,1145098.81
+03  Keras + Logistic,5 False alerts,12,158,168,170,1145098.81
+03  Keras + Logistic,6 Missed,12,158,168,170,1145098.81
+03  Keras + Logistic,7 USD detected,12,158,168,170,1145098.81
+03  Keras + Logistic,1 F1,13,94,102,106,11680108.98
+03  Keras + Logistic,2 Precision,13,94,102,106,11680108.98
+03  Keras + Logistic,3 Recall,13,94,102,106,11680108.98
+03  Keras + Logistic,4 Detected,13,94,102,106,11680108.98
+03  Keras + Logistic,5 False alerts,13,94,102,106,11680108.98
+03  Keras + Logistic,6 Missed,13,94,102,106,11680108.98
+03  Keras + Logistic,7 USD detected,13,94,102,106,11680108.98
+03  Keras + Logistic,1 F1,14,65,73,70,13105851.24
+03  Keras + Logistic,2 Precision,14,65,73,70,13105851.24
+03  Keras + Logistic,3 Recall,14,65,73,70,13105851.24
+03  Keras + Logistic,4 Detected,14,65,73,70,13105851.24
+03  Keras + Logistic,5 False alerts,14,65,73,70,13105851.24
+03  Keras + Logistic,6 Missed,14,65,73,70,13105851.24
+03  Keras + Logistic,7 USD detected,14,65,73,70,13105851.24
+03  Keras + Logistic,1 F1,15,27,28,28,93256.32
+03  Keras + Logistic,2 Precision,15,27,28,28,93256.32
+03  Keras + Logistic,3 Recall,15,27,28,28,93256.32
+03  Keras + Logistic,4 Detected,15,27,28,28,93256.32
+03  Keras + Logistic,5 False alerts,15,27,28,28,93256.32
+03  Keras + Logistic,6 Missed,15,27,28,28,93256.32
+03  Keras + Logistic,7 USD detected,15,27,28,28,93256.32
+03  Keras + Logistic,1 F1,16,26,26,26,111250.22
+03  Keras + Logistic,2 Precision,16,26,26,26,111250.22
+03  Keras + Logistic,3 Recall,16,26,26,26,111250.22
+03  Keras + Logistic,4 Detected,16,26,26,26,111250.22
+03  Keras + Logistic,5 False alerts,16,26,26,26,111250.22
+03  Keras + Logistic,6 Missed,16,26,26,26,111250.22
+03  Keras + Logistic,7 USD detected,16,26,26,26,111250.22
+03  Keras + Logistic,1 F1,17,14,14,15,12244.98
+03  Keras + Logistic,2 Precision,17,14,14,15,12244.98
+03  Keras + Logistic,3 Recall,17,14,14,15,12244.98
+03  Keras + Logistic,4 Detected,17,14,14,15,12244.98
+03  Keras + Logistic,5 False alerts,17,14,14,15,12244.98
+03  Keras + Logistic,6 Missed,17,14,14,15,12244.98
+03  Keras + Logistic,7 USD detected,17,14,14,15,12244.98
+03  Keras + Logistic,1 F1,18,8,8,8,27839.54
+03  Keras + Logistic,2 Precision,18,8,8,8,27839.54
+03  Keras + Logistic,3 Recall,18,8,8,8,27839.54
+03  Keras + Logistic,4 Detected,18,8,8,8,27839.54
+03  Keras + Logistic,5 False alerts,18,8,8,8,27839.54
+03  Keras + Logistic,6 Missed,18,8,8,8,27839.54
+03  Keras + Logistic,7 USD detected,18,8,8,8,27839.54
+04  DDESONN + RF,1 F1,9,255,420,514,61403512.63
+04  DDESONN + RF,2 Precision,9,255,420,514,61403512.63
+04  DDESONN + RF,3 Recall,9,255,420,514,61403512.63
+04  DDESONN + RF,4 Detected,9,255,420,514,61403512.63
+04  DDESONN + RF,5 False alerts,9,255,420,514,61403512.63
+04  DDESONN + RF,6 Missed,9,255,420,514,61403512.63
+04  DDESONN + RF,7 USD detected,9,255,420,514,61403512.63
+04  DDESONN + RF,1 F1,10,248,375,442,44500174.71
+04  DDESONN + RF,2 Precision,10,248,375,442,44500174.71
+04  DDESONN + RF,3 Recall,10,248,375,442,44500174.71
+04  DDESONN + RF,4 Detected,10,248,375,442,44500174.71
+04  DDESONN + RF,5 False alerts,10,248,375,442,44500174.71
+04  DDESONN + RF,6 Missed,10,248,375,442,44500174.71
+04  DDESONN + RF,7 USD detected,10,248,375,442,44500174.71
+04  DDESONN + RF,1 F1,11,202,228,232,61922873.98
+04  DDESONN + RF,2 Precision,11,202,228,232,61922873.98
+04  DDESONN + RF,3 Recall,11,202,228,232,61922873.98
+04  DDESONN + RF,4 Detected,11,202,228,232,61922873.98
+04  DDESONN + RF,5 False alerts,11,202,228,232,61922873.98
+04  DDESONN + RF,6 Missed,11,202,228,232,61922873.98
+04  DDESONN + RF,7 USD detected,11,202,228,232,61922873.98
+04  DDESONN + RF,1 F1,12,155,165,170,1133148.11
+04  DDESONN + RF,2 Precision,12,155,165,170,1133148.11
+04  DDESONN + RF,3 Recall,12,155,165,170,1133148.11
+04  DDESONN + RF,4 Detected,12,155,165,170,1133148.11
+04  DDESONN + RF,5 False alerts,12,155,165,170,1133148.11
+04  DDESONN + RF,6 Missed,12,155,165,170,1133148.11
+04  DDESONN + RF,7 USD detected,12,155,165,170,1133148.11
+04  DDESONN + RF,1 F1,13,97,105,106,11709206.29
+04  DDESONN + RF,2 Precision,13,97,105,106,11709206.29
+04  DDESONN + RF,3 Recall,13,97,105,106,11709206.29
+04  DDESONN + RF,4 Detected,13,97,105,106,11709206.29
+04  DDESONN + RF,5 False alerts,13,97,105,106,11709206.29
+04  DDESONN + RF,6 Missed,13,97,105,106,11709206.29
+04  DDESONN + RF,7 USD detected,13,97,105,106,11709206.29
+04  DDESONN + RF,1 F1,14,67,75,70,13105851.24
+04  DDESONN + RF,2 Precision,14,67,75,70,13105851.24
+04  DDESONN + RF,3 Recall,14,67,75,70,13105851.24
+04  DDESONN + RF,4 Detected,14,67,75,70,13105851.24
+04  DDESONN + RF,5 False alerts,14,67,75,70,13105851.24
+04  DDESONN + RF,6 Missed,14,67,75,70,13105851.24
+04  DDESONN + RF,7 USD detected,14,67,75,70,13105851.24
+04  DDESONN + RF,1 F1,15,27,28,28,93256.32
+04  DDESONN + RF,2 Precision,15,27,28,28,93256.32
+04  DDESONN + RF,3 Recall,15,27,28,28,93256.32
+04  DDESONN + RF,4 Detected,15,27,28,28,93256.32
+04  DDESONN + RF,5 False alerts,15,27,28,28,93256.32
+04  DDESONN + RF,6 Missed,15,27,28,28,93256.32
+04  DDESONN + RF,7 USD detected,15,27,28,28,93256.32
+04  DDESONN + RF,1 F1,16,26,26,26,111250.22
+04  DDESONN + RF,2 Precision,16,26,26,26,111250.22
+04  DDESONN + RF,3 Recall,16,26,26,26,111250.22
+04  DDESONN + RF,4 Detected,16,26,26,26,111250.22
+04  DDESONN + RF,5 False alerts,16,26,26,26,111250.22
+04  DDESONN + RF,6 Missed,16,26,26,26,111250.22
+04  DDESONN + RF,7 USD detected,16,26,26,26,111250.22
+04  DDESONN + RF,1 F1,17,14,14,15,6629.49
+04  DDESONN + RF,2 Precision,17,14,14,15,6629.49
+04  DDESONN + RF,3 Recall,17,14,14,15,6629.49
+04  DDESONN + RF,4 Detected,17,14,14,15,6629.49
+04  DDESONN + RF,5 False alerts,17,14,14,15,6629.49
+04  DDESONN + RF,6 Missed,17,14,14,15,6629.49
+04  DDESONN + RF,7 USD detected,17,14,14,15,6629.49
+04  DDESONN + RF,1 F1,18,8,8,8,27839.54
+04  DDESONN + RF,2 Precision,18,8,8,8,27839.54
+04  DDESONN + RF,3 Recall,18,8,8,8,27839.54
+04  DDESONN + RF,4 Detected,18,8,8,8,27839.54
+04  DDESONN + RF,5 False alerts,18,8,8,8,27839.54
+04  DDESONN + RF,6 Missed,18,8,8,8,27839.54
+04  DDESONN + RF,7 USD detected,18,8,8,8,27839.54
+05  Keras + XGBoost,1 F1,9,262,453,514,43863872.5
+05  Keras + XGBoost,2 Precision,9,262,453,514,43863872.5
+05  Keras + XGBoost,3 Recall,9,262,453,514,43863872.5
+05  Keras + XGBoost,4 Detected,9,262,453,514,43863872.5
+05  Keras + XGBoost,5 False alerts,9,262,453,514,43863872.5
+05  Keras + XGBoost,6 Missed,9,262,453,514,43863872.5
+05  Keras + XGBoost,7 USD detected,9,262,453,514,43863872.5
+05  Keras + XGBoost,1 F1,10,255,411,442,44533345.42
+05  Keras + XGBoost,2 Precision,10,255,411,442,44533345.42
+05  Keras + XGBoost,3 Recall,10,255,411,442,44533345.42
+05  Keras + XGBoost,4 Detected,10,255,411,442,44533345.42
+05  Keras + XGBoost,5 False alerts,10,255,411,442,44533345.42
+05  Keras + XGBoost,6 Missed,10,255,411,442,44533345.42
+05  Keras + XGBoost,7 USD detected,10,255,411,442,44533345.42
+05  Keras + XGBoost,1 F1,11,208,237,232,61939956.97
+05  Keras + XGBoost,2 Precision,11,208,237,232,61939956.97
+05  Keras + XGBoost,3 Recall,11,208,237,232,61939956.97
+05  Keras + XGBoost,4 Detected,11,208,237,232,61939956.97
+05  Keras + XGBoost,5 False alerts,11,208,237,232,61939956.97
+05  Keras + XGBoost,6 Missed,11,208,237,232,61939956.97
+05  Keras + XGBoost,7 USD detected,11,208,237,232,61939956.97
+05  Keras + XGBoost,1 F1,12,164,175,170,1162583.62
+05  Keras + XGBoost,2 Precision,12,164,175,170,1162583.62
+05  Keras + XGBoost,3 Recall,12,164,175,170,1162583.62
+05  Keras + XGBoost,4 Detected,12,164,175,170,1162583.62
+05  Keras + XGBoost,5 False alerts,12,164,175,170,1162583.62
+05  Keras + XGBoost,6 Missed,12,164,175,170,1162583.62
+05  Keras + XGBoost,7 USD detected,12,164,175,170,1162583.62
+05  Keras + XGBoost,1 F1,13,98,106,106,11705289.95
+05  Keras + XGBoost,2 Precision,13,98,106,106,11705289.95
+05  Keras + XGBoost,3 Recall,13,98,106,106,11705289.95
+05  Keras + XGBoost,4 Detected,13,98,106,106,11705289.95
+05  Keras + XGBoost,5 False alerts,13,98,106,106,11705289.95
+05  Keras + XGBoost,6 Missed,13,98,106,106,11705289.95
+05  Keras + XGBoost,7 USD detected,13,98,106,106,11705289.95
+05  Keras + XGBoost,1 F1,14,69,77,70,13117073.18
+05  Keras + XGBoost,2 Precision,14,69,77,70,13117073.18
+05  Keras + XGBoost,3 Recall,14,69,77,70,13117073.18
+05  Keras + XGBoost,4 Detected,14,69,77,70,13117073.18
+05  Keras + XGBoost,5 False alerts,14,69,77,70,13117073.18
+05  Keras + XGBoost,6 Missed,14,69,77,70,13117073.18
+05  Keras + XGBoost,7 USD detected,14,69,77,70,13117073.18
+05  Keras + XGBoost,1 F1,15,27,28,28,93256.32
+05  Keras + XGBoost,2 Precision,15,27,28,28,93256.32
+05  Keras + XGBoost,3 Recall,15,27,28,28,93256.32
+05  Keras + XGBoost,4 Detected,15,27,28,28,93256.32
+05  Keras + XGBoost,5 False alerts,15,27,28,28,93256.32
+05  Keras + XGBoost,6 Missed,15,27,28,28,93256.32
+05  Keras + XGBoost,7 USD detected,15,27,28,28,93256.32
+05  Keras + XGBoost,1 F1,16,26,26,26,111250.22
+05  Keras + XGBoost,2 Precision,16,26,26,26,111250.22
+05  Keras + XGBoost,3 Recall,16,26,26,26,111250.22
+05  Keras + XGBoost,4 Detected,16,26,26,26,111250.22
+05  Keras + XGBoost,5 False alerts,16,26,26,26,111250.22
+05  Keras + XGBoost,6 Missed,16,26,26,26,111250.22
+05  Keras + XGBoost,7 USD detected,16,26,26,26,111250.22
+05  Keras + XGBoost,1 F1,17,14,14,15,12244.98
+05  Keras + XGBoost,2 Precision,17,14,14,15,12244.98
+05  Keras + XGBoost,3 Recall,17,14,14,15,12244.98
+05  Keras + XGBoost,4 Detected,17,14,14,15,12244.98
+05  Keras + XGBoost,5 False alerts,17,14,14,15,12244.98
+05  Keras + XGBoost,6 Missed,17,14,14,15,12244.98
+05  Keras + XGBoost,7 USD detected,17,14,14,15,12244.98
+05  Keras + XGBoost,1 F1,18,8,8,8,27839.54
+05  Keras + XGBoost,2 Precision,18,8,8,8,27839.54
+05  Keras + XGBoost,3 Recall,18,8,8,8,27839.54
+05  Keras + XGBoost,4 Detected,18,8,8,8,27839.54
+05  Keras + XGBoost,5 False alerts,18,8,8,8,27839.54
+05  Keras + XGBoost,6 Missed,18,8,8,8,27839.54
+05  Keras + XGBoost,7 USD detected,18,8,8,8,27839.54
+06  Keras + RF,1 F1,9,260,425,514,50344850.22
+06  Keras + RF,2 Precision,9,260,425,514,50344850.22
+06  Keras + RF,3 Recall,9,260,425,514,50344850.22
+06  Keras + RF,4 Detected,9,260,425,514,50344850.22
+06  Keras + RF,5 False alerts,9,260,425,514,50344850.22
+06  Keras + RF,6 Missed,9,260,425,514,50344850.22
+06  Keras + RF,7 USD detected,9,260,425,514,50344850.22
+06  Keras + RF,1 F1,10,243,374,442,44486989.6
+06  Keras + RF,2 Precision,10,243,374,442,44486989.6
+06  Keras + RF,3 Recall,10,243,374,442,44486989.6
+06  Keras + RF,4 Detected,10,243,374,442,44486989.6
+06  Keras + RF,5 False alerts,10,243,374,442,44486989.6
+06  Keras + RF,6 Missed,10,243,374,442,44486989.6
+06  Keras + RF,7 USD detected,10,243,374,442,44486989.6
+06  Keras + RF,1 F1,11,203,232,232,37340948.63
+06  Keras + RF,2 Precision,11,203,232,232,37340948.63
+06  Keras + RF,3 Recall,11,203,232,232,37340948.63
+06  Keras + RF,4 Detected,11,203,232,232,37340948.63
+06  Keras + RF,5 False alerts,11,203,232,232,37340948.63
+06  Keras + RF,6 Missed,11,203,232,232,37340948.63
+06  Keras + RF,7 USD detected,11,203,232,232,37340948.63
+06  Keras + RF,1 F1,12,159,170,170,1129716.37
+06  Keras + RF,2 Precision,12,159,170,170,1129716.37
+06  Keras + RF,3 Recall,12,159,170,170,1129716.37
+06  Keras + RF,4 Detected,12,159,170,170,1129716.37
+06  Keras + RF,5 False alerts,12,159,170,170,1129716.37
+06  Keras + RF,6 Missed,12,159,170,170,1129716.37
+06  Keras + RF,7 USD detected,12,159,170,170,1129716.37
+06  Keras + RF,1 F1,13,95,103,106,11694098.16
+06  Keras + RF,2 Precision,13,95,103,106,11694098.16
+06  Keras + RF,3 Recall,13,95,103,106,11694098.16
+06  Keras + RF,4 Detected,13,95,103,106,11694098.16
+06  Keras + RF,5 False alerts,13,95,103,106,11694098.16
+06  Keras + RF,6 Missed,13,95,103,106,11694098.16
+06  Keras + RF,7 USD detected,13,95,103,106,11694098.16
+06  Keras + RF,1 F1,14,67,75,70,13105851.24
+06  Keras + RF,2 Precision,14,67,75,70,13105851.24
+06  Keras + RF,3 Recall,14,67,75,70,13105851.24
+06  Keras + RF,4 Detected,14,67,75,70,13105851.24
+06  Keras + RF,5 False alerts,14,67,75,70,13105851.24
+06  Keras + RF,6 Missed,14,67,75,70,13105851.24
+06  Keras + RF,7 USD detected,14,67,75,70,13105851.24
+06  Keras + RF,1 F1,15,27,28,28,93256.32
+06  Keras + RF,2 Precision,15,27,28,28,93256.32
+06  Keras + RF,3 Recall,15,27,28,28,93256.32
+06  Keras + RF,4 Detected,15,27,28,28,93256.32
+06  Keras + RF,5 False alerts,15,27,28,28,93256.32
+06  Keras + RF,6 Missed,15,27,28,28,93256.32
+06  Keras + RF,7 USD detected,15,27,28,28,93256.32
+06  Keras + RF,1 F1,16,26,26,26,111250.22
+06  Keras + RF,2 Precision,16,26,26,26,111250.22
+06  Keras + RF,3 Recall,16,26,26,26,111250.22
+06  Keras + RF,4 Detected,16,26,26,26,111250.22
+06  Keras + RF,5 False alerts,16,26,26,26,111250.22
+06  Keras + RF,6 Missed,16,26,26,26,111250.22
+06  Keras + RF,7 USD detected,16,26,26,26,111250.22
+06  Keras + RF,1 F1,17,14,14,15,12244.98
+06  Keras + RF,2 Precision,17,14,14,15,12244.98
+06  Keras + RF,3 Recall,17,14,14,15,12244.98
+06  Keras + RF,4 Detected,17,14,14,15,12244.98
+06  Keras + RF,5 False alerts,17,14,14,15,12244.98
+06  Keras + RF,6 Missed,17,14,14,15,12244.98
+06  Keras + RF,7 USD detected,17,14,14,15,12244.98
+06  Keras + RF,1 F1,18,8,8,8,27839.54
+06  Keras + RF,2 Precision,18,8,8,8,27839.54
+06  Keras + RF,3 Recall,18,8,8,8,27839.54
+06  Keras + RF,4 Detected,18,8,8,8,27839.54
+06  Keras + RF,5 False alerts,18,8,8,8,27839.54
+06  Keras + RF,6 Missed,18,8,8,8,27839.54
+06  Keras + RF,7 USD detected,18,8,8,8,27839.54
+07  DDESONN + LightGBM,1 F1,9,252,397,514,42299745.41
+07  DDESONN + LightGBM,2 Precision,9,252,397,514,42299745.41
+07  DDESONN + LightGBM,3 Recall,9,252,397,514,42299745.41
+07  DDESONN + LightGBM,4 Detected,9,252,397,514,42299745.41
+07  DDESONN + LightGBM,5 False alerts,9,252,397,514,42299745.41
+07  DDESONN + LightGBM,6 Missed,9,252,397,514,42299745.41
+07  DDESONN + LightGBM,7 USD detected,9,252,397,514,42299745.41
+07  DDESONN + LightGBM,1 F1,10,244,384,442,44471207.58
+07  DDESONN + LightGBM,2 Precision,10,244,384,442,44471207.58
+07  DDESONN + LightGBM,3 Recall,10,244,384,442,44471207.58
+07  DDESONN + LightGBM,4 Detected,10,244,384,442,44471207.58
+07  DDESONN + LightGBM,5 False alerts,10,244,384,442,44471207.58
+07  DDESONN + LightGBM,6 Missed,10,244,384,442,44471207.58
+07  DDESONN + LightGBM,7 USD detected,10,244,384,442,44471207.58
+07  DDESONN + LightGBM,1 F1,11,197,225,232,61904387.41
+07  DDESONN + LightGBM,2 Precision,11,197,225,232,61904387.41
+07  DDESONN + LightGBM,3 Recall,11,197,225,232,61904387.41
+07  DDESONN + LightGBM,4 Detected,11,197,225,232,61904387.41
+07  DDESONN + LightGBM,5 False alerts,11,197,225,232,61904387.41
+07  DDESONN + LightGBM,6 Missed,11,197,225,232,61904387.41
+07  DDESONN + LightGBM,7 USD detected,11,197,225,232,61904387.41
+07  DDESONN + LightGBM,1 F1,12,160,170,170,1166010.73
+07  DDESONN + LightGBM,2 Precision,12,160,170,170,1166010.73
+07  DDESONN + LightGBM,3 Recall,12,160,170,170,1166010.73
+07  DDESONN + LightGBM,4 Detected,12,160,170,170,1166010.73
+07  DDESONN + LightGBM,5 False alerts,12,160,170,170,1166010.73
+07  DDESONN + LightGBM,6 Missed,12,160,170,170,1166010.73
+07  DDESONN + LightGBM,7 USD detected,12,160,170,170,1166010.73
+07  DDESONN + LightGBM,1 F1,13,98,106,106,11718562.73
+07  DDESONN + LightGBM,2 Precision,13,98,106,106,11718562.73
+07  DDESONN + LightGBM,3 Recall,13,98,106,106,11718562.73
+07  DDESONN + LightGBM,4 Detected,13,98,106,106,11718562.73
+07  DDESONN + LightGBM,5 False alerts,13,98,106,106,11718562.73
+07  DDESONN + LightGBM,6 Missed,13,98,106,106,11718562.73
+07  DDESONN + LightGBM,7 USD detected,13,98,106,106,11718562.73
+07  DDESONN + LightGBM,1 F1,14,66,73,70,13099819.34
+07  DDESONN + LightGBM,2 Precision,14,66,73,70,13099819.34
+07  DDESONN + LightGBM,3 Recall,14,66,73,70,13099819.34
+07  DDESONN + LightGBM,4 Detected,14,66,73,70,13099819.34
+07  DDESONN + LightGBM,5 False alerts,14,66,73,70,13099819.34
+07  DDESONN + LightGBM,6 Missed,14,66,73,70,13099819.34
+07  DDESONN + LightGBM,7 USD detected,14,66,73,70,13099819.34
+07  DDESONN + LightGBM,1 F1,15,26,27,28,93256.32
+07  DDESONN + LightGBM,2 Precision,15,26,27,28,93256.32
+07  DDESONN + LightGBM,3 Recall,15,26,27,28,93256.32
+07  DDESONN + LightGBM,4 Detected,15,26,27,28,93256.32
+07  DDESONN + LightGBM,5 False alerts,15,26,27,28,93256.32
+07  DDESONN + LightGBM,6 Missed,15,26,27,28,93256.32
+07  DDESONN + LightGBM,7 USD detected,15,26,27,28,93256.32
+07  DDESONN + LightGBM,1 F1,16,26,26,26,111250.22
+07  DDESONN + LightGBM,2 Precision,16,26,26,26,111250.22
+07  DDESONN + LightGBM,3 Recall,16,26,26,26,111250.22
+07  DDESONN + LightGBM,4 Detected,16,26,26,26,111250.22
+07  DDESONN + LightGBM,5 False alerts,16,26,26,26,111250.22
+07  DDESONN + LightGBM,6 Missed,16,26,26,26,111250.22
+07  DDESONN + LightGBM,7 USD detected,16,26,26,26,111250.22
+07  DDESONN + LightGBM,1 F1,17,13,13,15,6629.49
+07  DDESONN + LightGBM,2 Precision,17,13,13,15,6629.49
+07  DDESONN + LightGBM,3 Recall,17,13,13,15,6629.49
+07  DDESONN + LightGBM,4 Detected,17,13,13,15,6629.49
+07  DDESONN + LightGBM,5 False alerts,17,13,13,15,6629.49
+07  DDESONN + LightGBM,6 Missed,17,13,13,15,6629.49
+07  DDESONN + LightGBM,7 USD detected,17,13,13,15,6629.49
+07  DDESONN + LightGBM,1 F1,18,8,8,8,27839.54
+07  DDESONN + LightGBM,2 Precision,18,8,8,8,27839.54
+07  DDESONN + LightGBM,3 Recall,18,8,8,8,27839.54
+07  DDESONN + LightGBM,4 Detected,18,8,8,8,27839.54
+07  DDESONN + LightGBM,5 False alerts,18,8,8,8,27839.54
+07  DDESONN + LightGBM,6 Missed,18,8,8,8,27839.54
+07  DDESONN + LightGBM,7 USD detected,18,8,8,8,27839.54
+08  Keras + Autoencoder*,1 F1,9,242,362,514,50230365.52
+08  Keras + Autoencoder*,2 Precision,9,242,362,514,50230365.52
+08  Keras + Autoencoder*,3 Recall,9,242,362,514,50230365.52
+08  Keras + Autoencoder*,4 Detected,9,242,362,514,50230365.52
+08  Keras + Autoencoder*,5 False alerts,9,242,362,514,50230365.52
+08  Keras + Autoencoder*,6 Missed,9,242,362,514,50230365.52
+08  Keras + Autoencoder*,7 USD detected,9,242,362,514,50230365.52
+08  Keras + Autoencoder*,1 F1,10,235,341,442,44405059.35
+08  Keras + Autoencoder*,2 Precision,10,235,341,442,44405059.35
+08  Keras + Autoencoder*,3 Recall,10,235,341,442,44405059.35
+08  Keras + Autoencoder*,4 Detected,10,235,341,442,44405059.35
+08  Keras + Autoencoder*,5 False alerts,10,235,341,442,44405059.35
+08  Keras + Autoencoder*,6 Missed,10,235,341,442,44405059.35
+08  Keras + Autoencoder*,7 USD detected,10,235,341,442,44405059.35
+08  Keras + Autoencoder*,1 F1,11,188,218,232,61795438.97
+08  Keras + Autoencoder*,2 Precision,11,188,218,232,61795438.97
+08  Keras + Autoencoder*,3 Recall,11,188,218,232,61795438.97
+08  Keras + Autoencoder*,4 Detected,11,188,218,232,61795438.97
+08  Keras + Autoencoder*,5 False alerts,11,188,218,232,61795438.97
+08  Keras + Autoencoder*,6 Missed,11,188,218,232,61795438.97
+08  Keras + Autoencoder*,7 USD detected,11,188,218,232,61795438.97
+08  Keras + Autoencoder*,1 F1,12,159,169,170,1149005.44
+08  Keras + Autoencoder*,2 Precision,12,159,169,170,1149005.44
+08  Keras + Autoencoder*,3 Recall,12,159,169,170,1149005.44
+08  Keras + Autoencoder*,4 Detected,12,159,169,170,1149005.44
+08  Keras + Autoencoder*,5 False alerts,12,159,169,170,1149005.44
+08  Keras + Autoencoder*,6 Missed,12,159,169,170,1149005.44
+08  Keras + Autoencoder*,7 USD detected,12,159,169,170,1149005.44
+08  Keras + Autoencoder*,1 F1,13,94,102,106,11668705.12
+08  Keras + Autoencoder*,2 Precision,13,94,102,106,11668705.12
+08  Keras + Autoencoder*,3 Recall,13,94,102,106,11668705.12
+08  Keras + Autoencoder*,4 Detected,13,94,102,106,11668705.12
+08  Keras + Autoencoder*,5 False alerts,13,94,102,106,11668705.12
+08  Keras + Autoencoder*,6 Missed,13,94,102,106,11668705.12
+08  Keras + Autoencoder*,7 USD detected,13,94,102,106,11668705.12
+08  Keras + Autoencoder*,1 F1,14,64,72,70,13105851.24
+08  Keras + Autoencoder*,2 Precision,14,64,72,70,13105851.24
+08  Keras + Autoencoder*,3 Recall,14,64,72,70,13105851.24
+08  Keras + Autoencoder*,4 Detected,14,64,72,70,13105851.24
+08  Keras + Autoencoder*,5 False alerts,14,64,72,70,13105851.24
+08  Keras + Autoencoder*,6 Missed,14,64,72,70,13105851.24
+08  Keras + Autoencoder*,7 USD detected,14,64,72,70,13105851.24
+08  Keras + Autoencoder*,1 F1,15,27,28,28,93256.32
+08  Keras + Autoencoder*,2 Precision,15,27,28,28,93256.32
+08  Keras + Autoencoder*,3 Recall,15,27,28,28,93256.32
+08  Keras + Autoencoder*,4 Detected,15,27,28,28,93256.32
+08  Keras + Autoencoder*,5 False alerts,15,27,28,28,93256.32
+08  Keras + Autoencoder*,6 Missed,15,27,28,28,93256.32
+08  Keras + Autoencoder*,7 USD detected,15,27,28,28,93256.32
+08  Keras + Autoencoder*,1 F1,16,26,26,26,111250.22
+08  Keras + Autoencoder*,2 Precision,16,26,26,26,111250.22
+08  Keras + Autoencoder*,3 Recall,16,26,26,26,111250.22
+08  Keras + Autoencoder*,4 Detected,16,26,26,26,111250.22
+08  Keras + Autoencoder*,5 False alerts,16,26,26,26,111250.22
+08  Keras + Autoencoder*,6 Missed,16,26,26,26,111250.22
+08  Keras + Autoencoder*,7 USD detected,16,26,26,26,111250.22
+08  Keras + Autoencoder*,1 F1,17,14,14,15,12244.98
+08  Keras + Autoencoder*,2 Precision,17,14,14,15,12244.98
+08  Keras + Autoencoder*,3 Recall,17,14,14,15,12244.98
+08  Keras + Autoencoder*,4 Detected,17,14,14,15,12244.98
+08  Keras + Autoencoder*,5 False alerts,17,14,14,15,12244.98
+08  Keras + Autoencoder*,6 Missed,17,14,14,15,12244.98
+08  Keras + Autoencoder*,7 USD detected,17,14,14,15,12244.98
+08  Keras + Autoencoder*,1 F1,18,8,8,8,27839.54
+08  Keras + Autoencoder*,2 Precision,18,8,8,8,27839.54
+08  Keras + Autoencoder*,3 Recall,18,8,8,8,27839.54
+08  Keras + Autoencoder*,4 Detected,18,8,8,8,27839.54
+08  Keras + Autoencoder*,5 False alerts,18,8,8,8,27839.54
+08  Keras + Autoencoder*,6 Missed,18,8,8,8,27839.54
+08  Keras + Autoencoder*,7 USD detected,18,8,8,8,27839.54
+09  DDESONN + CatBoost,1 F1,9,256,424,514,54921574.18
+09  DDESONN + CatBoost,2 Precision,9,256,424,514,54921574.18
+09  DDESONN + CatBoost,3 Recall,9,256,424,514,54921574.18
+09  DDESONN + CatBoost,4 Detected,9,256,424,514,54921574.18
+09  DDESONN + CatBoost,5 False alerts,9,256,424,514,54921574.18
+09  DDESONN + CatBoost,6 Missed,9,256,424,514,54921574.18
+09  DDESONN + CatBoost,7 USD detected,9,256,424,514,54921574.18
+09  DDESONN + CatBoost,1 F1,10,248,398,442,44493540.64
+09  DDESONN + CatBoost,2 Precision,10,248,398,442,44493540.64
+09  DDESONN + CatBoost,3 Recall,10,248,398,442,44493540.64
+09  DDESONN + CatBoost,4 Detected,10,248,398,442,44493540.64
+09  DDESONN + CatBoost,5 False alerts,10,248,398,442,44493540.64
+09  DDESONN + CatBoost,6 Missed,10,248,398,442,44493540.64
+09  DDESONN + CatBoost,7 USD detected,10,248,398,442,44493540.64
+09  DDESONN + CatBoost,1 F1,11,202,230,232,61920360.53
+09  DDESONN + CatBoost,2 Precision,11,202,230,232,61920360.53
+09  DDESONN + CatBoost,3 Recall,11,202,230,232,61920360.53
+09  DDESONN + CatBoost,4 Detected,11,202,230,232,61920360.53
+09  DDESONN + CatBoost,5 False alerts,11,202,230,232,61920360.53
+09  DDESONN + CatBoost,6 Missed,11,202,230,232,61920360.53
+09  DDESONN + CatBoost,7 USD detected,11,202,230,232,61920360.53
+09  DDESONN + CatBoost,1 F1,12,162,172,170,1158915.15
+09  DDESONN + CatBoost,2 Precision,12,162,172,170,1158915.15
+09  DDESONN + CatBoost,3 Recall,12,162,172,170,1158915.15
+09  DDESONN + CatBoost,4 Detected,12,162,172,170,1158915.15
+09  DDESONN + CatBoost,5 False alerts,12,162,172,170,1158915.15
+09  DDESONN + CatBoost,6 Missed,12,162,172,170,1158915.15
+09  DDESONN + CatBoost,7 USD detected,12,162,172,170,1158915.15
+09  DDESONN + CatBoost,1 F1,13,98,106,106,11718562.73
+09  DDESONN + CatBoost,2 Precision,13,98,106,106,11718562.73
+09  DDESONN + CatBoost,3 Recall,13,98,106,106,11718562.73
+09  DDESONN + CatBoost,4 Detected,13,98,106,106,11718562.73
+09  DDESONN + CatBoost,5 False alerts,13,98,106,106,11718562.73
+09  DDESONN + CatBoost,6 Missed,13,98,106,106,11718562.73
+09  DDESONN + CatBoost,7 USD detected,13,98,106,106,11718562.73
+09  DDESONN + CatBoost,1 F1,14,67,75,70,13099819.34
+09  DDESONN + CatBoost,2 Precision,14,67,75,70,13099819.34
+09  DDESONN + CatBoost,3 Recall,14,67,75,70,13099819.34
+09  DDESONN + CatBoost,4 Detected,14,67,75,70,13099819.34
+09  DDESONN + CatBoost,5 False alerts,14,67,75,70,13099819.34
+09  DDESONN + CatBoost,6 Missed,14,67,75,70,13099819.34
+09  DDESONN + CatBoost,7 USD detected,14,67,75,70,13099819.34
+09  DDESONN + CatBoost,1 F1,15,27,28,28,93256.32
+09  DDESONN + CatBoost,2 Precision,15,27,28,28,93256.32
+09  DDESONN + CatBoost,3 Recall,15,27,28,28,93256.32
+09  DDESONN + CatBoost,4 Detected,15,27,28,28,93256.32
+09  DDESONN + CatBoost,5 False alerts,15,27,28,28,93256.32
+09  DDESONN + CatBoost,6 Missed,15,27,28,28,93256.32
+09  DDESONN + CatBoost,7 USD detected,15,27,28,28,93256.32
+09  DDESONN + CatBoost,1 F1,16,26,26,26,111250.22
+09  DDESONN + CatBoost,2 Precision,16,26,26,26,111250.22
+09  DDESONN + CatBoost,3 Recall,16,26,26,26,111250.22
+09  DDESONN + CatBoost,4 Detected,16,26,26,26,111250.22
+09  DDESONN + CatBoost,5 False alerts,16,26,26,26,111250.22
+09  DDESONN + CatBoost,6 Missed,16,26,26,26,111250.22
+09  DDESONN + CatBoost,7 USD detected,16,26,26,26,111250.22
+09  DDESONN + CatBoost,1 F1,17,13,13,15,6629.49
+09  DDESONN + CatBoost,2 Precision,17,13,13,15,6629.49
+09  DDESONN + CatBoost,3 Recall,17,13,13,15,6629.49
+09  DDESONN + CatBoost,4 Detected,17,13,13,15,6629.49
+09  DDESONN + CatBoost,5 False alerts,17,13,13,15,6629.49
+09  DDESONN + CatBoost,6 Missed,17,13,13,15,6629.49
+09  DDESONN + CatBoost,7 USD detected,17,13,13,15,6629.49
+09  DDESONN + CatBoost,1 F1,18,8,8,8,27839.54
+09  DDESONN + CatBoost,2 Precision,18,8,8,8,27839.54
+09  DDESONN + CatBoost,3 Recall,18,8,8,8,27839.54
+09  DDESONN + CatBoost,4 Detected,18,8,8,8,27839.54
+09  DDESONN + CatBoost,5 False alerts,18,8,8,8,27839.54
+09  DDESONN + CatBoost,6 Missed,18,8,8,8,27839.54
+09  DDESONN + CatBoost,7 USD detected,18,8,8,8,27839.54
+10  DDESONN + Logistic + RF,1 F1,9,253,412,514,61399476.28
+10  DDESONN + Logistic + RF,2 Precision,9,253,412,514,61399476.28
+10  DDESONN + Logistic + RF,3 Recall,9,253,412,514,61399476.28
+10  DDESONN + Logistic + RF,4 Detected,9,253,412,514,61399476.28
+10  DDESONN + Logistic + RF,5 False alerts,9,253,412,514,61399476.28
+10  DDESONN + Logistic + RF,6 Missed,9,253,412,514,61399476.28
+10  DDESONN + Logistic + RF,7 USD detected,9,253,412,514,61399476.28
+10  DDESONN + Logistic + RF,1 F1,10,243,371,442,44479094.94
+10  DDESONN + Logistic + RF,2 Precision,10,243,371,442,44479094.94
+10  DDESONN + Logistic + RF,3 Recall,10,243,371,442,44479094.94
+10  DDESONN + Logistic + RF,4 Detected,10,243,371,442,44479094.94
+10  DDESONN + Logistic + RF,5 False alerts,10,243,371,442,44479094.94
+10  DDESONN + Logistic + RF,6 Missed,10,243,371,442,44479094.94
+10  DDESONN + Logistic + RF,7 USD detected,10,243,371,442,44479094.94
+10  DDESONN + Logistic + RF,1 F1,11,199,226,232,61890443.45
+10  DDESONN + Logistic + RF,2 Precision,11,199,226,232,61890443.45
+10  DDESONN + Logistic + RF,3 Recall,11,199,226,232,61890443.45
+10  DDESONN + Logistic + RF,4 Detected,11,199,226,232,61890443.45
+10  DDESONN + Logistic + RF,5 False alerts,11,199,226,232,61890443.45
+10  DDESONN + Logistic + RF,6 Missed,11,199,226,232,61890443.45
+10  DDESONN + Logistic + RF,7 USD detected,11,199,226,232,61890443.45
+10  DDESONN + Logistic + RF,1 F1,12,157,167,170,1112592.76
+10  DDESONN + Logistic + RF,2 Precision,12,157,167,170,1112592.76
+10  DDESONN + Logistic + RF,3 Recall,12,157,167,170,1112592.76
+10  DDESONN + Logistic + RF,4 Detected,12,157,167,170,1112592.76
+10  DDESONN + Logistic + RF,5 False alerts,12,157,167,170,1112592.76
+10  DDESONN + Logistic + RF,6 Missed,12,157,167,170,1112592.76
+10  DDESONN + Logistic + RF,7 USD detected,12,157,167,170,1112592.76
+10  DDESONN + Logistic + RF,1 F1,13,97,105,106,11694098.16
+10  DDESONN + Logistic + RF,2 Precision,13,97,105,106,11694098.16
+10  DDESONN + Logistic + RF,3 Recall,13,97,105,106,11694098.16
+10  DDESONN + Logistic + RF,4 Detected,13,97,105,106,11694098.16
+10  DDESONN + Logistic + RF,5 False alerts,13,97,105,106,11694098.16
+10  DDESONN + Logistic + RF,6 Missed,13,97,105,106,11694098.16
+10  DDESONN + Logistic + RF,7 USD detected,13,97,105,106,11694098.16
+10  DDESONN + Logistic + RF,1 F1,14,66,74,70,13105851.24
+10  DDESONN + Logistic + RF,2 Precision,14,66,74,70,13105851.24
+10  DDESONN + Logistic + RF,3 Recall,14,66,74,70,13105851.24
+10  DDESONN + Logistic + RF,4 Detected,14,66,74,70,13105851.24
+10  DDESONN + Logistic + RF,5 False alerts,14,66,74,70,13105851.24
+10  DDESONN + Logistic + RF,6 Missed,14,66,74,70,13105851.24
+10  DDESONN + Logistic + RF,7 USD detected,14,66,74,70,13105851.24
+10  DDESONN + Logistic + RF,1 F1,15,27,28,28,93256.32
+10  DDESONN + Logistic + RF,2 Precision,15,27,28,28,93256.32
+10  DDESONN + Logistic + RF,3 Recall,15,27,28,28,93256.32
+10  DDESONN + Logistic + RF,4 Detected,15,27,28,28,93256.32
+10  DDESONN + Logistic + RF,5 False alerts,15,27,28,28,93256.32
+10  DDESONN + Logistic + RF,6 Missed,15,27,28,28,93256.32
+10  DDESONN + Logistic + RF,7 USD detected,15,27,28,28,93256.32
+10  DDESONN + Logistic + RF,1 F1,16,26,26,26,111250.22
+10  DDESONN + Logistic + RF,2 Precision,16,26,26,26,111250.22
+10  DDESONN + Logistic + RF,3 Recall,16,26,26,26,111250.22
+10  DDESONN + Logistic + RF,4 Detected,16,26,26,26,111250.22
+10  DDESONN + Logistic + RF,5 False alerts,16,26,26,26,111250.22
+10  DDESONN + Logistic + RF,6 Missed,16,26,26,26,111250.22
+10  DDESONN + Logistic + RF,7 USD detected,16,26,26,26,111250.22
+10  DDESONN + Logistic + RF,1 F1,17,13,13,15,6629.49
+10  DDESONN + Logistic + RF,2 Precision,17,13,13,15,6629.49
+10  DDESONN + Logistic + RF,3 Recall,17,13,13,15,6629.49
+10  DDESONN + Logistic + RF,4 Detected,17,13,13,15,6629.49
+10  DDESONN + Logistic + RF,5 False alerts,17,13,13,15,6629.49
+10  DDESONN + Logistic + RF,6 Missed,17,13,13,15,6629.49
+10  DDESONN + Logistic + RF,7 USD detected,17,13,13,15,6629.49
+10  DDESONN + Logistic + RF,1 F1,18,8,8,8,27839.54
+10  DDESONN + Logistic + RF,2 Precision,18,8,8,8,27839.54
+10  DDESONN + Logistic + RF,3 Recall,18,8,8,8,27839.54
+10  DDESONN + Logistic + RF,4 Detected,18,8,8,8,27839.54
+10  DDESONN + Logistic + RF,5 False alerts,18,8,8,8,27839.54
+10  DDESONN + Logistic + RF,6 Missed,18,8,8,8,27839.54
+10  DDESONN + Logistic + RF,7 USD detected,18,8,8,8,27839.54
+11  Keras + LightGBM,1 F1,9,259,434,514,43885510.8
+11  Keras + LightGBM,2 Precision,9,259,434,514,43885510.8
+11  Keras + LightGBM,3 Recall,9,259,434,514,43885510.8
+11  Keras + LightGBM,4 Detected,9,259,434,514,43885510.8
+11  Keras + LightGBM,5 False alerts,9,259,434,514,43885510.8
+11  Keras + LightGBM,6 Missed,9,259,434,514,43885510.8
+11  Keras + LightGBM,7 USD detected,9,259,434,514,43885510.8
+11  Keras + LightGBM,1 F1,10,245,399,442,44495585.78
+11  Keras + LightGBM,2 Precision,10,245,399,442,44495585.78
+11  Keras + LightGBM,3 Recall,10,245,399,442,44495585.78
+11  Keras + LightGBM,4 Detected,10,245,399,442,44495585.78
+11  Keras + LightGBM,5 False alerts,10,245,399,442,44495585.78
+11  Keras + LightGBM,6 Missed,10,245,399,442,44495585.78
+11  Keras + LightGBM,7 USD detected,10,245,399,442,44495585.78
+11  Keras + LightGBM,1 F1,11,204,233,232,61939956.97
+11  Keras + LightGBM,2 Precision,11,204,233,232,61939956.97
+11  Keras + LightGBM,3 Recall,11,204,233,232,61939956.97
+11  Keras + LightGBM,4 Detected,11,204,233,232,61939956.97
+11  Keras + LightGBM,5 False alerts,11,204,233,232,61939956.97
+11  Keras + LightGBM,6 Missed,11,204,233,232,61939956.97
+11  Keras + LightGBM,7 USD detected,11,204,233,232,61939956.97
+11  Keras + LightGBM,1 F1,12,164,174,170,1162583.62
+11  Keras + LightGBM,2 Precision,12,164,174,170,1162583.62
+11  Keras + LightGBM,3 Recall,12,164,174,170,1162583.62
+11  Keras + LightGBM,4 Detected,12,164,174,170,1162583.62
+11  Keras + LightGBM,5 False alerts,12,164,174,170,1162583.62
+11  Keras + LightGBM,6 Missed,12,164,174,170,1162583.62
+11  Keras + LightGBM,7 USD detected,12,164,174,170,1162583.62
+11  Keras + LightGBM,1 F1,13,98,106,106,11709206.29
+11  Keras + LightGBM,2 Precision,13,98,106,106,11709206.29
+11  Keras + LightGBM,3 Recall,13,98,106,106,11709206.29
+11  Keras + LightGBM,4 Detected,13,98,106,106,11709206.29
+11  Keras + LightGBM,5 False alerts,13,98,106,106,11709206.29
+11  Keras + LightGBM,6 Missed,13,98,106,106,11709206.29
+11  Keras + LightGBM,7 USD detected,13,98,106,106,11709206.29
+11  Keras + LightGBM,1 F1,14,68,76,70,13105851.24
+11  Keras + LightGBM,2 Precision,14,68,76,70,13105851.24
+11  Keras + LightGBM,3 Recall,14,68,76,70,13105851.24
+11  Keras + LightGBM,4 Detected,14,68,76,70,13105851.24
+11  Keras + LightGBM,5 False alerts,14,68,76,70,13105851.24
+11  Keras + LightGBM,6 Missed,14,68,76,70,13105851.24
+11  Keras + LightGBM,7 USD detected,14,68,76,70,13105851.24
+11  Keras + LightGBM,1 F1,15,27,28,28,93256.32
+11  Keras + LightGBM,2 Precision,15,27,28,28,93256.32
+11  Keras + LightGBM,3 Recall,15,27,28,28,93256.32
+11  Keras + LightGBM,4 Detected,15,27,28,28,93256.32
+11  Keras + LightGBM,5 False alerts,15,27,28,28,93256.32
+11  Keras + LightGBM,6 Missed,15,27,28,28,93256.32
+11  Keras + LightGBM,7 USD detected,15,27,28,28,93256.32
+11  Keras + LightGBM,1 F1,16,26,26,26,111250.22
+11  Keras + LightGBM,2 Precision,16,26,26,26,111250.22
+11  Keras + LightGBM,3 Recall,16,26,26,26,111250.22
+11  Keras + LightGBM,4 Detected,16,26,26,26,111250.22
+11  Keras + LightGBM,5 False alerts,16,26,26,26,111250.22
+11  Keras + LightGBM,6 Missed,16,26,26,26,111250.22
+11  Keras + LightGBM,7 USD detected,16,26,26,26,111250.22
+11  Keras + LightGBM,1 F1,17,14,14,15,12244.98
+11  Keras + LightGBM,2 Precision,17,14,14,15,12244.98
+11  Keras + LightGBM,3 Recall,17,14,14,15,12244.98
+11  Keras + LightGBM,4 Detected,17,14,14,15,12244.98
+11  Keras + LightGBM,5 False alerts,17,14,14,15,12244.98
+11  Keras + LightGBM,6 Missed,17,14,14,15,12244.98
+11  Keras + LightGBM,7 USD detected,17,14,14,15,12244.98
+11  Keras + LightGBM,1 F1,18,8,8,8,27839.54
+11  Keras + LightGBM,2 Precision,18,8,8,8,27839.54
+11  Keras + LightGBM,3 Recall,18,8,8,8,27839.54
+11  Keras + LightGBM,4 Detected,18,8,8,8,27839.54
+11  Keras + LightGBM,5 False alerts,18,8,8,8,27839.54
+11  Keras + LightGBM,6 Missed,18,8,8,8,27839.54
+11  Keras + LightGBM,7 USD detected,18,8,8,8,27839.54
+12  DDESONN + Autoencoder*,1 F1,9,253,394,514,61406524.87
+12  DDESONN + Autoencoder*,2 Precision,9,253,394,514,61406524.87
+12  DDESONN + Autoencoder*,3 Recall,9,253,394,514,61406524.87
+12  DDESONN + Autoencoder*,4 Detected,9,253,394,514,61406524.87
+12  DDESONN + Autoencoder*,5 False alerts,9,253,394,514,61406524.87
+12  DDESONN + Autoencoder*,6 Missed,9,253,394,514,61406524.87
+12  DDESONN + Autoencoder*,7 USD detected,9,253,394,514,61406524.87
+12  DDESONN + Autoencoder*,1 F1,10,241,381,442,44466167.98
+12  DDESONN + Autoencoder*,2 Precision,10,241,381,442,44466167.98
+12  DDESONN + Autoencoder*,3 Recall,10,241,381,442,44466167.98
+12  DDESONN + Autoencoder*,4 Detected,10,241,381,442,44466167.98
+12  DDESONN + Autoencoder*,5 False alerts,10,241,381,442,44466167.98
+12  DDESONN + Autoencoder*,6 Missed,10,241,381,442,44466167.98
+12  DDESONN + Autoencoder*,7 USD detected,10,241,381,442,44466167.98
+12  DDESONN + Autoencoder*,1 F1,11,197,226,232,61897709.85
+12  DDESONN + Autoencoder*,2 Precision,11,197,226,232,61897709.85
+12  DDESONN + Autoencoder*,3 Recall,11,197,226,232,61897709.85
+12  DDESONN + Autoencoder*,4 Detected,11,197,226,232,61897709.85
+12  DDESONN + Autoencoder*,5 False alerts,11,197,226,232,61897709.85
+12  DDESONN + Autoencoder*,6 Missed,11,197,226,232,61897709.85
+12  DDESONN + Autoencoder*,7 USD detected,11,197,226,232,61897709.85
+12  DDESONN + Autoencoder*,1 F1,12,156,166,170,1143532.71
+12  DDESONN + Autoencoder*,2 Precision,12,156,166,170,1143532.71
+12  DDESONN + Autoencoder*,3 Recall,12,156,166,170,1143532.71
+12  DDESONN + Autoencoder*,4 Detected,12,156,166,170,1143532.71
+12  DDESONN + Autoencoder*,5 False alerts,12,156,166,170,1143532.71
+12  DDESONN + Autoencoder*,6 Missed,12,156,166,170,1143532.71
+12  DDESONN + Autoencoder*,7 USD detected,12,156,166,170,1143532.71
+12  DDESONN + Autoencoder*,1 F1,13,96,104,106,11722239.34
+12  DDESONN + Autoencoder*,2 Precision,13,96,104,106,11722239.34
+12  DDESONN + Autoencoder*,3 Recall,13,96,104,106,11722239.34
+12  DDESONN + Autoencoder*,4 Detected,13,96,104,106,11722239.34
+12  DDESONN + Autoencoder*,5 False alerts,13,96,104,106,11722239.34
+12  DDESONN + Autoencoder*,6 Missed,13,96,104,106,11722239.34
+12  DDESONN + Autoencoder*,7 USD detected,13,96,104,106,11722239.34
+12  DDESONN + Autoencoder*,1 F1,14,65,73,70,13093342.15
+12  DDESONN + Autoencoder*,2 Precision,14,65,73,70,13093342.15
+12  DDESONN + Autoencoder*,3 Recall,14,65,73,70,13093342.15
+12  DDESONN + Autoencoder*,4 Detected,14,65,73,70,13093342.15
+12  DDESONN + Autoencoder*,5 False alerts,14,65,73,70,13093342.15
+12  DDESONN + Autoencoder*,6 Missed,14,65,73,70,13093342.15
+12  DDESONN + Autoencoder*,7 USD detected,14,65,73,70,13093342.15
+12  DDESONN + Autoencoder*,1 F1,15,26,27,28,93256.32
+12  DDESONN + Autoencoder*,2 Precision,15,26,27,28,93256.32
+12  DDESONN + Autoencoder*,3 Recall,15,26,27,28,93256.32
+12  DDESONN + Autoencoder*,4 Detected,15,26,27,28,93256.32
+12  DDESONN + Autoencoder*,5 False alerts,15,26,27,28,93256.32
+12  DDESONN + Autoencoder*,6 Missed,15,26,27,28,93256.32
+12  DDESONN + Autoencoder*,7 USD detected,15,26,27,28,93256.32
+12  DDESONN + Autoencoder*,1 F1,16,26,26,26,111250.22
+12  DDESONN + Autoencoder*,2 Precision,16,26,26,26,111250.22
+12  DDESONN + Autoencoder*,3 Recall,16,26,26,26,111250.22
+12  DDESONN + Autoencoder*,4 Detected,16,26,26,26,111250.22
+12  DDESONN + Autoencoder*,5 False alerts,16,26,26,26,111250.22
+12  DDESONN + Autoencoder*,6 Missed,16,26,26,26,111250.22
+12  DDESONN + Autoencoder*,7 USD detected,16,26,26,26,111250.22
+12  DDESONN + Autoencoder*,1 F1,17,15,15,15,12244.98
+12  DDESONN + Autoencoder*,2 Precision,17,15,15,15,12244.98
+12  DDESONN + Autoencoder*,3 Recall,17,15,15,15,12244.98
+12  DDESONN + Autoencoder*,4 Detected,17,15,15,15,12244.98
+12  DDESONN + Autoencoder*,5 False alerts,17,15,15,15,12244.98
+12  DDESONN + Autoencoder*,6 Missed,17,15,15,15,12244.98
+12  DDESONN + Autoencoder*,7 USD detected,17,15,15,15,12244.98
+12  DDESONN + Autoencoder*,1 F1,18,8,8,8,27839.54
+12  DDESONN + Autoencoder*,2 Precision,18,8,8,8,27839.54
+12  DDESONN + Autoencoder*,3 Recall,18,8,8,8,27839.54
+12  DDESONN + Autoencoder*,4 Detected,18,8,8,8,27839.54
+12  DDESONN + Autoencoder*,5 False alerts,18,8,8,8,27839.54
+12  DDESONN + Autoencoder*,6 Missed,18,8,8,8,27839.54
+12  DDESONN + Autoencoder*,7 USD detected,18,8,8,8,27839.54
+13  DDESONN + Keras,1 F1,9,250,379,514,50248222.04
+13  DDESONN + Keras,2 Precision,9,250,379,514,50248222.04
+13  DDESONN + Keras,3 Recall,9,250,379,514,50248222.04
+13  DDESONN + Keras,4 Detected,9,250,379,514,50248222.04
+13  DDESONN + Keras,5 False alerts,9,250,379,514,50248222.04
+13  DDESONN + Keras,6 Missed,9,250,379,514,50248222.04
+13  DDESONN + Keras,7 USD detected,9,250,379,514,50248222.04
+13  DDESONN + Keras,1 F1,10,234,369,442,44417697.71
+13  DDESONN + Keras,2 Precision,10,234,369,442,44417697.71
+13  DDESONN + Keras,3 Recall,10,234,369,442,44417697.71
+13  DDESONN + Keras,4 Detected,10,234,369,442,44417697.71
+13  DDESONN + Keras,5 False alerts,10,234,369,442,44417697.71
+13  DDESONN + Keras,6 Missed,10,234,369,442,44417697.71
+13  DDESONN + Keras,7 USD detected,10,234,369,442,44417697.71
+13  DDESONN + Keras,1 F1,11,192,221,232,61833527.97
+13  DDESONN + Keras,2 Precision,11,192,221,232,61833527.97
+13  DDESONN + Keras,3 Recall,11,192,221,232,61833527.97
+13  DDESONN + Keras,4 Detected,11,192,221,232,61833527.97
+13  DDESONN + Keras,5 False alerts,11,192,221,232,61833527.97
+13  DDESONN + Keras,6 Missed,11,192,221,232,61833527.97
+13  DDESONN + Keras,7 USD detected,11,192,221,232,61833527.97
+13  DDESONN + Keras,1 F1,12,159,169,170,1145336.97
+13  DDESONN + Keras,2 Precision,12,159,169,170,1145336.97
+13  DDESONN + Keras,3 Recall,12,159,169,170,1145336.97
+13  DDESONN + Keras,4 Detected,12,159,169,170,1145336.97
+13  DDESONN + Keras,5 False alerts,12,159,169,170,1145336.97
+13  DDESONN + Keras,6 Missed,12,159,169,170,1145336.97
+13  DDESONN + Keras,7 USD detected,12,159,169,170,1145336.97
+13  DDESONN + Keras,1 F1,13,94,102,106,11664788.78
+13  DDESONN + Keras,2 Precision,13,94,102,106,11664788.78
+13  DDESONN + Keras,3 Recall,13,94,102,106,11664788.78
+13  DDESONN + Keras,4 Detected,13,94,102,106,11664788.78
+13  DDESONN + Keras,5 False alerts,13,94,102,106,11664788.78
+13  DDESONN + Keras,6 Missed,13,94,102,106,11664788.78
+13  DDESONN + Keras,7 USD detected,13,94,102,106,11664788.78
+13  DDESONN + Keras,1 F1,14,65,73,70,13099819.34
+13  DDESONN + Keras,2 Precision,14,65,73,70,13099819.34
+13  DDESONN + Keras,3 Recall,14,65,73,70,13099819.34
+13  DDESONN + Keras,4 Detected,14,65,73,70,13099819.34
+13  DDESONN + Keras,5 False alerts,14,65,73,70,13099819.34
+13  DDESONN + Keras,6 Missed,14,65,73,70,13099819.34
+13  DDESONN + Keras,7 USD detected,14,65,73,70,13099819.34
+13  DDESONN + Keras,1 F1,15,27,28,28,93256.32
+13  DDESONN + Keras,2 Precision,15,27,28,28,93256.32
+13  DDESONN + Keras,3 Recall,15,27,28,28,93256.32
+13  DDESONN + Keras,4 Detected,15,27,28,28,93256.32
+13  DDESONN + Keras,5 False alerts,15,27,28,28,93256.32
+13  DDESONN + Keras,6 Missed,15,27,28,28,93256.32
+13  DDESONN + Keras,7 USD detected,15,27,28,28,93256.32
+13  DDESONN + Keras,1 F1,16,26,26,26,111250.22
+13  DDESONN + Keras,2 Precision,16,26,26,26,111250.22
+13  DDESONN + Keras,3 Recall,16,26,26,26,111250.22
+13  DDESONN + Keras,4 Detected,16,26,26,26,111250.22
+13  DDESONN + Keras,5 False alerts,16,26,26,26,111250.22
+13  DDESONN + Keras,6 Missed,16,26,26,26,111250.22
+13  DDESONN + Keras,7 USD detected,16,26,26,26,111250.22
+13  DDESONN + Keras,1 F1,17,14,14,15,12244.98
+13  DDESONN + Keras,2 Precision,17,14,14,15,12244.98
+13  DDESONN + Keras,3 Recall,17,14,14,15,12244.98
+13  DDESONN + Keras,4 Detected,17,14,14,15,12244.98
+13  DDESONN + Keras,5 False alerts,17,14,14,15,12244.98
+13  DDESONN + Keras,6 Missed,17,14,14,15,12244.98
+13  DDESONN + Keras,7 USD detected,17,14,14,15,12244.98
+13  DDESONN + Keras,1 F1,18,8,8,8,27839.54
+13  DDESONN + Keras,2 Precision,18,8,8,8,27839.54
+13  DDESONN + Keras,3 Recall,18,8,8,8,27839.54
+13  DDESONN + Keras,4 Detected,18,8,8,8,27839.54
+13  DDESONN + Keras,5 False alerts,18,8,8,8,27839.54
+13  DDESONN + Keras,6 Missed,18,8,8,8,27839.54
+13  DDESONN + Keras,7 USD detected,18,8,8,8,27839.54
+14  Keras + CatBoost,1 F1,9,258,423,514,43839146.64
+14  Keras + CatBoost,2 Precision,9,258,423,514,43839146.64
+14  Keras + CatBoost,3 Recall,9,258,423,514,43839146.64
+14  Keras + CatBoost,4 Detected,9,258,423,514,43839146.64
+14  Keras + CatBoost,5 False alerts,9,258,423,514,43839146.64
+14  Keras + CatBoost,6 Missed,9,258,423,514,43839146.64
+14  Keras + CatBoost,7 USD detected,9,258,423,514,43839146.64
+14  Keras + CatBoost,1 F1,10,243,410,442,44480696.18
+14  Keras + CatBoost,2 Precision,10,243,410,442,44480696.18
+14  Keras + CatBoost,3 Recall,10,243,410,442,44480696.18
+14  Keras + CatBoost,4 Detected,10,243,410,442,44480696.18
+14  Keras + CatBoost,5 False alerts,10,243,410,442,44480696.18
+14  Keras + CatBoost,6 Missed,10,243,410,442,44480696.18
+14  Keras + CatBoost,7 USD detected,10,243,410,442,44480696.18
+14  Keras + CatBoost,1 F1,11,204,233,232,61908556.68
+14  Keras + CatBoost,2 Precision,11,204,233,232,61908556.68
+14  Keras + CatBoost,3 Recall,11,204,233,232,61908556.68
+14  Keras + CatBoost,4 Detected,11,204,233,232,61908556.68
+14  Keras + CatBoost,5 False alerts,11,204,233,232,61908556.68
+14  Keras + CatBoost,6 Missed,11,204,233,232,61908556.68
+14  Keras + CatBoost,7 USD detected,11,204,233,232,61908556.68
+14  Keras + CatBoost,1 F1,12,161,172,170,1145098.81
+14  Keras + CatBoost,2 Precision,12,161,172,170,1145098.81
+14  Keras + CatBoost,3 Recall,12,161,172,170,1145098.81
+14  Keras + CatBoost,4 Detected,12,161,172,170,1145098.81
+14  Keras + CatBoost,5 False alerts,12,161,172,170,1145098.81
+14  Keras + CatBoost,6 Missed,12,161,172,170,1145098.81
+14  Keras + CatBoost,7 USD detected,12,161,172,170,1145098.81
+14  Keras + CatBoost,1 F1,13,97,105,106,11705289.95
+14  Keras + CatBoost,2 Precision,13,97,105,106,11705289.95
+14  Keras + CatBoost,3 Recall,13,97,105,106,11705289.95
+14  Keras + CatBoost,4 Detected,13,97,105,106,11705289.95
+14  Keras + CatBoost,5 False alerts,13,97,105,106,11705289.95
+14  Keras + CatBoost,6 Missed,13,97,105,106,11705289.95
+14  Keras + CatBoost,7 USD detected,13,97,105,106,11705289.95
+14  Keras + CatBoost,1 F1,14,69,77,70,13117073.18
+14  Keras + CatBoost,2 Precision,14,69,77,70,13117073.18
+14  Keras + CatBoost,3 Recall,14,69,77,70,13117073.18
+14  Keras + CatBoost,4 Detected,14,69,77,70,13117073.18
+14  Keras + CatBoost,5 False alerts,14,69,77,70,13117073.18
+14  Keras + CatBoost,6 Missed,14,69,77,70,13117073.18
+14  Keras + CatBoost,7 USD detected,14,69,77,70,13117073.18
+14  Keras + CatBoost,1 F1,15,27,28,28,93256.32
+14  Keras + CatBoost,2 Precision,15,27,28,28,93256.32
+14  Keras + CatBoost,3 Recall,15,27,28,28,93256.32
+14  Keras + CatBoost,4 Detected,15,27,28,28,93256.32
+14  Keras + CatBoost,5 False alerts,15,27,28,28,93256.32
+14  Keras + CatBoost,6 Missed,15,27,28,28,93256.32
+14  Keras + CatBoost,7 USD detected,15,27,28,28,93256.32
+14  Keras + CatBoost,1 F1,16,26,26,26,111250.22
+14  Keras + CatBoost,2 Precision,16,26,26,26,111250.22
+14  Keras + CatBoost,3 Recall,16,26,26,26,111250.22
+14  Keras + CatBoost,4 Detected,16,26,26,26,111250.22
+14  Keras + CatBoost,5 False alerts,16,26,26,26,111250.22
+14  Keras + CatBoost,6 Missed,16,26,26,26,111250.22
+14  Keras + CatBoost,7 USD detected,16,26,26,26,111250.22
+14  Keras + CatBoost,1 F1,17,13,13,15,6629.49
+14  Keras + CatBoost,2 Precision,17,13,13,15,6629.49
+14  Keras + CatBoost,3 Recall,17,13,13,15,6629.49
+14  Keras + CatBoost,4 Detected,17,13,13,15,6629.49
+14  Keras + CatBoost,5 False alerts,17,13,13,15,6629.49
+14  Keras + CatBoost,6 Missed,17,13,13,15,6629.49
+14  Keras + CatBoost,7 USD detected,17,13,13,15,6629.49
+14  Keras + CatBoost,1 F1,18,8,8,8,27839.54
+14  Keras + CatBoost,2 Precision,18,8,8,8,27839.54
+14  Keras + CatBoost,3 Recall,18,8,8,8,27839.54
+14  Keras + CatBoost,4 Detected,18,8,8,8,27839.54
+14  Keras + CatBoost,5 False alerts,18,8,8,8,27839.54
+14  Keras + CatBoost,6 Missed,18,8,8,8,27839.54
+14  Keras + CatBoost,7 USD detected,18,8,8,8,27839.54
+15  DDESONN + XGBoost,1 F1,9,255,436,514,50343068.44
+15  DDESONN + XGBoost,2 Precision,9,255,436,514,50343068.44
+15  DDESONN + XGBoost,3 Recall,9,255,436,514,50343068.44
+15  DDESONN + XGBoost,4 Detected,9,255,436,514,50343068.44
+15  DDESONN + XGBoost,5 False alerts,9,255,436,514,50343068.44
+15  DDESONN + XGBoost,6 Missed,9,255,436,514,50343068.44
+15  DDESONN + XGBoost,7 USD detected,9,255,436,514,50343068.44
+15  DDESONN + XGBoost,1 F1,10,254,420,442,44527021.23
+15  DDESONN + XGBoost,2 Precision,10,254,420,442,44527021.23
+15  DDESONN + XGBoost,3 Recall,10,254,420,442,44527021.23
+15  DDESONN + XGBoost,4 Detected,10,254,420,442,44527021.23
+15  DDESONN + XGBoost,5 False alerts,10,254,420,442,44527021.23
+15  DDESONN + XGBoost,6 Missed,10,254,420,442,44527021.23
+15  DDESONN + XGBoost,7 USD detected,10,254,420,442,44527021.23
+15  DDESONN + XGBoost,1 F1,11,202,230,232,61932249.73
+15  DDESONN + XGBoost,2 Precision,11,202,230,232,61932249.73
+15  DDESONN + XGBoost,3 Recall,11,202,230,232,61932249.73
+15  DDESONN + XGBoost,4 Detected,11,202,230,232,61932249.73
+15  DDESONN + XGBoost,5 False alerts,11,202,230,232,61932249.73
+15  DDESONN + XGBoost,6 Missed,11,202,230,232,61932249.73
+15  DDESONN + XGBoost,7 USD detected,11,202,230,232,61932249.73
+15  DDESONN + XGBoost,1 F1,12,160,170,170,1166010.73
+15  DDESONN + XGBoost,2 Precision,12,160,170,170,1166010.73
+15  DDESONN + XGBoost,3 Recall,12,160,170,170,1166010.73
+15  DDESONN + XGBoost,4 Detected,12,160,170,170,1166010.73
+15  DDESONN + XGBoost,5 False alerts,12,160,170,170,1166010.73
+15  DDESONN + XGBoost,6 Missed,12,160,170,170,1166010.73
+15  DDESONN + XGBoost,7 USD detected,12,160,170,170,1166010.73
+15  DDESONN + XGBoost,1 F1,13,100,108,106,11728632.56
+15  DDESONN + XGBoost,2 Precision,13,100,108,106,11728632.56
+15  DDESONN + XGBoost,3 Recall,13,100,108,106,11728632.56
+15  DDESONN + XGBoost,4 Detected,13,100,108,106,11728632.56
+15  DDESONN + XGBoost,5 False alerts,13,100,108,106,11728632.56
+15  DDESONN + XGBoost,6 Missed,13,100,108,106,11728632.56
+15  DDESONN + XGBoost,7 USD detected,13,100,108,106,11728632.56
+15  DDESONN + XGBoost,1 F1,14,67,74,70,13099819.34
+15  DDESONN + XGBoost,2 Precision,14,67,74,70,13099819.34
+15  DDESONN + XGBoost,3 Recall,14,67,74,70,13099819.34
+15  DDESONN + XGBoost,4 Detected,14,67,74,70,13099819.34
+15  DDESONN + XGBoost,5 False alerts,14,67,74,70,13099819.34
+15  DDESONN + XGBoost,6 Missed,14,67,74,70,13099819.34
+15  DDESONN + XGBoost,7 USD detected,14,67,74,70,13099819.34
+15  DDESONN + XGBoost,1 F1,15,27,28,28,93256.32
+15  DDESONN + XGBoost,2 Precision,15,27,28,28,93256.32
+15  DDESONN + XGBoost,3 Recall,15,27,28,28,93256.32
+15  DDESONN + XGBoost,4 Detected,15,27,28,28,93256.32
+15  DDESONN + XGBoost,5 False alerts,15,27,28,28,93256.32
+15  DDESONN + XGBoost,6 Missed,15,27,28,28,93256.32
+15  DDESONN + XGBoost,7 USD detected,15,27,28,28,93256.32
+15  DDESONN + XGBoost,1 F1,16,25,25,26,111250.22
+15  DDESONN + XGBoost,2 Precision,16,25,25,26,111250.22
+15  DDESONN + XGBoost,3 Recall,16,25,25,26,111250.22
+15  DDESONN + XGBoost,4 Detected,16,25,25,26,111250.22
+15  DDESONN + XGBoost,5 False alerts,16,25,25,26,111250.22
+15  DDESONN + XGBoost,6 Missed,16,25,25,26,111250.22
+15  DDESONN + XGBoost,7 USD detected,16,25,25,26,111250.22
+15  DDESONN + XGBoost,1 F1,17,14,14,15,12244.98
+15  DDESONN + XGBoost,2 Precision,17,14,14,15,12244.98
+15  DDESONN + XGBoost,3 Recall,17,14,14,15,12244.98
+15  DDESONN + XGBoost,4 Detected,17,14,14,15,12244.98
+15  DDESONN + XGBoost,5 False alerts,17,14,14,15,12244.98
+15  DDESONN + XGBoost,6 Missed,17,14,14,15,12244.98
+15  DDESONN + XGBoost,7 USD detected,17,14,14,15,12244.98
+15  DDESONN + XGBoost,1 F1,18,8,8,8,27839.54
+15  DDESONN + XGBoost,2 Precision,18,8,8,8,27839.54
+15  DDESONN + XGBoost,3 Recall,18,8,8,8,27839.54
+15  DDESONN + XGBoost,4 Detected,18,8,8,8,27839.54
+15  DDESONN + XGBoost,5 False alerts,18,8,8,8,27839.54
+15  DDESONN + XGBoost,6 Missed,18,8,8,8,27839.54
+15  DDESONN + XGBoost,7 USD detected,18,8,8,8,27839.54
+16  Keras standalone,1 F1,9,244,363,514,50226202.73
+16  Keras standalone,2 Precision,9,244,363,514,50226202.73
+16  Keras standalone,3 Recall,9,244,363,514,50226202.73
+16  Keras standalone,4 Detected,9,244,363,514,50226202.73
+16  Keras standalone,5 False alerts,9,244,363,514,50226202.73
+16  Keras standalone,6 Missed,9,244,363,514,50226202.73
+16  Keras standalone,7 USD detected,9,244,363,514,50226202.73
+16  Keras standalone,1 F1,10,227,349,442,44364702.17
+16  Keras standalone,2 Precision,10,227,349,442,44364702.17
+16  Keras standalone,3 Recall,10,227,349,442,44364702.17
+16  Keras standalone,4 Detected,10,227,349,442,44364702.17
+16  Keras standalone,5 False alerts,10,227,349,442,44364702.17
+16  Keras standalone,6 Missed,10,227,349,442,44364702.17
+16  Keras standalone,7 USD detected,10,227,349,442,44364702.17
+16  Keras standalone,1 F1,11,185,214,232,60640419.51
+16  Keras standalone,2 Precision,11,185,214,232,60640419.51
+16  Keras standalone,3 Recall,11,185,214,232,60640419.51
+16  Keras standalone,4 Detected,11,185,214,232,60640419.51
+16  Keras standalone,5 False alerts,11,185,214,232,60640419.51
+16  Keras standalone,6 Missed,11,185,214,232,60640419.51
+16  Keras standalone,7 USD detected,11,185,214,232,60640419.51
+16  Keras standalone,1 F1,12,157,167,170,1133818.7
+16  Keras standalone,2 Precision,12,157,167,170,1133818.7
+16  Keras standalone,3 Recall,12,157,167,170,1133818.7
+16  Keras standalone,4 Detected,12,157,167,170,1133818.7
+16  Keras standalone,5 False alerts,12,157,167,170,1133818.7
+16  Keras standalone,6 Missed,12,157,167,170,1133818.7
+16  Keras standalone,7 USD detected,12,157,167,170,1133818.7
+16  Keras standalone,1 F1,13,90,98,106,11654442.23
+16  Keras standalone,2 Precision,13,90,98,106,11654442.23
+16  Keras standalone,3 Recall,13,90,98,106,11654442.23
+16  Keras standalone,4 Detected,13,90,98,106,11654442.23
+16  Keras standalone,5 False alerts,13,90,98,106,11654442.23
+16  Keras standalone,6 Missed,13,90,98,106,11654442.23
+16  Keras standalone,7 USD detected,13,90,98,106,11654442.23
+16  Keras standalone,1 F1,14,63,71,70,13099819.34
+16  Keras standalone,2 Precision,14,63,71,70,13099819.34
+16  Keras standalone,3 Recall,14,63,71,70,13099819.34
+16  Keras standalone,4 Detected,14,63,71,70,13099819.34
+16  Keras standalone,5 False alerts,14,63,71,70,13099819.34
+16  Keras standalone,6 Missed,14,63,71,70,13099819.34
+16  Keras standalone,7 USD detected,14,63,71,70,13099819.34
+16  Keras standalone,1 F1,15,27,28,28,93256.32
+16  Keras standalone,2 Precision,15,27,28,28,93256.32
+16  Keras standalone,3 Recall,15,27,28,28,93256.32
+16  Keras standalone,4 Detected,15,27,28,28,93256.32
+16  Keras standalone,5 False alerts,15,27,28,28,93256.32
+16  Keras standalone,6 Missed,15,27,28,28,93256.32
+16  Keras standalone,7 USD detected,15,27,28,28,93256.32
+16  Keras standalone,1 F1,16,26,26,26,111250.22
+16  Keras standalone,2 Precision,16,26,26,26,111250.22
+16  Keras standalone,3 Recall,16,26,26,26,111250.22
+16  Keras standalone,4 Detected,16,26,26,26,111250.22
+16  Keras standalone,5 False alerts,16,26,26,26,111250.22
+16  Keras standalone,6 Missed,16,26,26,26,111250.22
+16  Keras standalone,7 USD detected,16,26,26,26,111250.22
+16  Keras standalone,1 F1,17,14,14,15,12244.98
+16  Keras standalone,2 Precision,17,14,14,15,12244.98
+16  Keras standalone,3 Recall,17,14,14,15,12244.98
+16  Keras standalone,4 Detected,17,14,14,15,12244.98
+16  Keras standalone,5 False alerts,17,14,14,15,12244.98
+16  Keras standalone,6 Missed,17,14,14,15,12244.98
+16  Keras standalone,7 USD detected,17,14,14,15,12244.98
+16  Keras standalone,1 F1,18,8,8,8,27839.54
+16  Keras standalone,2 Precision,18,8,8,8,27839.54
+16  Keras standalone,3 Recall,18,8,8,8,27839.54
+16  Keras standalone,4 Detected,18,8,8,8,27839.54
+16  Keras standalone,5 False alerts,18,8,8,8,27839.54
+16  Keras standalone,6 Missed,18,8,8,8,27839.54
+16  Keras standalone,7 USD detected,18,8,8,8,27839.54
